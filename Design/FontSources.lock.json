@@ -1,0 +1,1364 @@
+{
+  "version": 1,
+  "status": "expected-upstream-resource-identity-only",
+  "note": "Public upstream resource pins transcribed from previously inspected selection records. No bytes reacquired or inspected by this package; notices and embedding rights must be reviewed before distribution. Archive identities include exact member hashes.",
+  "counts": {
+    "families": 18,
+    "coreFamilies": 6,
+    "standardFamilies": 12,
+    "fontFiles": 60,
+    "fontBytes": 29210324,
+    "coreFiles": 9,
+    "coreBytes": 9719516
+  },
+  "families": [
+    {
+      "id": "source-sans-3",
+      "family": "Source Sans 3",
+      "tier": "core",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 995,
+          "sha256": "f855c7833e0c780c90e5a797a003f86e1201990c0af65b9c75d0a04c9be05ed7",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcesans3/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4579,
+          "sha256": "09746787287a289323b0ec3cff4d1a4a801331b82b7207c1e186f5d26619a392",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcesans3/OFL.txt"
+        },
+        {
+          "kind": "font",
+          "filename": "SourceSans3-Italic[wght].ttf",
+          "bytes": 395372,
+          "sha256": "39e3ab05ccd7cb94907c31005bb5bec1d5432f0b096a2b782976e217a540eb6c",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcesans3/SourceSans3-Italic%5Bwght%5D.ttf",
+          "fontRevision": 3.052001953125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 200,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 200,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 200
+        },
+        {
+          "kind": "font",
+          "filename": "SourceSans3[wght].ttf",
+          "bytes": 646340,
+          "sha256": "042fe2cc0b933e328410d7acbd0aa6a1873dca5aef81875f4bc214b08825c7b9",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcesans3/SourceSans3%5Bwght%5D.ttf",
+          "fontRevision": 3.052001953125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 200,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 200,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 200
+        }
+      ]
+    },
+    {
+      "id": "noto-serif",
+      "family": "Noto Serif",
+      "tier": "core",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 29397,
+          "sha256": "659cf6a2475eabfa3e3bbb92e3ed15c604e6fb035b3b1057d469cc88e67357bb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserif/METADATA.pb"
+        },
+        {
+          "kind": "font",
+          "filename": "NotoSerif-Italic[wdth,wght].ttf",
+          "bytes": 2448496,
+          "sha256": "e87acbc6c0efd0d9a20d6a8cbbda2b266c14be3a3a6f5af8ec9d7b2460570ad1",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserif/NotoSerif-Italic%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 2.01300048828125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 100,
+              "minimum": 62.5,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "NotoSerif[wdth,wght].ttf",
+          "bytes": 1887192,
+          "sha256": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserif/NotoSerif%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 2.0149993896484375,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 100,
+              "minimum": 62.5,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4396,
+          "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserif/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "cascadia-mono",
+      "family": "Cascadia Mono",
+      "tier": "core",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "CascadiaMono-Italic[wght].ttf",
+          "bytes": 513984,
+          "sha256": "53f999d8032b8e16332507d0e18ad638e59cbe72cae52c3ee62ec99337942e51",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cascadiamono/CascadiaMono-Italic%5Bwght%5D.ttf",
+          "fontRevision": 2407.0240020751953,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 700,
+              "minimum": 200,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "CascadiaMono[wght].ttf",
+          "bytes": 704344,
+          "sha256": "78864a1b4d03767a44731454a6f24c6b7d6e93fb5f62932860eb02e409cd50cb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cascadiamono/CascadiaMono%5Bwght%5D.ttf",
+          "fontRevision": 2407.0240020751953,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 700,
+              "minimum": 200,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1071,
+          "sha256": "e55a11452ee325735d0258ffb8949c456074cdc2afe74bcf41c287cb57d0c871",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cascadiamono/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4395,
+          "sha256": "82c05d6c53dfa0c9025985c19e371810020b74ed2c61d51d370f2a8ab2506d52",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cascadiamono/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "stix-two-math",
+      "family": "STIX Two Math",
+      "tier": "core",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 865,
+          "sha256": "e68af3537ca9ae407424b35134c12ab8ae893b0e8d9ff77b89c024e842b55fb2",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/stixtwomath/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4519,
+          "sha256": "0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/stixtwomath/OFL.txt"
+        },
+        {
+          "kind": "font",
+          "filename": "STIXTwoMath-Regular.ttf",
+          "bytes": 1517976,
+          "sha256": "562551b15b836e6e01d1b7350909baf3c8c8d83260c1190fbf4544333e6936de",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/stixtwomath/STIXTwoMath-Regular.ttf",
+          "fontRevision": 2.1199951171875,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        }
+      ]
+    },
+    {
+      "id": "noto-sans-symbols",
+      "family": "Noto Sans Symbols",
+      "tier": "core",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1842,
+          "sha256": "821336fcf91e165c33f5baa9fff910ddb8ba7ce8b046b90d512cc9fa1e5bd540",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssymbols/METADATA.pb"
+        },
+        {
+          "kind": "font",
+          "filename": "NotoSansSymbols[wght].ttf",
+          "bytes": 372684,
+          "sha256": "f7e7e04b4a24b6c78893d50cbfd2b2f6cae49617ab047bfef668d252adb128f7",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssymbols/NotoSansSymbols%5Bwght%5D.ttf",
+          "fontRevision": 2.0030059814453125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4383,
+          "sha256": "b118dd41337806a5d4797052c77caf3bd096aed783e5eb21b4d11154351e1ac0",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssymbols/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "noto-sans-symbols-2",
+      "family": "Noto Sans Symbols 2",
+      "tier": "core",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1852,
+          "sha256": "0734e946584fe0373e311105bac25085a8e75f819f3e169d5938017a28217c94",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssymbols2/METADATA.pb"
+        },
+        {
+          "kind": "font",
+          "filename": "NotoSansSymbols2-Regular.ttf",
+          "bytes": 1233128,
+          "sha256": "7d5fb73b7ca67a6798101741f5d280a3d016a56a197afcd4199dbb57b4b82a21",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssymbols2/NotoSansSymbols2-Regular.ttf",
+          "fontRevision": 2.00799560546875,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4383,
+          "sha256": "b118dd41337806a5d4797052c77caf3bd096aed783e5eb21b4d11154351e1ac0",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssymbols2/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "inter",
+      "family": "Inter",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Inter-Italic[opsz,wght].ttf",
+          "bytes": 906596,
+          "sha256": "acd98e64795781b2058f07b18475e0ecee2a0fe2b42a49e2f9e37d0d6bf66ce6",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/Inter-Italic%5Bopsz%2Cwght%5D.ttf",
+          "fontRevision": 4.001007080078125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 14,
+              "flags": 0,
+              "maximum": 32,
+              "minimum": 14,
+              "tag": "opsz"
+            },
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "Inter[opsz,wght].ttf",
+          "bytes": 876576,
+          "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+          "fontRevision": 4.001007080078125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 14,
+              "flags": 0,
+              "maximum": 32,
+              "minimum": 14,
+              "tag": "opsz"
+            },
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1342,
+          "sha256": "79e4721ef4f72251c6080a40dfd9efb6728b4df1fc690f0c70eb4b1b5303a5b0",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4377,
+          "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "ibm-plex-sans",
+      "family": "IBM Plex Sans",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "IBMPlexSans-Italic[wdth,wght].ttf",
+          "bytes": 599624,
+          "sha256": "0b94c5e981993764db32bf9c610ecc60cbd34ad77ec2f10ba03c64ab75124d8e",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexsans/IBMPlexSans-Italic%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 3.2010040283203125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 700,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 100,
+              "minimum": 75,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexSans[wdth,wght].ttf",
+          "bytes": 537244,
+          "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexsans/IBMPlexSans%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 3.2010040283203125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 700,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 100,
+              "minimum": 75,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1554,
+          "sha256": "85f7e73668461cfacc4d9ecf94a7b67dd14dc24a71c0ae2cecd36215f0ca856c",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexsans/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4456,
+          "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexsans/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "noto-sans",
+      "family": "Noto Sans",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 32340,
+          "sha256": "9fd9566184e9833ae3a33b8950e2782a8abb1f0a9d6fb2c51b3fb615f2d78cfe",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/METADATA.pb"
+        },
+        {
+          "kind": "font",
+          "filename": "NotoSans-Italic[wdth,wght].ttf",
+          "bytes": 2322640,
+          "sha256": "58e6e0ebd1931b29a365aa2d3e2ee9a9e831a3af7cf3ad1462d4e72154f0b291",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/NotoSans-Italic%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 2.0149993896484375,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 100,
+              "minimum": 62.5,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "NotoSans[wdth,wght].ttf",
+          "bytes": 2049096,
+          "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/NotoSans%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 2.0149993896484375,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 100,
+              "minimum": 62.5,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4396,
+          "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "work-sans",
+      "family": "Work Sans",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1267,
+          "sha256": "b55627dfda8d7bdb0b2500b0f6b2b942c1f8242bf756ca5c98e8a7cd22b28946",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4396,
+          "sha256": "749aca05078664ce682dce1b1b10096ac397cb088c1a6df4e1bb56f0092a9272",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/OFL.txt"
+        },
+        {
+          "kind": "font",
+          "filename": "WorkSans-Italic[wght].ttf",
+          "bytes": 336756,
+          "sha256": "0a9f935ea490d3477fc97e40248f356c29bce11a1973939056c4316b122341ec",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/WorkSans-Italic%5Bwght%5D.ttf",
+          "fontRevision": 2.011993408203125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "WorkSans[wght].ttf",
+          "bytes": 361072,
+          "sha256": "f50f61f2ba738e239442d40bf1069adb195c224b6a5a73a581fc2f3ed62a9f63",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/WorkSans%5Bwght%5D.ttf",
+          "fontRevision": 2.011993408203125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        }
+      ]
+    },
+    {
+      "id": "space-grotesk",
+      "family": "Space Grotesk",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1509,
+          "sha256": "3713adf5c1a21affdbede103b6bb23f551d4195771fa8bc1b91ce813bd1623ee",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/spacegrotesk/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4495,
+          "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/spacegrotesk/OFL.txt"
+        },
+        {
+          "kind": "font",
+          "filename": "SpaceGrotesk[wght].ttf",
+          "bytes": 136676,
+          "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf",
+          "fontRevision": 2,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 300,
+              "flags": 0,
+              "maximum": 700,
+              "minimum": 300,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 300
+        }
+      ]
+    },
+    {
+      "id": "archivo",
+      "family": "Archivo",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Archivo-Italic[wdth,wght].ttf",
+          "bytes": 741368,
+          "sha256": "305d13b4eb80e62f7d517f78d7c045250d977552a420f2dbed906f314e761305",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/archivo/Archivo-Italic%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 2.001007080078125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 600,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 125,
+              "minimum": 62,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 600
+        },
+        {
+          "kind": "font",
+          "filename": "Archivo[wdth,wght].ttf",
+          "bytes": 658596,
+          "sha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/archivo/Archivo%5Bwdth%2Cwght%5D.ttf",
+          "fontRevision": 2.001007080078125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 600,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            },
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 125,
+              "minimum": 62,
+              "tag": "wdth"
+            }
+          ],
+          "weightClass": 600
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1339,
+          "sha256": "a2e8f63ffa4f9dfe43a65c349b4742e9cd85298802aed890a6315152f2ae231d",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/archivo/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4388,
+          "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/archivo/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "eb-garamond",
+      "family": "EB Garamond",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "EBGaramond-Italic[wght].ttf",
+          "bytes": 754468,
+          "sha256": "bba2c4499c93c9612b90b9825d32b07da52fce2fe57562a1eb6b833553f93c4e",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ebgaramond/EBGaramond-Italic%5Bwght%5D.ttf",
+          "fontRevision": 1.0030059814453125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 800,
+              "minimum": 400,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "EBGaramond[wght].ttf",
+          "bytes": 851176,
+          "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ebgaramond/EBGaramond%5Bwght%5D.ttf",
+          "fontRevision": 1.0030059814453125,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 800,
+              "minimum": 400,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1457,
+          "sha256": "be94098be975a66281842ed599baefa14959eff9da14c87250678e905f6043f2",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ebgaramond/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4398,
+          "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ebgaramond/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "bitter",
+      "family": "Bitter",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Bitter-Italic[wght].ttf",
+          "bytes": 317652,
+          "sha256": "5e6e0af503171c9d7b4be7a22c16f474d7a638cf83a80051d825bcc58d664bc3",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/Bitter-Italic%5Bwght%5D.ttf",
+          "fontRevision": 3.02099609375,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 100
+        },
+        {
+          "kind": "font",
+          "filename": "Bitter[wght].ttf",
+          "bytes": 328636,
+          "sha256": "ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/Bitter%5Bwght%5D.ttf",
+          "fontRevision": 3.02099609375,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 100,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 100,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 100
+        },
+        {
+          "kind": "notice",
+          "filename": "FONTLOG.txt",
+          "bytes": 2163,
+          "sha256": "5f8b11abd43f95970a4a941f7388fe67c5ea30dce43b9bdde6090a5eac3357a1",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/FONTLOG.txt"
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1248,
+          "sha256": "15a488064d44b2405c6a35befff3ba87ceb002db947793f99c6fd509b2a19c39",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4424,
+          "sha256": "152a1e283e23b42c4940da4c72f2f5bebaa17969cb77c76d7af05903846006f1",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "playfair-display",
+      "family": "Playfair Display",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "notice",
+          "filename": "FONTLOG.txt",
+          "bytes": 3005,
+          "sha256": "5bdf831796b209470b531bba8de75c7db8c2c28b473b350d6e0c1195f3d8f86e",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/FONTLOG.txt"
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 1202,
+          "sha256": "c9e6a996754f710fb7ff2ba36f8dd807244318d561d63d247a22199ea1a5e94a",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt"
+        },
+        {
+          "kind": "font",
+          "filename": "PlayfairDisplay-Italic[wght].ttf",
+          "bytes": 278688,
+          "sha256": "a5e26dc5e2e77fb2803a0bf02fd4f81ee136ec8dea863ccdb0c59a263b21378b",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/PlayfairDisplay-Italic%5Bwght%5D.ttf",
+          "fontRevision": 1.2030029296875,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 400,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "PlayfairDisplay[wght].ttf",
+          "bytes": 300724,
+          "sha256": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/PlayfairDisplay%5Bwght%5D.ttf",
+          "fontRevision": 1.2030029296875,
+          "fsType": 0,
+          "variationAxes": [
+            {
+              "default": 400,
+              "flags": 0,
+              "maximum": 900,
+              "minimum": 400,
+              "tag": "wght"
+            }
+          ],
+          "weightClass": 400
+        }
+      ]
+    },
+    {
+      "id": "ibm-plex-mono",
+      "family": "IBM Plex Mono",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-Bold.ttf",
+          "bytes": 137784,
+          "sha256": "ac27abd6450a64dd94467580a02fe6235156d5b92f2926ebbc8e7489df64e0be",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-Bold.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 700
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-BoldItalic.ttf",
+          "bytes": 144512,
+          "sha256": "af4e05a761e98c1adf064c48a6352c9bec1a6ad70982cd2a544149323391f98e",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-BoldItalic.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 700
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-ExtraLight.ttf",
+          "bytes": 135980,
+          "sha256": "826b765bd5173b97d521053330a66277edc224f8cc5f1e0035df1d995d5f003c",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-ExtraLight.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 200
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-ExtraLightItalic.ttf",
+          "bytes": 144672,
+          "sha256": "8ae22766094bd04c2808a3c9dec812dcf061786c26ebd25eea211ae685eb2c39",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-ExtraLightItalic.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 200
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-Italic.ttf",
+          "bytes": 143920,
+          "sha256": "3362fc791b0652193328b862c1c5f23a789bc7288b1617fa63302f88689a2a34",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-Italic.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-Light.ttf",
+          "bytes": 135216,
+          "sha256": "780bcf65509d72a35ec114b57bcbe220dc6b77d8ea2e9b25e294be3c570c5025",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-Light.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 300
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-LightItalic.ttf",
+          "bytes": 143432,
+          "sha256": "2bb4dd18abb03cb8a0a1ae69a0a10b194e02027b817c7b13126ef4724a7f5c73",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-LightItalic.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 300
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-Medium.ttf",
+          "bytes": 136704,
+          "sha256": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-Medium.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 500
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-MediumItalic.ttf",
+          "bytes": 144004,
+          "sha256": "de6e0f805a15a2a1538be5d1074741298a07ffcba6fa1f4cd93983ff73155a7d",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-MediumItalic.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 500
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-Regular.ttf",
+          "bytes": 135580,
+          "sha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-SemiBold.ttf",
+          "bytes": 140216,
+          "sha256": "d3c38e55c78f5b0f28009fddba4834ec503278936a5986032424c9bd2d23aa46",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-SemiBold.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 600
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-SemiBoldItalic.ttf",
+          "bytes": 147368,
+          "sha256": "391ef0e273eb52571eccaab6a6dbddeec48e1d282cb7bf153043512b797ed6f0",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-SemiBoldItalic.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 600
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-Thin.ttf",
+          "bytes": 137900,
+          "sha256": "c44c820c14b4f1b818344e5f5dc189cee98b1d5e56b4e80055496c228f3cc7ea",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-Thin.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 100
+        },
+        {
+          "kind": "font",
+          "filename": "IBMPlexMono-ThinItalic.ttf",
+          "bytes": 146100,
+          "sha256": "3782f01f12b444c62be712676646c552fc23443e8fd02d5b5619c6c4b975516d",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/IBMPlexMono-ThinItalic.ttf",
+          "fontRevision": 2.00299072265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 100
+        },
+        {
+          "kind": "upstream_metadata",
+          "filename": "METADATA.pb",
+          "bytes": 6309,
+          "sha256": "2eb58f75e032cc5e021887aa7b02bf11bf548710fc5b6f23eb19c440df101a0b",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/METADATA.pb"
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4456,
+          "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexmono/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "roboto-condensed",
+      "family": "Roboto Condensed",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-Light.ttf",
+          "bytes": 463532,
+          "sha256": "96ddf4e4a1a90cdaf760e24ed90243b48c2f62ed565b8d35f6edfc90f0aeaa15",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-Light.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 300
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-LightItalic.ttf",
+          "bytes": 483656,
+          "sha256": "09e0689b1ce22c7aca27d661f1cb663124f5348cb235141720d3e07ac37f27bb",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-LightItalic.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 300
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-Regular.ttf",
+          "bytes": 462832,
+          "sha256": "a272b33e9606ed59dd12b3d19bbf3abd799680cbf8ac148ce602795326337a03",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-Regular.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-Italic.ttf",
+          "bytes": 482888,
+          "sha256": "605134385751aea0e572cadfcd15e201dab5e801830bcd298d2cdec53f0be7f1",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-Italic.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-Medium.ttf",
+          "bytes": 462972,
+          "sha256": "95caad2c8082aa0585ef168da822d7fcd3874b8f138f5b40d36e45879ef9cfa2",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-Medium.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 500
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-MediumItalic.ttf",
+          "bytes": 483152,
+          "sha256": "db9e916f03bfcaf99b792f0e815b79a2530aa44e514a63bd519553a28563da52",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-MediumItalic.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 500
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-Bold.ttf",
+          "bytes": 464780,
+          "sha256": "f910b672ba95b5715b7f9c6bbbc3c1ba9d48d2c31e22eb92675058c1719bb0a6",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-Bold.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 700
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoCondensed-BoldItalic.ttf",
+          "bytes": 484840,
+          "sha256": "af151449f5a3c0ba7384080fca58cbd4814fd71f5de5170e391da7c60ce0f07b",
+          "archive": {
+            "repository": "googlefonts/roboto-classic",
+            "tag": "v3.016",
+            "asset": "Roboto_v3.016.zip",
+            "sha256": "1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+            "member": "hinted/static/RobotoCondensed-BoldItalic.ttf"
+          },
+          "fontRevision": 3.0160064697265625,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 700
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4394,
+          "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+          "url": "https://raw.githubusercontent.com/googlefonts/roboto-classic/5166f3d07889bf7d3732fb72e09623d7e52f862b/OFL.txt"
+        }
+      ]
+    },
+    {
+      "id": "mali",
+      "family": "Mali",
+      "tier": "standard",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Mali-ExtraLight.ttf",
+          "bytes": 112596,
+          "sha256": "1ee5ea883fde78e4ec8b66ba3606348cd48171cc42072090df8f7500a82e3f33",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-ExtraLight.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 275
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-ExtraLightItalic.ttf",
+          "bytes": 115592,
+          "sha256": "0295ac94b941c9ee00997aaf83459f100a99986b3f4e2f2c19d211961e3986b4",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-ExtraLightItalic.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 275
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-Light.ttf",
+          "bytes": 112788,
+          "sha256": "0cd365c361b4a394583746ae222b136ca627b344a35cf84c6a65c2cf4ba7a97c",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-Light.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 300
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-LightItalic.ttf",
+          "bytes": 115752,
+          "sha256": "47e58abc37bbd0279d2e349956a529a069fc08866b2cdb97e17131aeb05d39a3",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-LightItalic.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 300
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-Regular.ttf",
+          "bytes": 112756,
+          "sha256": "e3212f0f9be130743d32a4f174b7d79628daa5db0d72ca4c63c799ae465597bb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-Regular.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-Italic.ttf",
+          "bytes": 115980,
+          "sha256": "feb2808bbd3827949b5eda93179d5820b0fbbb2bfd6154866b0d05e1b8f25f8c",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-Italic.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 400
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-Medium.ttf",
+          "bytes": 112880,
+          "sha256": "aa3320845e281de05d7076aed9be5a09df4bf11e6c46165027a0b57a0c8f5dc9",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-Medium.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 500
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-MediumItalic.ttf",
+          "bytes": 115992,
+          "sha256": "2c37d78ccf7e6095526f13ee020c7e48c15e91cf42a8b115a22467ff68fc2eca",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-MediumItalic.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 500
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-SemiBold.ttf",
+          "bytes": 112924,
+          "sha256": "0ba6d92b46369ec5040d119f87a17586be96364fac743fbf510b54a3ead1adcc",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-SemiBold.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 600
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-SemiBoldItalic.ttf",
+          "bytes": 116020,
+          "sha256": "3a83a53f2b88e8464a09f8788cd4ad4e96ae3008e3bb2128de34693bd2ad6ed1",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-SemiBoldItalic.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 600
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-Bold.ttf",
+          "bytes": 112176,
+          "sha256": "3e2f421036c3f91eb5ef34650a5cd2116c737a542147769437a9856a455d4462",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-Bold.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 700
+        },
+        {
+          "kind": "font",
+          "filename": "Mali-BoldItalic.ttf",
+          "bytes": 115724,
+          "sha256": "ed51d1fa721e4dc4a43dba34926442a007f8a300543c1171887810a547e5b23b",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/Mali-BoldItalic.ttf",
+          "fontRevision": 1,
+          "fsType": 0,
+          "variationAxes": [],
+          "weightClass": 700
+        },
+        {
+          "kind": "notice",
+          "filename": "OFL.txt",
+          "bytes": 4381,
+          "sha256": "bc1175730d609233043cde47e48f69831f012e85537c5ec1a2cf4836757c1540",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mali/OFL.txt"
+        }
+      ]
+    }
+  ]
+}

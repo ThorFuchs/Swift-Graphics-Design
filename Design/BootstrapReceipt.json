@@ -1,0 +1,31 @@
+{
+  "status": "PASS_CATALOG_METADATA_CHECKS",
+  "tokenCount": 414,
+  "namedColors": 148,
+  "ramps": 15,
+  "rampLevels": 11,
+  "palettes": 10,
+  "dimensionScales": 5,
+  "sourceFontInventory": {
+    "families": 18,
+    "coreFamilies": 6,
+    "standardFamilies": 12,
+    "fontFiles": 60,
+    "fontBytes": 29210324,
+    "coreFiles": 9,
+    "coreBytes": 9719516
+  },
+  "checks": [
+    "unique font family aliases",
+    "one notice or more per family",
+    "source URL or archive pin",
+    "unique filenames per family",
+    "SHA256 syntax and positive byte counts",
+    "token references/types",
+    "sRGB bounds",
+    "ramp lightness ordering",
+    "palette membership"
+  ],
+  "fontBinariesAcquired": 0,
+  "runtimeAdmission": false
+}
