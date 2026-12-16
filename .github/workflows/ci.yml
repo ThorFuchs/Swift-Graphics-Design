@@ -24,12 +24,11 @@ jobs:
       - run: |
           swift run --jobs 2 graphics-design-atlas "$RUNNER_TEMP/atlas-a"
           swift run --jobs 2 graphics-design-atlas "$RUNNER_TEMP/atlas-b"
+          tar -cf atlas-replay.tar -C "$RUNNER_TEMP" atlas-a atlas-b
       - uses: actions/upload-artifact@v4
         with:
           name: gd-r3-design-atlas
-          path: |
-            ${{ runner.temp }}/atlas-a
-            ${{ runner.temp }}/atlas-b
+          path: atlas-replay.tar
           if-no-files-found: error
   atlas-verify:
     needs: swift-linux
@@ -39,8 +38,11 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: gd-r3-design-atlas
-          path: atlas-input
-      - run: python3 Tools/verify_atlas.py atlas-input/atlas-a atlas-input/atlas-b
+          path: atlas-artifact
+      - run: |
+          mkdir atlas-input
+          tar -xf atlas-artifact/atlas-replay.tar -C atlas-input
+          python3 Tools/verify_atlas.py atlas-input/atlas-a atlas-input/atlas-b
       - run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends librsvg2-bin python3-pil

@@ -113,3 +113,7 @@ exists as build metadata; WASI does not access it. The bounded smoke now also
 samples a mesh and emits embedded PNG bytes, while native atlas file export
 remains host-only. Resource encoding overhead and actual WASM artifact size
 must be measured before a distribution size budget is admitted.
+
+R3E packages both native replay trees into one tar before artifact upload; the
+host extracts and compares the two complete trees. R3C's multi-root upload
+was not a valid replay receipt (verifier could not locate atlas-a/receipt.json).
