@@ -12,6 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 Tools/design_resources_r0.py --check
       - run: python3 Tools/verify_paint_catalog.py
+      - run: python3 Tools/embed_wasi_resources.py --check
   swift-linux:
     runs-on: ubuntu-latest
     container: swift:6.4.3-bookworm

@@ -28,6 +28,10 @@ import GraphicsDesignSVG
             guard try t.channel(at:.init(x:6,y:6)) == .primary,
                   p.tilePresets.count==58,d.namedColorNames.count==149 else { throw PaintError.invalidResource("smoke") }
             _=try SVGPaintWriter.swatch(.tile(t),width:40,height:40)
+            let mesh=try p.mesh("seeded-studio")
+            _=try mesh.grid.triangulatedPreview(at:.init(x:0.5,y:0.5))
+            let preview=try SVGPaintWriter.swatch(.mesh(mesh),width:32,height:32,policy:.sampledPaint(resolution:16,allowTriangulatedMesh:true))
+            guard preview.svg.contains("data:image/png;base64,") else { throw PaintError.invalidResource("preview smoke") }
             print("GD_R3_SMOKE_PASS tokens=\(d.tokenCount) tiles=\(p.tilePresets.count) gradients=\(p.gradientIDs.count) meshes=\(p.meshIDs.count)")
             return
         }

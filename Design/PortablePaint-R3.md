@@ -98,3 +98,18 @@ witnesses compare 58 tiles and two analytic fields to Swift samples, plus actual
 rendering of every atlas page. This is a finite independent renderer check, not
 VectorKit parity, font or accessibility admission. Tiny SVG cells under 0.5 px
 are explicitly rejected; entirely disjoint wrapped primitives are omitted.
+
+## R3D WASI resource carrier
+
+R3C cross-compiled and linked the full portable executable with the pinned
+Swift SDK. WasmKit then trapped in Foundation Bundle.main during Bundle.module
+resolution. No kernel failure was identified. The runtime catalog now reads
+through one internal CatalogResources boundary. Host builds keep Bundle.module;
+WASI compiles only the generated base64 carrier of seven exact canonical JSON
+files (326440 raw bytes). The Python check proves that carrier is generated from the
+source files byte-for-byte; no separate authored catalog or runtime file/network
+access. Host compilation excludes the WASI carrier. The source bundle still
+exists as build metadata; WASI does not access it. The bounded smoke now also
+samples a mesh and emits embedded PNG bytes, while native atlas file export
+remains host-only. Resource encoding overhead and actual WASM artifact size
+must be measured before a distribution size budget is admitted.

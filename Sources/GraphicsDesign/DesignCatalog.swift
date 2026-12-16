@@ -92,13 +92,7 @@ public struct DesignCatalog: Sendable {
     private let palettes: [String: Palette]
 
     public static func bundled() throws -> Self {
-        func data(_ name: String) throws -> Data {
-            guard let url = Bundle.module.url(forResource: name, withExtension: "json", subdirectory: "Resources") else {
-                throw DesignError.missingResource(name)
-            }
-            return try Data(contentsOf: url)
-        }
-        return try Self(tokenData: data("foundation.tokens"), fontData: data("fonts"), paletteData: data("palettes"))
+        return try Self(tokenData: CatalogResources.data("foundation.tokens"), fontData: CatalogResources.data("fonts"), paletteData: CatalogResources.data("palettes"))
     }
 
     // Internal seam for bounded test fixtures only; no untrusted import contract.
