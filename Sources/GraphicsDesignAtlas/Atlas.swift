@@ -31,6 +31,9 @@ import GraphicsDesignSVG
             print("GD_R3_SMOKE_PASS tokens=\(d.tokenCount) tiles=\(p.tilePresets.count) gradients=\(p.gradientIDs.count) meshes=\(p.meshIDs.count)")
             return
         }
+        #if os(WASI)
+        throw PaintError.invalidBinding("WASI supports --smoke only; host atlas file export is not admitted")
+        #else
         guard args.count==1 else { throw PaintError.invalidBinding("usage: graphics-design-atlas <new-output-directory> | --smoke") }
         let url=URL(fileURLWithPath:args[0],isDirectory:true)
         guard !FileManager.default.fileExists(atPath:url.path) else { throw PaintError.invalidBinding("output exists") }
@@ -121,6 +124,8 @@ import GraphicsDesignSVG
         }
         let receipt=try JSONSerialization.data(withJSONObject:["profile":"GD-R3-reference-candidate","pages":counts,"fontAdmission":false,"smoothMeshAdmission":false,"rendererAdmission":false],options:[.prettyPrinted,.sortedKeys])
         try receipt.write(to:url.appendingPathComponent("receipt.json"),options:.atomic)
+        try writeWitnesses(p, to: url)
         print("GD_R3_ATLAS_GENERATED pages=\(pages.count) entries=\(counts.values.reduce(0,+))")
+        #endif
     }
 }

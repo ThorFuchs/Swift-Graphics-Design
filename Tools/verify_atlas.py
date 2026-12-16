@@ -38,6 +38,7 @@ for name,n in expected.items():
 assert png_count==5
 if len(sys.argv)>2:
     other=pathlib.Path(sys.argv[2])
-    assert sorted(p.name for p in root.iterdir())==sorted(p.name for p in other.iterdir())
-    for p in root.iterdir(): assert p.read_bytes()==(other/p.name).read_bytes(),p.name
+    files=sorted(p.relative_to(root) for p in root.rglob("*") if p.is_file())
+    assert files==sorted(p.relative_to(other) for p in other.rglob("*") if p.is_file())
+    for p in files: assert (root/p).read_bytes()==(other/p).read_bytes(),p
 print(f"GD_R3_ATLAS_STRUCTURE_PASS pages={len(expected)} entries={sum(expected.values())} embedded_png={png_count}")

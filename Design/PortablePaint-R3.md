@@ -85,3 +85,16 @@ SDK, deployment floor settings do not prove execution on oldest OS.
 WASI explicit matching SDK build plus --smoke execution and resource lookup;
 never promote from compile-only. The existing pinned 6.4.3 SDK is retained.
 No platform-specific or visual claim until actual results. No release tag.
+
+## R3C qualification corrections
+
+The first R3B native run passed all 15 Swift tests and generated two 454-entry
+atlases. Its verifier could not start because the Swift image lacks Python.
+The WASI build isolated the unavailability of atomic Foundation file writes.
+R3C compiles out host-only export on WASI, retaining the actual bundled-data
+smoke path; the host retains atomic output. Atlas verification runs in a separate
+Ubuntu job on downloaded artifacts. Independent librsvg finite interior-pixel
+witnesses compare 58 tiles and two analytic fields to Swift samples, plus actual
+rendering of every atlas page. This is a finite independent renderer check, not
+VectorKit parity, font or accessibility admission. Tiny SVG cells under 0.5 px
+are explicitly rejected; entirely disjoint wrapped primitives are omitted.

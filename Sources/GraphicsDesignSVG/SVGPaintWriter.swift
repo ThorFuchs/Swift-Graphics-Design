@@ -38,6 +38,14 @@ public enum SVGPaintWriter {
             return "<polygon points=\"\(vs.map(point).joined(separator:" "))\" fill-rule=\"evenodd\" \(f)/>"
         }
     }
+    private static func bounds(_ p:TilePrimitive)->(Double,Double,Double,Double) {
+        switch p {
+        case .rectangle(let o,let s): return (o.x,o.y,o.x+s.width,o.y+s.height)
+        case .circle(let c,let r): return (c.x-r,c.y-r,c.x+r,c.y+r)
+        case .polygon(let v):
+            return (v.map(\.x).min()!,v.map(\.y).min()!,v.map(\.x).max()!,v.map(\.y).max()!)
+        }
+    }
     /// Caller supplies a unique ID when composing documents. Logical px.
     public static func swatch(_ paint:ResolvedPaint,width:Int,height:Int,id:String="paint",
                               opacity:Double=1,policy:SVGPaintPolicy = .vectorOnly) throws -> SVGPaintSwatch {
@@ -55,12 +63,16 @@ public enum SVGPaintWriter {
         case .solid(let c): return result(rect+" "+fill(c)+"/>")
         case .tile(let t):
             let w=t.cellPx.width,h=t.cellPx.height
+            guard w>=0.5,h>=0.5 else { throw SVGPaintError.unsupportedPaint }
             let tr="translate(\(t.anchorPx.x) \(t.anchorPx.y)) rotate(\(t.rotationDegrees)) translate(\(-w*t.phaseCycles.x) \(-h*t.phaseCycles.y))"
             var content="<rect width=\"1\" height=\"1\" "+fill(t.color(for:.background))+"/>"
             // Wrap each operation before advancing, preserving last-paint-wins.
             for op in t.preset.operations {
                 let shape=primitive(op.primitive,color:t.color(for:op.channel))
+                let (x0,y0,x1,y1)=bounds(op.primitive)
                 for j in -2...2 { for i in -2...2 {
+                    // Copies entirely outside the repeat cell cannot paint it.
+                    guard x1+Double(i)>0,x0+Double(i)<1,y1+Double(j)>0,y0+Double(j)<1 else { continue }
                     content += "<g transform=\"translate(\(i) \(j))\">"+shape+"</g>"
                 }}
             }

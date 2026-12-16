@@ -23,11 +23,32 @@ jobs:
       - run: |
           swift run --jobs 2 graphics-design-atlas "$RUNNER_TEMP/atlas-a"
           swift run --jobs 2 graphics-design-atlas "$RUNNER_TEMP/atlas-b"
-          python3 Tools/verify_atlas.py "$RUNNER_TEMP/atlas-a" "$RUNNER_TEMP/atlas-b"
       - uses: actions/upload-artifact@v4
         with:
           name: gd-r3-design-atlas
-          path: ${{ runner.temp }}/atlas-a
+          path: |
+            ${{ runner.temp }}/atlas-a
+            ${{ runner.temp }}/atlas-b
+          if-no-files-found: error
+  atlas-verify:
+    needs: swift-linux
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: gd-r3-design-atlas
+          path: atlas-input
+      - run: python3 Tools/verify_atlas.py atlas-input/atlas-a atlas-input/atlas-b
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends librsvg2-bin python3-pil
+          /usr/bin/python3 Tools/render_atlas_witnesses.py atlas-input/atlas-a atlas-rendered
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gd-r3-rendered-atlas
+          path: atlas-rendered
+          if-no-files-found: error
   apple:
     runs-on: xcode-27
     env:
