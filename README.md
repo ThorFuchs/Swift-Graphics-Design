@@ -2,7 +2,7 @@
 
 Shared, offline design resources for Swift graphics: colors, palettes, dimensions, typography, paint resources, and the engine-independent semantic style vocabulary.
 
-**GD-R1 — development baseline, not a released package.** DTCG 2025.10 is the canonical token interchange format; this project adds versioned resource selection, palette manifests and font resource identities. It is not a CSS engine, chart renderer or full DTCG implementation.
+**GD-R2 — development baseline, not a released package.** DTCG 2025.10 is the canonical token interchange format; this project adds versioned resource selection, palette manifests and font resource identities. It is not a CSS engine, chart renderer or full DTCG implementation.
 
 - 148 CSS named colors plus transparent; 15 original 11-step sRGB ramps.
 - 10 palette candidates and five named dimension scales.
@@ -12,7 +12,7 @@ Shared, offline design resources for Swift graphics: colors, palettes, dimension
 
 See [architecture](Design/Architecture.md), [font source lock](Design/FontSources.lock.json), [qualification](Design/Qualification.md) and [resource selectors](Design/selectors.example.json).
 
-## First Swift API
+## Swift API
 
 ```swift
 import GraphicsDesign
@@ -25,6 +25,23 @@ let label = try catalog.typography("typography.label")
 let family = try catalog.font(role: "editorial") // metadata candidate: Noto Serif
 ```
 
+The additive paint API resolves the entire candidate bank without a renderer:
+
+```swift
+let paints = try PaintCatalog.bundled()
+let gradient = try paints.gradient("aurora")
+let midpoint = try gradient.sample(at: 0.5)
+let tile = try paints.resolve(tile: TileBinding(
+    preset: "TIL-0007",
+    channels: ["color.semantic.paper", "color.semantic.ink",
+               "color.semantic.ink", "color.semantic.ink"],
+    cellPx: PaintSize(width: 12, height: 12)
+))
+let mesh = try paints.mesh("seeded-studio")
+let style = try paints.drawingStyle(.sketchLight)
+```
+
+See [typed Paint API](Design/PaintAPI.md) for precise scope and validation.
 The foundation is a trusted bundled-catalog reader with type-checked aliases,
 sRGB values, px dimensions, typography composites and palette lookup. It does
 not install fonts, accept arbitrary untrusted DTCG documents, or implement the

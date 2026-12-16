@@ -24,3 +24,7 @@ The Python generator also emits a fresh reference receipt to stdout; the checked
 ## GD-R1 additions
 
 `python3 Tools/verify_paint_catalog.py` checks exact migrated geometry bytes, stable inventory, bounded operands, gradient stops, role references, mesh point topology witnesses, seeded materialization and drawing-style records. It does not certify paint sampling, visual fidelity or accessibility. GD02 includes paint selectors and gradient resolution. GD05 includes actual native lowering, render lanes and a bounded rough-style adapter with deterministic output/geometry invariants. GD06 includes black/white and small-mark pattern distinction, legend correspondence and output fidelity. GD07 gates macOS 15/iOS 18 and Linux builds; WASI requires matching SDK compile **and** runtime resource lookup (including Bundle.module) to be admitted. SwiftUI MeshGradient is an optional adapter, not core. CI WASI workflow_dispatch compile is experimental only.
+
+## GD-R2 update
+
+The additive [typed Paint API](PaintAPI.md) implements bounded resource resolution, ramp sampling, seeded mesh materialization and strict-shape selector decoding. Statements above describing missing Swift preset accessors are historical GD-R1 scope. Full DTCG import, renderer lowering, Apple/WASI execution and visual admission remain open.

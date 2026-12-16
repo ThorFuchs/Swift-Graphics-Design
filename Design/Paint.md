@@ -43,3 +43,7 @@ Portable core: Swift 6.4, macOS 15, iOS 18, native Linux. WASI compile + resourc
 ## Qualification boundaries
 
 The [bounded selector schema](paint-selectors.schema.json) and [examples](paint-selectors.example.json) demonstrate preset lookup, not an arbitrary authored Paint grammar. A reference's existence/type/opacity, geometry compatibility and fallback authorization need semantic/runtime checks beyond JSON Schema. GD-R1 adds resources and a Python verifier, not the Swift preset accessor or Paint renderer. The existing Swift catalog continues to resolve original tokens. GD02 must add typed preset/explicit binding readers and general gradient token resolution, selectors and authored values. GD05 must qualify native/adapted paint per role, profile and output, including theme locks, pattern identity/legend, sketch bounds reproducibility, and opt-in mesh raster/vector. GD06 assesses actual readability/contrast/minification. A visual success does not imply deterministic geometry or semantic equivalence. Prior source data and R0 APIs are unchanged.
+
+## GD-R2 update
+
+The additive [typed Paint API](PaintAPI.md) implements bounded resource resolution, ramp sampling, seeded mesh materialization and strict-shape selector decoding. Statements above describing missing Swift preset accessors are historical GD-R1 scope. Full DTCG import, renderer lowering, Apple/WASI execution and visual admission remain open.
