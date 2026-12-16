@@ -3,15 +3,20 @@ import Foundation
 import GraphicsDesign
 
 public enum SVGPaintError: Error, Equatable, Sendable {
-    case invalidFrame, invalidIdentifier, unsupportedPaint, invalidPreviewResolution
+    case invalidFrame, invalidIdentifier, unsupportedPaint, invalidPreviewResolution, tileExpansionLimit
 }
 public enum SVGPaintPolicy: Equatable, Sendable {
     case vectorOnly
     /// Explicit paint-only raster; mesh requires a separate approximation opt-in.
     case sampledPaint(resolution:Int, allowTriangulatedMesh:Bool)
 }
+/// Expanded output avoids repeat-cell raster intermediates. Compact is an
+/// explicit candidate route; renderer parity requires separate qualification.
+public enum SVGTileStrategy: Sendable {
+    case expandedVector, compactPattern
+}
 public enum SVGPaintFidelity: String, Sendable {
-    case vector, sampledAngular, triangulatedMeshPreview
+    case vector, compactPatternCandidate, sampledAngular, triangulatedMeshPreview
 }
 public struct SVGPaintSwatch: Sendable {
     public let svg: String
@@ -46,9 +51,56 @@ public enum SVGPaintWriter {
             return (v.map(\.x).min()!,v.map(\.y).min()!,v.map(\.x).max()!,v.map(\.y).max()!)
         }
     }
+    /// Materialize only operations whose translated bounds intersect the
+    /// inverse-mapped viewport. Preserve global paint order without a
+    /// rasterized intermediate tile. The clip is applied in viewport space.
+    private static func expandedTile(_ t:ResolvedTilePaint,width:Int,height:Int,id:String) throws -> String {
+        let w=t.cellPx.width,h=t.cellPx.height
+        let theta=t.rotationDegrees*Double.pi/180
+        let c:Double,s:Double
+        switch t.rotationDegrees {
+        case 0:(c,s)=(1,0)
+        case 90:(c,s)=(0,1)
+        case 180:(c,s)=(-1,0)
+        case 270:(c,s)=(0,-1)
+        default:(c,s)=(cos(theta),sin(theta))
+        }
+        let corners=[(0.0,0.0),(Double(width),0.0),(0.0,Double(height)),(Double(width),Double(height))].map { x,y in
+            let dx=x-t.anchorPx.x,dy=y-t.anchorPx.y
+            return PaintPoint(x:(c*dx+s*dy)/w+t.phaseCycles.x,y:(-s*dx+c*dy)/h+t.phaseCycles.y)
+        }
+        let lx=corners.map(\.x).min()!,hx=corners.map(\.x).max()!
+        let ly=corners.map(\.y).min()!,hy=corners.map(\.y).max()!
+        // Bound both the search and actual output before building each operation.
+        // Cell >= 0.5 px, frame <= 2048 px, anchor <= 1e6 px from caller/catalog.
+        let copyLimit=32_768,byteLimit=8*1024*1024
+        var copies=0,bytes=0,content=""
+        for op in t.preset.operations {
+            let (x0,y0,x1,y1)=bounds(op.primitive)
+            let i0=Int(floor(lx-x1)),i1=Int(ceil(hx-x0))
+            let j0=Int(floor(ly-y1)),j1=Int(ceil(hy-y0))
+            let nx=i1-i0+1,ny=j1-j0+1
+            guard nx>0,ny>0,nx<=copyLimit,ny<=(copyLimit-copies)/nx
+            else {throw SVGPaintError.tileExpansionLimit}
+            copies += nx*ny
+            let shape=primitive(op.primitive,color:t.color(for:op.channel))
+            for j in j0...j1 {for i in i0...i1 {
+                guard x1+Double(i)>lx,x0+Double(i)<hx,y1+Double(j)>ly,y0+Double(j)<hy else {continue}
+                let part="<g transform=\"translate(\(i) \(j))\">"+shape+"</g>"
+                guard part.utf8.count<=byteLimit-bytes else {throw SVGPaintError.tileExpansionLimit}
+                bytes += part.utf8.count;content += part
+            }}
+        }
+        let clip=id+"-clip"
+        let rect="<rect width=\"\(width)\" height=\"\(height)\""
+        let tr="translate(\(t.anchorPx.x) \(t.anchorPx.y)) rotate(\(t.rotationDegrees)) scale(\(w) \(h)) translate(\(-t.phaseCycles.x) \(-t.phaseCycles.y))"
+        return "<defs><clipPath id=\"\(clip)\" clipPathUnits=\"userSpaceOnUse\">"+rect+"/></clipPath></defs>" +
+            rect+" "+fill(t.color(for:.background))+"/><g clip-path=\"url(#\(clip))\"><g transform=\"\(tr)\">"+content+"</g></g>"
+    }
     /// Caller supplies a unique ID when composing documents. Logical px.
     public static func swatch(_ paint:ResolvedPaint,width:Int,height:Int,id:String="paint",
-                              opacity:Double=1,policy:SVGPaintPolicy = .vectorOnly) throws -> SVGPaintSwatch {
+                              opacity:Double=1,policy:SVGPaintPolicy = .vectorOnly,
+                              tileStrategy:SVGTileStrategy = .expandedVector) throws -> SVGPaintSwatch {
         guard (1...2048).contains(width),(1...2048).contains(height),opacity.isFinite,(0...1).contains(opacity)
         else { throw SVGPaintError.invalidFrame }
         guard !id.isEmpty,id.utf8.count<=64,id.utf8.first.map({(65...90).contains($0)||(97...122).contains($0)})==true,
@@ -64,6 +116,7 @@ public enum SVGPaintWriter {
         case .tile(let t):
             let w=t.cellPx.width,h=t.cellPx.height
             guard w>=0.5,h>=0.5 else { throw SVGPaintError.unsupportedPaint }
+            if case .expandedVector=tileStrategy {return result(try expandedTile(t,width:width,height:height,id:id))}
             let tr="translate(\(t.anchorPx.x) \(t.anchorPx.y)) rotate(\(t.rotationDegrees)) translate(\(-w*t.phaseCycles.x) \(-h*t.phaseCycles.y))"
             var content="<rect width=\"1\" height=\"1\" "+fill(t.color(for:.background))+"/>"
             // Wrap each operation before advancing, preserving last-paint-wins.
@@ -77,7 +130,7 @@ public enum SVGPaintWriter {
                 }}
             }
             let defs="<defs><pattern id=\"\(id)\" patternUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"\(w)\" height=\"\(h)\" viewBox=\"0 0 1 1\" preserveAspectRatio=\"none\" overflow=\"hidden\" patternTransform=\"\(tr)\">"+content+"</pattern></defs>"
-            return result(defs+rect+" "+fill(t.color(for:.background))+"/>"+rect+" fill=\"url(#\(id))\"/>")
+            return result(defs+rect+" "+fill(t.color(for:.background))+"/>"+rect+" fill=\"url(#\(id))\"/>",.compactPatternCandidate)
         case .gradient(let g):
             // Only the curated opaque ramp subset is admitted to this lowering.
             guard g.stops.allSatisfy({$0.color.alpha==1}) else { throw SVGPaintError.unsupportedPaint }

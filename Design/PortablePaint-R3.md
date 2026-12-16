@@ -117,3 +117,41 @@ must be measured before a distribution size budget is admitted.
 R3E packages both native replay trees into one tar before artifact upload; the
 host extracts and compares the two complete trees. R3C's multi-root upload
 was not a valid replay receipt (verifier could not locate atlas-a/receipt.json).
+
+## R3F — bounded vector tiles and coverage-aware raster qualification
+
+The R3E run reported 11/474 deviations. Local independent reproduction with
+librsvg 2.60.0 reproduced the same coordinates and channel errors (60 for
+herringbone, 20 for stepMeander). The old nine-point stability heuristic
+missed the narrow herringbone grout between two black pieces. Four pixel
+footprints contain 24% white background: the proper coverage witness is
+61/255, not 0/255. The stepMeander pixels are truly white; compact pattern
+intermediate sampling changed their coverage. On the local independent
+prototype, explicit globally ordered translated vector primitives passed all
+464 geometrically interior tile witnesses (zero above the original limit 8).
+This prototype is not a Swift test or a claim of renderer-wide equivalence.
+
+The default generated SVG tile swatch now uses bounded expanded vector geometry,
+with one clip in viewport coordinates, inverse-transformed bounds, exact tile
+channel order and global per-operation repeat order. No raster intermediate.
+The expansion searches at most 32768 candidate translated copies and emits
+at most 8 MiB of primitive markup; limits produce tileExpansionLimit, never
+a silent fallback. The prior compact pattern route is explicitly selectable
+and returns compactPatternCandidate; fidelity remains unqualified. Coordinate
+bounds and the minimum 0.5 px cell are retained. The approach is appropriate
+for bounded swatches and subsequent semantic clipping adapters, not unlimited
+periodic scene expansion.
+
+Replace sparse 3x3 sampling with analytic segment/box and circle/box boundary
+checks for the axis-aligned witness bindings (conservative, finite floating
+point). Require eight interior controls per tile. Preserve all original
+eleven discrepant positions as additional coverage regression probes: four
+analytic herringbone coverage values and seven white stepMeander pixels.
+Keep the same channel thresholds (8 for tile, 3 gradient), assert 485 total
+samples, and rasterize all nine atlas pages. Do not claim full antialiasing,
+rotation, PDF or accessibility admission from this finite witness gate.
+
+Consumer work is tracked in [GD05 cross-engine plan](CrossEnginePaint-GD05.md);
+all eleven engine routes plus Diagrams, Gallery and VectorKit have distinct
+implementation issues. No JS binary or render compatibility is implied by
+creating these issues.
