@@ -1,0 +1,40 @@
+name: Sticker plan qualification
+on:
+  push:
+    paths:
+      - 'Design/Stickers/**'
+      - 'Tools/verify_sticker_plan.py'
+      - '.github/workflows/sticker-plan.yml'
+  pull_request:
+    paths:
+      - 'Design/Stickers/**'
+      - 'Tools/verify_sticker_plan.py'
+      - '.github/workflows/sticker-plan.yml'
+permissions:
+  contents: read
+jobs:
+  structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 Tools/verify_sticker_plan.py
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/sticker-schema"
+          "$RUNNER_TEMP/sticker-schema/bin/pip" install 'jsonschema==4.25.1'
+          "$RUNNER_TEMP/sticker-schema/bin/python" - <<'PY'
+          import json, pathlib
+          from jsonschema import Draft202012Validator
+          p=pathlib.Path("Design/Stickers/R1")
+          read=lambda name:json.loads((p/name).read_text())
+          c=read("catalog.schema.json")
+          Draft202012Validator.check_schema(c)
+          Draft202012Validator(c).validate(read("catalog.json"))
+          s=read("selector.schema.json")
+          Draft202012Validator.check_schema(s)
+          v=Draft202012Validator(s)
+          for example in read("selectors.example.json"):
+              v.validate(example)
+          for bad in [{"motif":"x"},{"motif":"food.coffee","collection":"unknown"},{"motif":"food.coffee","revision":0},{"motif":"food.coffee","url":"https://example.com/image.png"}]:
+              assert not v.is_valid(bad)
+          print("GD_R4_SCHEMA_PASS catalog=1 examples=6 negatives=4")
+          PY
