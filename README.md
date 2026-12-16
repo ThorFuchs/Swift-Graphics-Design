@@ -9,8 +9,14 @@ Shared, offline design resources for Swift graphics: colors, palettes, dimension
 - 18 selected font-family candidates, with public upstream source locks, not installed or admitted fonts.
 - 58 original repeating Tile candidates, 12 gradient presets, four mesh candidates and three drawing-style presets (resource data, not qualified renderers).
 - A dependency-free Swift foundation and reproducible catalog checks.
+- ART-R0: a separately distributed, opt-in [artwork catalog](Assets/README.md), beginning with twelve seasonal Botanical Watercolor headers.
 
 See [architecture](Design/Architecture.md), [font source lock](Design/FontSources.lock.json), [qualification](Design/Qualification.md) and [resource selectors](Design/selectors.example.json).
+
+## Optional artwork (ART-R0)
+
+[Seasonal Artwork resource contract](Design/Artwork.md) · [Botanical Watercolor Edition](Assets/SeasonalHeaders/botanical-watercolor/v1/README.md).
+The candidate art pack is intentionally outside the default SwiftPM resource bundle; existing token and paint APIs are unchanged. Verify with `python3 Tools/verify_artwork_catalog.py`.
 
 ## Swift API
 
@@ -62,3 +68,4 @@ engine admission; nothing is copied into the package automatically.
 ## License
 
 Apache-2.0 for original package code and design resources. Font programs are separately licensed; no font programs are distributed in R0. Named CSS colors are standard color-name/value data; provenance is recorded in [NOTICE](NOTICE).
+
