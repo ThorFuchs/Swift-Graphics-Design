@@ -28,3 +28,7 @@ The Python generator also emits a fresh reference receipt to stdout; the checked
 ## GD-R2 update
 
 The additive [typed Paint API](PaintAPI.md) implements bounded resource resolution, ramp sampling, seeded mesh materialization and strict-shape selector decoding. Statements above describing missing Swift preset accessors are historical GD-R1 scope. Full DTCG import, renderer lowering, Apple/WASI execution and visual admission remain open.
+
+## GD-R3
+
+See [Portable paint and atlas](PortablePaint-R3.md). Numeric field tests, generated SVG, bounded sampled preview, atlas replay and platform-specific lanes are separate from renderer/visual/font admission.

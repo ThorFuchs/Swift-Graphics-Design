@@ -52,3 +52,7 @@ commit's actual run; no Apple deployment-floor/WASI runtime/renderer admission
 is inferred. Next: malformed bundled-resource controls, actual WASI bundle
 lookup and Apple lanes; then renderer capability contracts and qualified
 native/vector lowering. Do not equate exact resource data with visual fidelity.
+
+## GD-R3
+
+See [Portable paint and atlas](PortablePaint-R3.md). Numeric field tests, generated SVG, bounded sampled preview, atlas replay and platform-specific lanes are separate from renderer/visual/font admission.
