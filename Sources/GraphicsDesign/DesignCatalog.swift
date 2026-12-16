@@ -209,3 +209,15 @@ public struct DesignCatalog: Sendable {
         return try font(alias: a)
     }
 }
+
+
+extension DesignCatalog {
+    public var namedColorNames: [String] {
+        tokens.keys.filter { $0.hasPrefix("color.named.") }
+            .map { String($0.dropFirst("color.named.".count)) }.sorted()
+    }
+    public var rampFamilies: [String] {
+        tokens.keys.filter { $0.hasPrefix("color.ramp.") && $0.hasSuffix(".base") }
+            .map { String($0.dropFirst("color.ramp.".count).dropLast(".base".count)) }.sorted()
+    }
+}
