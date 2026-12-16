@@ -11,6 +11,35 @@ Shared, offline design resources for Swift graphics: colors, palettes, dimension
 
 See [architecture](Design/Architecture.md), [font source lock](Design/FontSources.lock.json), [qualification](Design/Qualification.md) and [resource selectors](Design/selectors.example.json).
 
+## First Swift API
+
+```swift
+import GraphicsDesign
+
+let catalog = try DesignCatalog.bundled()
+let color = try catalog.namedColor("steelblue")
+let palette = try catalog.palette("categorical.editorial")
+let size = try catalog.dimension("dimension.font.m")
+let label = try catalog.typography("typography.label")
+let family = try catalog.font(role: "editorial") // metadata candidate: Noto Serif
+```
+
+The foundation is a trusted bundled-catalog reader with type-checked aliases,
+sRGB values, px dimensions, typography composites and palette lookup. It does
+not install fonts, accept arbitrary untrusted DTCG documents, or implement the
+full Resolver Module. Swift 6.2 is the initial dependency-free package minimum.
+
+```sh
+python3 Tools/design_resources_r0.py --check
+swift test
+```
+
+To qualify original font files, prepare a separate source directory using the
+explicit public URLs or hash-pinned archive members in the source lock, then
+run `python3 Tools/verify_font_sources.py /path/to/sources --tier core`.
+Source-byte verification does not imply font parsing, rights, coverage or
+engine admission; nothing is copied into the package automatically.
+
 ## License
 
 Apache-2.0 for original package code and design resources. Font programs are separately licensed; no font programs are distributed in R0. Named CSS colors are standard color-name/value data; provenance is recorded in [NOTICE](NOTICE).
