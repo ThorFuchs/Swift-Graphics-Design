@@ -19,4 +19,8 @@ Check generated color catalog logically (JSON number spellings and key order are
 python3 Tools/design_resources_r0.py --check
 swift test
 ```
-The Python generator also emits a fresh reference receipt to stdout; the checked-in BootstrapReceipt records the migration checks only. Native macOS/iOS, Swift 6.4 and real resource packaging remain to be tested.
+The Python generator also emits a fresh reference receipt to stdout; the checked-in BootstrapReceipt records the migration checks only. Swift 6.4 is now the manifest floor; native macOS/iOS and WASI runtime behavior, Swift 6.4 build results and real resource packaging require fresh evidence.
+
+## GD-R1 additions
+
+`python3 Tools/verify_paint_catalog.py` checks exact migrated geometry bytes, stable inventory, bounded operands, gradient stops, role references, mesh point topology witnesses, seeded materialization and drawing-style records. It does not certify paint sampling, visual fidelity or accessibility. GD02 includes paint selectors and gradient resolution. GD05 includes actual native lowering, render lanes and a bounded rough-style adapter with deterministic output/geometry invariants. GD06 includes black/white and small-mark pattern distinction, legend correspondence and output fidelity. GD07 gates macOS 15/iOS 18 and Linux builds; WASI requires matching SDK compile **and** runtime resource lookup (including Bundle.module) to be admitted. SwiftUI MeshGradient is an optional adapter, not core. CI WASI workflow_dispatch compile is experimental only.

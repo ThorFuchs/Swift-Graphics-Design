@@ -4,3 +4,5 @@ DTCG specification references: https://www.designtokens.org/tr/2025.10/
 CSS named color names and values: https://www.w3.org/TR/css-color-4/#named-colors
 The initial name/value snapshot was obtained from matplotlib.colors.CSS4_COLORS (Matplotlib 3.10.8; https://matplotlib.org/stable/project/license.html). No Matplotlib code is shipped.
 Font family metadata and exact source locks identify independent upstream projects. The fonts and their notices are not yet shipped; their licenses remain separate from this project's Apache-2.0 license.
+
+Paint: original generated Rhoe Tile candidate geometry, reused by the project owner; no third-party artwork or renderer code is transferred. Source identity and scope are recorded in Design/PaintSources.lock.json. Rough.js and engine docs are references only; no plugin code is distributed in GD-R1.

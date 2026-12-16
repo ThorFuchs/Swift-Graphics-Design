@@ -23,3 +23,7 @@ R0: GraphicsDesign Swift library, trusted immutable bundled catalog, no third-pa
 ## Semantics
 
 Primitive values -> semantic tokens (paper, ink, accent, missing) -> component roles (label, title, axis, legend, node, edge, map boundary, calendar day, swatch caption) -> versioned engine bindings. No renderer-specific configuration inside shared tokens. Actual color data, geographic IDs, civil dates and quantitative encodings do not change under theme selection. DTCG resolver contexts, component schema and explicit document/profile/instance overrides need executable qualification. See font-bindings.tsv for ten planned engine routes.
+
+## GD-R1 — platform and paint extension
+
+Swift tools 6.4, macOS 15, iOS/iPadOS 18, native Linux; WASI qualification where supported. The core stays free of SwiftUI, CoreGraphics and browser-only dependencies. Paint resource selectors, gradients, patterns, mesh candidates and drawing styles are specified in [Paint.md](Paint.md). Existing DTCG foundation and token counts are unchanged; separate gradient document and versioned companion manifests do not invent DTCG types. Rendering engines own lowering and measurement. An unsupported capability is explicit, never a silent substitution.

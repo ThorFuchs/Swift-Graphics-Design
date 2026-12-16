@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "origin": "Rhoe-Graphics (user-authorized reuse of original generated design resources)",
+  "sourceRevision": "b2240e2ec10d810aa9935a8ae4da8353ab9e0e61",
+  "originalCatalog": {
+    "path": "resources/tiles/catalog.candidate.v2.json",
+    "gitBlob": "54c3b43ab8f288cd59b144f31cc9c0ee211c986e",
+    "sha256": "ac2f0f4fd2f84f6da248999843e068bd4d98baf0b527d2f5f0e09a493b5be9c1",
+    "localPath": "Sources/GraphicsDesign/Resources/tile-catalog.rhoe-v2.json",
+    "entryCount": 58
+  },
+  "selection": {
+    "path": "resources/tiles/library.selection.v1.json",
+    "gitBlob": "6d1150ef8ad2dd60656edee9d02d6c4a8a077caa"
+  },
+  "sourceContracts": [
+    {
+      "path": "intake/dossiers/Rhoe_Paint_V1_Full_Specification_v1.0.md",
+      "gitBlob": "9e1f5bd9a7a9df7acf466c1c0dc210cc7778bb47"
+    },
+    {
+      "path": "intake/dossiers/Rhoe_View_V2_11_Shared_Paint_Algebra_v0.1.md",
+      "gitBlob": "79be6464055d60dcd8e41b8b4dc1273c7c6883a3"
+    },
+    {
+      "path": "intake/dossiers/Rhoe_View_V2_10_1_HandDrawn_Stroke_Stress_Test_v0.1.md",
+      "gitBlob": "4fabfff4dc8757dff0f49f8f8626d17add092804"
+    },
+    {
+      "path": "intake/dossiers/2026-10-05_Tile_Expansion_Research_Brief.md",
+      "gitBlob": "3a0e471fc9c4b49934043dc8b654bcbe2d393adc"
+    },
+    {
+      "path": "intake/dossiers/2026-10-05_User_Tile_Selection_and_Completion.md",
+      "gitBlob": "d04c59dfc11c816a2c554040ea5b41ffb5bb7b3d"
+    },
+    {
+      "path": "intake/dossiers/Rhoe_View_V2_11_1_Paint_Reference_and_Raster_Fallback_Policy_v0.1.md",
+      "gitBlob": "8a4c085e6a76df31351ab9389e31136e66aeda33"
+    },
+    {
+      "path": "intake/dossiers/2026-10-12_Analytic_Gradient_Private_Scope_Selection.md",
+      "gitBlob": "4bd74f99a9544945548d187c2d8c86e4f8817614"
+    },
+    {
+      "path": "contracts/tile-library-completion.md",
+      "gitBlob": "a46554800f457e11340167c61344bfc81e584496"
+    },
+    {
+      "path": "contracts/tile-region-integration.md",
+      "gitBlob": "b523099ae34ccec8603838dbfdc3b17216c6472e"
+    },
+    {
+      "path": "contracts/tile-render-quality.md",
+      "gitBlob": "a3299b8bfe1f400feade2e6ace46587b76ec9cc4"
+    }
+  ],
+  "note": "Only original geometry catalog and derived label index transferred; no private report text, executables, images, fonts or third-party artwork. Previous evidence not re-executed."
+}

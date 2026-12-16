@@ -1,0 +1,57 @@
+[
+  {
+    "paint": {
+      "kind": "tile",
+      "preset": "TIL-0007",
+      "channels": [
+        "color.named.white",
+        "color.semantic.ink",
+        "color.semantic.ink",
+        "color.semantic.ink"
+      ],
+      "cellPx": [
+        12,
+        12
+      ],
+      "anchorPx": [
+        0,
+        0
+      ],
+      "phaseCycles": [
+        0,
+        0
+      ],
+      "rotationDegrees": 0
+    },
+    "drawingStyle": "precise",
+    "fallback": "strict",
+    "opacity": 1
+  },
+  {
+    "paint": {
+      "kind": "gradient",
+      "preset": "aurora"
+    },
+    "drawingStyle": "precise",
+    "fallback": "strict",
+    "opacity": 1
+  },
+  {
+    "paint": {
+      "kind": "mesh",
+      "preset": "seeded-studio"
+    },
+    "drawingStyle": "precise",
+    "fallback": "allowBoundedRasterPaint",
+    "opacity": 1
+  },
+  {
+    "paint": {
+      "kind": "solid",
+      "color": "color.semantic.paper"
+    },
+    "drawingStyle": "sketch-notebook",
+    "fallback": "strict",
+    "opacity": 1
+  }
+]

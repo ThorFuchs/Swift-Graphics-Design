@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GD-R1 candidate preset binding (not a general Paint schema)",
+  "type": "object",
+  "properties": {
+    "paint": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "solid"
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^color\\.(?:named|ramp|semantic)\\.[A-Za-z0-9.]+$"
+            }
+          },
+          "required": [
+            "kind",
+            "color"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "gradient"
+            },
+            "preset": {
+              "enum": [
+                "ocean",
+                "sunset",
+                "aurora",
+                "forest",
+                "dawn",
+                "midnight",
+                "graphite",
+                "orchid",
+                "copper",
+                "ice",
+                "ember",
+                "spectrum"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "preset"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "mesh"
+            },
+            "preset": {
+              "enum": [
+                "aurora",
+                "sorbet",
+                "lagoon",
+                "seeded-studio"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "preset"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "tile"
+            },
+            "preset": {
+              "enum": [
+                "TIL-0001",
+                "TIL-0002",
+                "TIL-0003",
+                "TIL-0004",
+                "TIL-0005",
+                "TIL-0006",
+                "TIL-0007",
+                "TIL-0008",
+                "TIL-0009",
+                "TIL-0010",
+                "TIL-0011",
+                "TIL-0012",
+                "TIL-0013",
+                "TIL-0014",
+                "TIL-0015",
+                "TIL-0016",
+                "TIL-0017",
+                "TIL-0018",
+                "TIL-0019",
+                "TIL-0020",
+                "TIL-0021",
+                "TIL-0022",
+                "TIL-0023",
+                "TIL-0024",
+                "TIL-0025",
+                "TIL-0026",
+                "TIL-0027",
+                "TIL-0028",
+                "TIL-0029",
+                "TIL-0030",
+                "TIL-0031",
+                "TIL-0032",
+                "TIL-0033",
+                "TIL-0034",
+                "TIL-0035",
+                "TIL-0036",
+                "TIL-0037",
+                "TIL-0038",
+                "TIL-0039",
+                "TIL-0040",
+                "TIL-0041",
+                "TIL-0042",
+                "TIL-0043",
+                "TIL-0044",
+                "TIL-0045",
+                "TIL-0046",
+                "TIL-0047",
+                "TIL-0048",
+                "TIL-0049",
+                "TIL-0050",
+                "TIL-0051",
+                "TIL-0052",
+                "TIL-0053",
+                "TIL-0054",
+                "TIL-0055",
+                "TIL-0056",
+                "TIL-0057",
+                "TIL-0058"
+              ]
+            },
+            "channels": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^color\\.(?:named|ramp|semantic)\\.[A-Za-z0-9.]+$"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "cellPx": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 4096
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "anchorPx": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number",
+                  "minimum": -1000000,
+                  "maximum": 1000000
+                },
+                {
+                  "type": "number",
+                  "minimum": -1000000,
+                  "maximum": 1000000
+                }
+              ],
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "phaseCycles": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number",
+                  "minimum": -1000000,
+                  "maximum": 1000000
+                },
+                {
+                  "type": "number",
+                  "minimum": -1000000,
+                  "maximum": 1000000
+                }
+              ],
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "rotationDegrees": {
+              "type": "number",
+              "minimum": -360,
+              "maximum": 360
+            }
+          },
+          "required": [
+            "kind",
+            "preset",
+            "channels",
+            "cellPx",
+            "anchorPx",
+            "phaseCycles",
+            "rotationDegrees"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "drawingStyle": {
+      "enum": [
+        "precise",
+        "sketch-light",
+        "sketch-notebook"
+      ]
+    },
+    "fallback": {
+      "enum": [
+        "strict",
+        "allowBoundedRasterPaint"
+      ]
+    },
+    "opacity": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "paint",
+    "drawingStyle",
+    "fallback",
+    "opacity"
+  ],
+  "additionalProperties": false
+}

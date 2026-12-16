@@ -1,0 +1,11 @@
+engine	version_lane	linear_radial	periodic_pattern	mesh	sketch	restriction
+Observable Plot	0.6.19 candidate	B: trusted SVG defs + fill URL	B: SVG pattern defs	B: optional bounded paint image	B: Rough.js controlled mark geometry	No Swift runtime; author JS prohibited; explicit mark semantics
+Vega-Lite	6.5.0 / Vega 6.4.0	N: gradient objects linear/radial	B: scenegraph/output adapter; no native exact Tile path established	—	B: separate controlled scenegraph adapter	Theme lock; actual canvas/SVG lane; no arbitrary postprocessing
+ECharts	6.1.0	N: colorStops objects	C: decals; B: exact tile image/geometry adapter	—	B: custom controlled renderer, not standard style	Decal differs from Tile; JSON-only wrapper; theme lock
+AntV G2	5.4.8	N: linear/radial style grammar	C: built-in patterns; B: locally generated data URL or G resource	—	B: documented rough canvas/SVG plugin	Plugin is host construction not JSON; pins, seed and output unqualified
+Mermaid	12.3.0	B: optional controlled semantic paint stage	B: optional controlled semantic paint stage	—	N: look=handDrawn + handDrawnSeed	Diagram-type variation; locked theme, trusted adapter config only
+PlantUML	JS 1.2026.10	C: two-color directional gradients; no arbitrary radial	—	—	N: !option handwritten true	Seed repeatability unknown, diagram-specific support and JS port checks
+Graphviz	graphviz-pure 16.1 bridge	C: upstream two-color linear/radial	C: stripe/wedge only; B: semantic SVG adapter	—	B: semantic geometry adapter only	No assumption upstream rendering equals Rust port; striped/wedged constrained shapes
+Temporal Graphics	native candidate	P: shared analytic paint	P: tile fill for cells/events	P: optional decorative host only	P: restricted decorative borders	Calendar dates and time scales stay exact
+Cartography	native candidate	P: shared analytic paint	P: clipped region patterns	P: optional decorative host only	P: labels/frame only; not boundaries	Projection, boundaries, mark positions and geographic IDs unchanged
+Color Graphics	native candidate	P: actual authored gradient and contextual paint	P: sample card pattern/neutral contextual paint	P: optional mesh specimen or backdrop	P: frame/border only	Never recolor or distort actual swatches or gradient data
