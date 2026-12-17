@@ -55,3 +55,8 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 [Yellow River Seasons — Twenty-Four Seasons](CalendarArt/solar-terms/yellow-river/v1/README.md): 24 original term artworks, 12 derived Gregorian headers; optional real Chinese glyph plates. [Artwork-first presentation](../Design/Artwork-Presentation.md) applies across all catalogs.
 
 [Regional landscape studies — January](CalendarArt/solar-terms/regional-landscape-studies/v0/README.md): six complete, non-composited studies, three real landscapes × two painterly approaches. Not a complete monthly edition.
+
+[SOLAR-R3 annual regional production sprint](../Production/SOLAR-R3/README.md):
+commissioned work order for six full-year editions (72 planned, 66 new
+whole-picture ImageGen generations and six exact January reuses). This
+brief adds no production artworks and does not change current inventory.

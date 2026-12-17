@@ -81,3 +81,10 @@ engine admission; nothing is copied into the package automatically.
 
 Apache-2.0 for original package code and design resources. Font programs are separately licensed; no font programs are distributed in R0. Named CSS colors are standard color-name/value data; provenance is recorded in [NOTICE](NOTICE).
 
+
+## Planned artwork production
+
+[SOLAR-R3 — Regional Landscape Annual Production Sprint](Production/SOLAR-R3/README.md)
+specifies the 72-image Chinese solar-term regional annual collection.
+Six January studies serve as immutable references; the remaining 66
+paintings are a commissioned work order, not a released asset catalog.
