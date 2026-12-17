@@ -16,6 +16,7 @@ and paints, but not included in the default SwiftPM bundle.
 | [Celestial Nocturne Edition](SeasonalHeaders/celestial-nocturne/v1/README.md) | Seasonal header, decorative imaginary night sky; dark-tone | 1.0.0 | 12 | Candidate |
 | [The Old Apple Tree Edition](SeasonalHeaders/old-apple-tree/v1/README.md) | Seasonal header, temperate orchard tree at a fixed viewpoint | 1.0.0 | 12 | Candidate |
 | [The Woodland Brook Edition](SeasonalHeaders/woodland-brook/v1/README.md) | Seasonal header, temperate woodland brook at a fixed viewpoint | 1.0.0 | 12 | Candidate |
+| [The Twelve Faces of Fuji Edition](SeasonalHeaders/twelve-faces-of-fuji/v1/README.md) | Seasonal header, Lake Kawaguchi-inspired fixed-scene cycle, optional Japanese vertical month titles | 1.0.0 | 12 | Candidate |
 
 See [ART-R0](../Design/Artwork.md) for identity, selection, layout,
 distribution and qualification contracts. Consumers opt in explicitly to a
@@ -30,3 +31,5 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 [ART-R4](../Design/Artwork-R4.md) adds two editions using the same v2 schema with nine separately distributed candidate editions and 108 monthly artworks in total.
 
 [ART-R5](../Design/Artwork-R5.md) introduces two fixed-scene seasonal cycles using the same v2 schema, with eleven candidate editions and 132 monthly artworks in total.
+
+[ART-R6](../Design/Artwork-R6.md) adds a Japan-inspired fixed-scene cycle and an optional Japanese month-title specimen. Twelve candidate editions and 144 monthly artworks in total.
