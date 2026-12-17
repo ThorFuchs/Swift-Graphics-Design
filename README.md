@@ -9,14 +9,14 @@ Shared, offline design resources for Swift graphics: colors, palettes, dimension
 - 18 selected font-family candidates, with public upstream source locks, not installed or admitted fonts.
 - 58 original repeating Tile candidates, 12 gradient presets, four mesh candidates and three drawing-style presets (resource data, not qualified renderers).
 - A dependency-free Swift foundation and reproducible catalog checks.
-- ART-R0/R1/R2/R3/R4/R5/R6/R7: a separately distributed, opt-in [artwork catalog](Assets/README.md), with 156 seasonal headers in thirteen candidate editions.
+- ART-R0/R1/R2/R3/R4/R5/R6/R7/R8: a separately distributed, opt-in [artwork catalog](Assets/README.md), with 168 seasonal headers in fourteen candidate editions.
 
 See [architecture](Design/Architecture.md), [font source lock](Design/FontSources.lock.json), [qualification](Design/Qualification.md) and [resource selectors](Design/selectors.example.json).
 
-## Optional artwork (ART-R0 / ART-R1 / ART-R2 / ART-R3 / ART-R4 / ART-R5 / ART-R6 / ART-R7)
+## Optional artwork (ART-R0 / ART-R1 / ART-R2 / ART-R3 / ART-R4 / ART-R5 / ART-R6 / ART-R7 / ART-R8)
 
-[Artwork catalog](Assets/README.md) · [ART-R0 resource contract](Design/Artwork.md) · [ART-R1 presentation contract](Design/Artwork-R1.md) · [ART-R2 editions](Design/Artwork-R2.md) · [ART-R3 editions](Design/Artwork-R3.md) · [ART-R4 editions](Design/Artwork-R4.md) · [ART-R5 fixed-scene seasonal cycles](Design/Artwork-R5.md) · [ART-R6 Fujisan](Design/Artwork-R6.md) · [ART-R7 seasonal produce still lifes](Design/Artwork-R7.md).
-The candidate art pack is intentionally outside the default SwiftPM resource bundle; existing token and paint APIs are unchanged. Verify all thirteen candidate packs with `python3 Tools/verify_artwork_catalog_r7.py`.
+[Artwork catalog](Assets/README.md) · [ART-R0 resource contract](Design/Artwork.md) · [ART-R1 presentation contract](Design/Artwork-R1.md) · [ART-R2 editions](Design/Artwork-R2.md) · [ART-R3 editions](Design/Artwork-R3.md) · [ART-R4 editions](Design/Artwork-R4.md) · [ART-R5 fixed-scene seasonal cycles](Design/Artwork-R5.md) · [ART-R6 Fujisan](Design/Artwork-R6.md) · [ART-R7 seasonal produce still lifes](Design/Artwork-R7.md) · [ART-R8 wildlife vignettes](Design/Artwork-R8.md).
+The candidate art pack is intentionally outside the default SwiftPM resource bundle; existing token and paint APIs are unchanged. Verify all fourteen candidate packs with `python3 Tools/verify_artwork_catalog_r8.py`.
 
 ## Swift API
 
