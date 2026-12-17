@@ -12,6 +12,8 @@ and paints, but not included in the default SwiftPM bundle.
 | [Alpine Reverie Edition](SeasonalHeaders/alpine-reverie/v1/README.md) | Seasonal header, European Alpine landscapes | 1.0.0 | 12 | Candidate |
 | [Mediterranean Light Edition](SeasonalHeaders/mediterranean-light/v1/README.md) | Seasonal header, Mediterranean landscape | 1.0.0 | 12 | Candidate |
 | [Art Nouveau Seasons Edition](SeasonalHeaders/art-nouveau-seasons/v1/README.md) | Seasonal header, decorative Art Nouveau-inspired botanical cycle | 1.0.0 | 12 | Candidate |
+| [Woodland Whispers Edition](SeasonalHeaders/woodland-whispers/v1/README.md) | Seasonal header, European woodland animal motifs | 1.0.0 | 12 | Candidate |
+| [Celestial Nocturne Edition](SeasonalHeaders/celestial-nocturne/v1/README.md) | Seasonal header, decorative imaginary night sky; dark-tone | 1.0.0 | 12 | Candidate |
 
 See [ART-R0](../Design/Artwork.md) for identity, selection, layout,
 distribution and qualification contracts. Consumers opt in explicitly to a
@@ -21,4 +23,6 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 
 [ART-R2](../Design/Artwork-R2.md) adds two editions using the same v2 schema with measured per-asset title-safe rectangles. 
 
-[ART-R3](../Design/Artwork-R3.md) adds two editions using the same v2 schema with seven separately distributed candidate editions and 84 monthly artworks in total.
+[ART-R3](../Design/Artwork-R3.md) adds two editions using the same v2 schema and the established per-asset title treatment.
+
+[ART-R4](../Design/Artwork-R4.md) adds two editions using the same v2 schema with nine separately distributed candidate editions and 108 monthly artworks in total.
