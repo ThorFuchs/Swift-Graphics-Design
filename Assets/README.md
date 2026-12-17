@@ -53,3 +53,5 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 ## Solar-term artwork (separate catalog)
 
 [Yellow River Seasons — Twenty-Four Seasons](CalendarArt/solar-terms/yellow-river/v1/README.md): 24 original term artworks, 12 derived Gregorian headers; optional real Chinese glyph plates. [Artwork-first presentation](../Design/Artwork-Presentation.md) applies across all catalogs.
+
+[Regional landscape studies — January](CalendarArt/solar-terms/regional-landscape-studies/v0/README.md): six complete, non-composited studies, three real landscapes × two painterly approaches. Not a complete monthly edition.
