@@ -45,3 +45,7 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 [ART-R9](../Design/Artwork-R9.md) adds an astronomy-informed, data-projected zodiac constellation cycle. Fifteen candidate editions and 180 monthly artworks in total.
 
 [ART-R10](../Design/Artwork-R10.md) adds a figurative, radiant companion to the original zodiac cycle, retaining its exact constellation geometry. Sixteen candidate editions and 192 monthly artworks in total.
+
+## Calendar art discovery (outside ART-R0–R10 inventory)
+
+[LUNAR-R0: Chinese-inspired Lunar Seasons](CalendarArt/lunar-seasons/discovery-v0/README.md) — proposed new lunisolar annual-animal and seasonal-ground model; three Fire Horse specimens for editorial review. Not a qualified monthly edition and not included in the 192-image count.
