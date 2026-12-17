@@ -49,3 +49,7 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 ## Calendar art discovery (outside ART-R0–R10 inventory)
 
 [LUNAR-R0: Chinese-inspired Lunar Seasons](CalendarArt/lunar-seasons/discovery-v0/README.md) — proposed new lunisolar annual-animal and seasonal-ground model; three Fire Horse specimens for editorial review. Not a qualified monthly edition and not included in the 192-image count.
+
+## Solar-term artwork (separate catalog)
+
+[Yellow River Seasons — Twenty-Four Seasons](CalendarArt/solar-terms/yellow-river/v1/README.md): 24 original term artworks, 12 derived Gregorian headers; optional real Chinese glyph plates. [Artwork-first presentation](../Design/Artwork-Presentation.md) applies across all catalogs.

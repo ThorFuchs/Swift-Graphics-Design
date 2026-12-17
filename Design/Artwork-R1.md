@@ -6,6 +6,10 @@ introduces a separate [v2 schema](artwork-edition.v2.schema.json) and two comple
 editions (each edition is version 1.0.0). The core Swift package and default
 bundle remain unchanged.
 
+**Presentation update (2026-12-17):** [artwork-first policy](Artwork-Presentation.md)
+now governs defaults. Existing titleTreatment metadata remains valid for
+an explicit exceptional overlay only; default semantic headings are external.
+
 ## Semantics
 
 All ART-R0 selection, identity, distribution, locality, decorative accessibility
