@@ -20,6 +20,7 @@ and paints, but not included in the default SwiftPM bundle.
 | [The Seasonal Harvest Edition](SeasonalHeaders/seasonal-harvest/v1/README.md) | Seasonal header, Central European-inspired botanical produce still lifes | 1.0.0 | 12 | Candidate |
 | [The Gentle Wildlife Edition](SeasonalHeaders/gentle-wildlife/v1/README.md) | Seasonal header, Central European wildlife portraits with habitat vignettes | 1.0.0 | 12 | Candidate |
 | [The Zodiac Starlight Edition](SeasonalHeaders/zodiac-starlight/v1/README.md) | Seasonal header, classical zodiac constellations, northern temperate evening sky; dark-tone | 1.0.0 | 12 | Candidate |
+| [The Zodiac Celestial Figures Edition](SeasonalHeaders/zodiac-celestial-figures/v1/README.md) | Seasonal header, translucent classical zodiac figures and luminous data-projected constellations; dark-tone | 1.0.0 | 12 | Candidate |
 
 See [ART-R0](../Design/Artwork.md) for identity, selection, layout,
 distribution and qualification contracts. Consumers opt in explicitly to a
@@ -42,3 +43,5 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 [ART-R8](../Design/Artwork-R8.md) adds twelve single-animal watercolor vignettes with small seasonal habitat details. Fourteen candidate editions and 168 monthly artworks in total.
 
 [ART-R9](../Design/Artwork-R9.md) adds an astronomy-informed, data-projected zodiac constellation cycle. Fifteen candidate editions and 180 monthly artworks in total.
+
+[ART-R10](../Design/Artwork-R10.md) adds a figurative, radiant companion to the original zodiac cycle, retaining its exact constellation geometry. Sixteen candidate editions and 192 monthly artworks in total.
