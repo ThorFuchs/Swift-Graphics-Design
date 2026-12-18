@@ -1,7 +1,7 @@
 # Typography catalog review — Deco Stamp rights clearance
 
 **Date:** 2026-12-18  
-**State:** DESIGN INTEREST / RIGHTS HOLD — user-supplied TTF and accompanying info.txt inspected 2026-12-18; no explicit redistribution or embedding permission found, and restricted embedding independently confirmed. Not an approved or shipped font; no runtime binding, no font binary added.  
+**State:** EXCLUDED — user decision, 2026-12-18. Deco Stamp is removed from candidate admission consideration because permissive redistribution rights could not be established. User-supplied TTF and accompanying info.txt were inspected; restricted embedding independently confirmed. Retain the research as evidence only, and postage-style lettering as an open design intent, not an active selector. No font binary or runtime binding was added.  
 **Related:** [Seal spike](Typography-Catalog-Review-B06-Seal-Spike.md).
 
 ## Candidate
@@ -48,9 +48,9 @@ TTF inspection:
 - OS/2 version 1, fsType decimal 2 (hex 0x0002), **Restricted License embedding**, independently confirmed. The [OpenType specification](https://learn.microsoft.com/en-gb/typography/opentype/spec/os2#fstype) specifies explicit owner permission for modification, embedding or exchange under this setting. The technical flag does not by itself adjudicate the actual legal license; it could reflect an old export setting, but no affirmative rights document establishes that here. Do not clear the bit or otherwise work around it. [Naming table specification](https://learn.microsoft.com/en-us/typography/opentype/spec/name) defines IDs 13 and 14; their absence alone would not prove prohibition, but it does not supply a grant.
 - maxp.numGlyphs = 60; best cmap contains 53 code points, exactly U+0020, U+0041–005A, U+0061–007A. Numbers, punctuation, accented letters, eszett and euro absent. Suitable only for explicitly limited alphabetic ornamental usage if later cleared. No GSUB/GPOS tables. No synthetic change proposed.
 
-Decision remains RIGHTS HOLD. Free availability is not evidence sufficient for our redistribution/embedding/modification requirements; neither the note nor the binary establishes a permissive license. Ask the author through the previously documented public professional channel for explicit rights or an authorized OFL release (including a technically consistent embedding setting). The [OFL FAQ](https://openfontlicense.org/ofl-faq/) explains the bundling rights we seek; that license does not apply absent an actual grant. No attempt to contact the author made, no font resource or runtime admission.
+The evidence originally justified RIGHTS HOLD; the user subsequently elected to EXCLUDE Deco Stamp instead of pursuing clearance. Free availability is not evidence sufficient for our redistribution/embedding/modification requirements; neither the note nor the binary establishes a permissive license. An explicit rights grant or authorized OFL release would be necessary before any separate future reconsideration. No current outreach or clearance work is requested. The [OFL FAQ](https://openfontlicense.org/ofl-faq/) explains the bundling rights we seek; that license does not apply absent an actual grant. No attempt to contact the author made, no font resource or runtime admission.
 
-## Preferred route: ask the author
+## Historical clearance option (not pursued)
 
 Public professional [DaFont profile](https://www.dafont.com/claude.d64) offers a private-message entry. The account is historically associated with the designer; present responsiveness unverified. Ask for explicit written permission or an OFL-1.1 release covering the exact font, commercial/noncommercial usage, redistribution with software (source repo / package / apps), embedding/export, and modifications/subsets if needed. If granted, retain the actual grant and exact upstream font/licensing files, verify cmap/embedding flags, attribution, source hashes and renderer behavior. No third-party communication initiated.
 
@@ -65,4 +65,4 @@ If permission is not obtainable, preserve the design intent using a new, indepen
 
 ## Decision
 
-Reserve `effects.postage` as a proposed design intent, with Deco Stamp on **RIGHTS HOLD**. Do not claim a license, admit its binary, count it as accepted, or create an active selector. Do not modify the other pending Effects proposals or primary category count in this follow-up.
+**User decision: exclude Deco Stamp from our catalog, including its candidate shortlist and distribution.** Keep `effects.postage` only as an unbound design/backlog idea; a future independently qualified permissively licensed font or original composition can fulfill it. No further author-contact work is planned. Retain this dossier solely as historical qualification evidence. No resource/selector/count change; Deco Stamp was never admitted. The other pending Effects proposals and the 21 primary categories are unchanged.
