@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exact Artwork Selector",
+  "type": "object",
+  "properties": {
+    "collectionID": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "editionRevision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "seasonalScope": {
+      "const": "temperate-central-europe"
+    },
+    "calendarSystem": {
+      "const": "gregorian"
+    },
+    "month": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "profile": {
+      "const": "banner-3x1"
+    },
+    "assetRevision": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "collectionID",
+    "editionRevision",
+    "seasonalScope",
+    "calendarSystem",
+    "month",
+    "profile",
+    "assetRevision"
+  ],
+  "additionalProperties": false
+}
