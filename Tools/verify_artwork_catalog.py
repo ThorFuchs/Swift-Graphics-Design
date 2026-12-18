@@ -1,125 +1,176 @@
 #!/usr/bin/env python3
-"""Fail-closed offline contract and file qualification; not rights/art admission."""
+# SPDX-License-Identifier: Apache-2.0
+"""Verify the frozen ART-R0 candidate pack; use --pixel-proof to replay pixels."""
+from __future__ import annotations
+
+import argparse
+import calendar
 import hashlib
 import json
+from pathlib import Path
 import re
 import struct
-import zlib
-from pathlib import Path
-from jsonschema import Draft202012Validator, FormatChecker
+import sys
 
-ROOT = Path(__file__).resolve().parents[1] / "Design/Artwork"
-R0 = ROOT / "R0"
-MONTHS = list(range(1, 13))
-MAX_BYTES = 8 * 1024 * 1024
-MAX_EDITION_BYTES = 48 * 1024 * 1024
-SIGNATURE = b"\x89PNG\r\n\x1a\n"
+ROOT = Path(__file__).resolve().parents[1]
+EDITION = ROOT / "Assets/SeasonalHeaders/botanical-watercolor/v1"
+HEX = re.compile(r"[0-9a-f]{64}\Z")
+EDITION_ID = "art.seasonal-header.botanical-watercolor"
+SIZE = (2172, 724)
+INK = (40, 45, 37)
 
-def require(condition, message):
-    if not condition:
+
+def require(ok: bool, message: str) -> None:
+    if not ok:
         raise ValueError(message)
 
-def read_json(path):
-    def pairs(xs):
-        result = {}
-        for k, v in xs:
-            require(k not in result, f"duplicate JSON key {k} in {path}")
-            result[k] = v
-        return result
-    return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=pairs)
 
-def validator(name):
-    schema = read_json(R0 / name)
-    Draft202012Validator.check_schema(schema)
-    return Draft202012Validator(schema, format_checker=FormatChecker())
+def object_no_duplicates(pairs):
+    result = {}
+    for key, value in pairs:
+        require(key not in result, f"duplicate JSON key {key}")
+        result[key] = value
+    return result
 
-def digest(data):
+
+def read_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=object_no_duplicates)
+
+
+def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
-def validate_png(data, expected_width, expected_height):
-    require(len(data) <= MAX_BYTES and data.startswith(SIGNATURE), "PNG signature/size")
-    pos = len(SIGNATURE)
-    types = []
-    compressed = []
-    dims = None
-    while pos < len(data):
-        require(pos + 12 <= len(data), "truncated PNG chunk")
-        length, kind = struct.unpack_from(">I4s", data, pos)
-        end = pos + 12 + length
-        require(end <= len(data), "truncated PNG contents")
-        payload = data[pos+8:end-4]
-        crc, = struct.unpack_from(">I", data, end-4)
-        require(zlib.crc32(kind + payload) == crc, "PNG CRC mismatch")
-        require(kind in {b"IHDR", b"sRGB", b"IDAT", b"IEND"}, f"unadmitted PNG chunk {kind}")
-        if kind == b"IHDR":
-            require(not types and length == 13, "IHDR must be first")
-            w,h,depth,color,compress,filter_,interlace = struct.unpack(">IIBBBBB",payload)
-            require((w,h)==(expected_width,expected_height), "dimension mismatch")
-            require(1800 <= w <= 3840 and 600 <= h <= 1280 and w == 3*h, "profile bounds")
-            require((depth,color,compress,filter_,interlace)==(8,2,0,0,0), "expected opaque RGB8 noninterlaced PNG")
-            dims = (w,h)
-        elif kind == b"sRGB":
-            require(types==[b"IHDR"] and length==1 and payload[0] <= 3,"expected explicit sRGB chunk")
-        elif kind == b"IDAT":
-            require(types and types[-1] in (b"sRGB", b"IDAT"), "IDAT order")
-            compressed.append(payload)
-        elif kind == b"IEND":
-            require(types and types[-1]==b"IDAT" and not payload and end==len(data), "IEND/trailing bytes")
-        types.append(kind)
-        pos = end
-    require(dims and types[-1:]==[b"IEND"] and compressed,"incomplete PNG")
-    stride = 3*dims[0]+1
-    expected = stride*dims[1]
-    decoder=zlib.decompressobj()
-    raw=decoder.decompress(b"".join(compressed),expected+1)
-    require(len(raw)==expected and decoder.eof and not decoder.unused_data and not decoder.unconsumed_tail, "invalid or oversized raster")
-    require(all(raw[i]<=4 for i in range(0,expected,stride)), "invalid PNG filters")
 
-def validate_edition(path, check):
-    doc=read_json(path)
-    check.validate(doc)
-    assets=doc["assets"]
-    require([a["month"] for a in assets]==MONTHS, "exact ordered monthly coverage required")
-    require(len({a["assetID"] for a in assets})==12,"duplicate asset IDs")
-    require(len({a["motifID"] for a in assets})==12,"duplicate motif IDs")
-    require(len({a["file"] for a in assets})==12,"duplicate paths")
-    require(len({a["sha256"] for a in assets})==12,"duplicate asset bytes")
-    require(len({a["source"]["sha256"] for a in assets})==12,"duplicate source bytes")
-    expected=set()
-    total=0
-    for a in assets:
-        m=a["month"]
-        identity=f'{doc["collectionID"]}@{doc["editionRevision"]}@{m:02d}@{doc["profile"]}@{a["assetRevision"]}'
-        require(a["assetID"]==identity and a["file"].startswith(f"masters/{m:02d}-"),"asset identity / slot mismatch")
-        file=path.parent / a["file"]
-        require(not file.is_symlink() and file.resolve().is_relative_to(path.parent.resolve()),"unsafe asset path")
-        require(0<file.stat().st_size<=MAX_BYTES and file.stat().st_size==a["byteCount"],"byte count mismatch")
-        data=file.read_bytes()
-        require(digest(data)==a["sha256"],"digest mismatch")
-        validate_png(data,a["width"],a["height"])
-        require(a["source"]["width"]==a["width"] and a["source"]["height"]==a["height"],"native master cannot be resampled")
-        total+=len(data)
-        expected.add(file.resolve())
-    require(total<=MAX_EDITION_BYTES,"edition byte budget")
-    require({p.resolve() for p in (path.parent/"masters").iterdir()}==expected,"unindexed assets")
-    print(f'ART_EDITION_PASS collection={doc["collectionID"]} revision={doc["editionRevision"]} slots=12 bytes={total} status=review-candidate')
+def jpeg_info(data: bytes) -> tuple[tuple[int, int], bytes]:
+    """Bounded pre-scan structural check, not a JPEG decoder."""
+    require(data[:2] == b"\xff\xd8" and data[-2:] == b"\xff\xd9", "JPEG boundaries")
+    pos = 2
+    size = None
+    profiles = {}
+    profile_parts = None
+    seen_scan = False
+    while pos < len(data) - 2:
+        require(data[pos] == 255, "JPEG marker")
+        while pos < len(data) and data[pos] == 255:
+            pos += 1
+        require(pos + 3 <= len(data), "truncated JPEG")
+        marker = data[pos]
+        pos += 1
+        length = struct.unpack_from(">H", data, pos)[0]
+        require(length >= 2 and pos + length <= len(data), "JPEG segment length")
+        payload = data[pos + 2:pos + length]
+        pos += length
+        if marker == 0xDA:
+            seen_scan = True
+            break
+        if marker in (0xC0, 0xC2):
+            require(len(payload) >= 6 and payload[0] == 8 and payload[5] == 3,
+                    "expected 8-bit three-component JPEG")
+            height, width = struct.unpack_from(">HH", payload, 1)
+            require(size is None, "duplicate JPEG frame")
+            size = (width, height)
+        if marker == 0xE2 and payload.startswith(b"ICC_PROFILE\x00"):
+            require(len(payload) >= 14, "truncated ICC marker")
+            index, count = payload[12:14]
+            require(1 <= index <= count and index not in profiles, "bad ICC sequence")
+            require(profile_parts in (None, count), "bad ICC count")
+            profile_parts = count
+            profiles[index] = payload[14:]
+    require(seen_scan and size is not None, "missing JPEG frame/scan")
+    require(profile_parts is not None and len(profiles) == profile_parts, "missing ICC")
+    icc = b"".join(profiles[i] for i in range(1, profile_parts + 1))
+    require(len(icc) >= 128 and icc[16:20] == b"RGB " and icc[36:40] == b"acsp",
+            "expected RGB ICC")
+    return size, icc
 
-def main():
-    edition=validator("edition.schema.json")
-    selector=validator("selector.schema.json")
-    selector.validate(read_json(R0/"selector.example.json"))
-    plan=read_json(R0/"production-plan.json")
-    require(plan["status"]=="plan-only" and len(plan["collections"])==8,"invalid scope")
-    require(len({c["id"] for c in plan["collections"]})==8,"duplicate collection")
-    for collection in plan["collections"]:
-        require(re.fullmatch(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*",collection["id"]) is not None, "invalid collection ID")
-        require([m["month"] for m in collection["months"]]==MONTHS,"planned slots missing")
-    print("ART_R0_PASS collections=8 planned_slots=96")
-    paths=sorted(ROOT.glob("R*/**/edition.json"))
-    for path in paths:
-        require(read_json(path)["collectionID"] in {c["id"] for c in plan["collections"]},"unplanned collection")
-        validate_edition(path,edition)
-    print(f"ART_CATALOG_PASS editions={len(paths)} candidate_assets={len(paths)*12}")
 
-if __name__=="__main__":
-    main()
+def luminance(rgb):
+    def linear(c):
+        c /= 255
+        return c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4
+    return sum(k * linear(v) for k, v in zip((.2126, .7152, .0722), rgb))
+
+
+def verify(pixel_proof: bool):
+    catalog = read_json(EDITION / "catalog.json")
+    proof = read_json(EDITION / "qualification.json")
+    require(catalog["schema"] == "rhoe.artwork-edition.v1" and catalog["editionId"] == EDITION_ID
+            and catalog["version"] == "1.0.0" and catalog["status"] == "candidate",
+            "edition identity/version/status")
+    require(catalog["role"] == "seasonal.header" and
+            catalog["distribution"] == "opt-in-repository-assets", "role/distribution")
+    require(catalog["calendarMapping"] == {
+        "calendar": "gregorian", "granularity": "month",
+        "seasonalProfile": "temperate-central-europe", "hemisphere": "north",
+        "fallback": "no-artwork", "crossMonthPolicy": "caller-selects-explicit-reference-date"
+    }, "calendar mapping")
+    presentation = catalog["presentation"]
+    require(presentation["aspectRatio"] == [3, 1] and presentation["titleSafeRect"] ==
+            {"x": .34, "y": .20, "width": .32, "height": .60}
+            and presentation["colorSpace"] == "sRGB" and presentation["alpha"] is False
+            and presentation["decorative"] is True and presentation["textEmbedded"] is False
+            and presentation["defaultTextColor"] == "#282D25"
+            and presentation["fallback"] == "no-artwork", "presentation contract")
+    entries = catalog["assets"]
+    witnesses = proof["images"]
+    require(len(entries) == len(witnesses) == 12, "exactly twelve entries")
+    delivery_shas, source_shas, paths = set(), set(), set()
+    total = 0
+    for month, (entry, witness) in enumerate(zip(entries, witnesses), 1):
+        expected = f"images/{month:02d}-{calendar.month_name[month].lower()}.jpg"
+        require(entry["month"] == witness["month"] == month and
+                entry["id"] == f"{EDITION_ID}.{month:02d}" and
+                entry["path"] == expected, f"month {month} identity")
+        require(entry["mediaType"] == "image/jpeg" and
+                (entry["widthPx"], entry["heightPx"]) == SIZE, f"month {month} format")
+        require(all(entry["titles"].get(lang) for lang in ("en", "de")) and entry["description"],
+                f"month {month} descriptions")
+        for field in ("sha256", "sourceSha256"):
+            require(isinstance(entry[field], str) and HEX.fullmatch(entry[field]) is not None,
+                    f"month {month} digest syntax")
+        path = EDITION / expected
+        require(not path.is_symlink() and path.is_file() and path.resolve().parent == (EDITION / "images").resolve(),
+                f"month {month} unsafe path")
+        data = path.read_bytes()
+        require(0 < len(data) <= 1_000_000 and len(data) == entry["byteCount"] == witness["deliveryBytes"],
+                f"month {month} byte count/bound")
+        require(sha(data) == entry["sha256"], f"month {month} checksum")
+        size, icc = jpeg_info(data)
+        require(size == SIZE and witness["size"] == list(SIZE) and
+                sha(icc) == witness["iccSha256"], f"month {month} JPEG/ICC mismatch")
+        if pixel_proof:
+            from PIL import Image, ImageCms
+            import io
+            with Image.open(path) as image:
+                image.load()
+                require(image.mode == "RGB" and image.size == SIZE, f"month {month} decoder")
+                require("srgb" in ImageCms.getProfileDescription(
+                    ImageCms.ImageCmsProfile(io.BytesIO(image.info["icc_profile"]))).lower(),
+                    f"month {month} sRGB profile")
+                w, h = SIZE
+                roi = image.crop((int(w*.34), int(h*.20), int(w*.66), int(h*.80)))
+                ratio = (min(map(luminance, roi.getdata())) + .05) / (luminance(INK) + .05)
+                require(ratio >= 4.5 and abs(round(ratio, 3) - witness["minContrastWith282d25"]) <= .002,
+                        f"month {month} pixel witness")
+        require(witness["minContrastWith282d25"] >= 4.5, f"month {month} contrast receipt")
+        paths.add(expected)
+        delivery_shas.add(entry["sha256"])
+        source_shas.add(entry["sourceSha256"])
+        total += len(data)
+    require(len(delivery_shas) == len(source_shas) == 12, "distinct source/delivery content")
+    require(paths == {f"images/{p.name}" for p in (EDITION / "images").iterdir()}, "directory inventory")
+    require(total == proof["checks"]["totalDeliveryBytes"] and total <= 12_000_000, "pack byte total")
+    return {"status": "PASS", "edition": EDITION_ID, "assets": 12,
+            "deliveryBytes": total, "pixelProofReplayed": pixel_proof,
+            "minimumRecordedContrast": min(w["minContrastWith282d25"] for w in witnesses)}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--pixel-proof", action="store_true", help="decode with Pillow and replay contrast")
+    args = parser.parse_args()
+    try:
+        print(json.dumps(verify(args.pixel_proof), indent=2))
+    except (OSError, KeyError, TypeError, ValueError, ImportError, struct.error) as error:
+        print(f"FAIL: {error}", file=sys.stderr)
+        sys.exit(1)

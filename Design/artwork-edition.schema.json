@@ -1,0 +1,308 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ART-R0 monthly artwork edition (candidate)",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "rhoe.artwork-edition.v1"
+    },
+    "editionId": {
+      "type": "string",
+      "pattern": "^art\\.seasonal-header\\.[a-z0-9-]+$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "const": "candidate"
+    },
+    "displayName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "const": "seasonal.header"
+    },
+    "calendarMapping": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "const": "gregorian"
+        },
+        "granularity": {
+          "const": "month"
+        },
+        "seasonalProfile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hemisphere": {
+          "enum": [
+            "north",
+            "south",
+            "not-applicable"
+          ]
+        },
+        "fallback": {
+          "const": "no-artwork"
+        },
+        "crossMonthPolicy": {
+          "const": "caller-selects-explicit-reference-date"
+        }
+      },
+      "required": [
+        "calendar",
+        "granularity",
+        "seasonalProfile",
+        "hemisphere",
+        "fallback",
+        "crossMonthPolicy"
+      ]
+    },
+    "presentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "aspectRatio": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "titleSafeRect": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "width": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "height": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "x",
+            "y",
+            "width",
+            "height"
+          ]
+        },
+        "rectCoordinateSystem": {
+          "const": "normalized-top-left-y-down"
+        },
+        "focalPoint": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "preferredFit": {
+          "const": "contain"
+        },
+        "defaultTextColor": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "decorative": {
+          "const": true
+        },
+        "textEmbedded": {
+          "const": false
+        },
+        "colorSpace": {
+          "const": "sRGB"
+        },
+        "alpha": {
+          "const": false
+        },
+        "theme": {
+          "const": "light-artwork"
+        },
+        "fallback": {
+          "const": "no-artwork"
+        }
+      },
+      "required": [
+        "aspectRatio",
+        "titleSafeRect",
+        "rectCoordinateSystem",
+        "focalPoint",
+        "preferredFit",
+        "defaultTextColor",
+        "decorative",
+        "textEmbedded",
+        "colorSpace",
+        "alpha",
+        "theme",
+        "fallback"
+      ]
+    },
+    "distribution": {
+      "const": "opt-in-repository-assets"
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generatedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "sourceFormat": {
+          "const": "image/png"
+        },
+        "sourceColorAssumption": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deliveryEncoding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceMastersDistributed": {
+          "const": false
+        },
+        "promptRecord": {
+          "const": "prompts.md"
+        },
+        "licenseReview": {
+          "const": "repository-maintainer-review-required-before-release"
+        }
+      },
+      "required": [
+        "method",
+        "generatedOn",
+        "sourceFormat",
+        "sourceColorAssumption",
+        "deliveryEncoding",
+        "sourceMastersDistributed",
+        "promptRecord",
+        "licenseReview"
+      ]
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^art\\.seasonal-header\\.[a-z0-9-]+\\.(0[1-9]|1[0-2])$"
+          },
+          "month": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "titles": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "de"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^images/(0[1-9]|1[0-2])-[a-z]+\\.jpg$"
+          },
+          "widthPx": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "heightPx": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "mediaType": {
+            "const": "image/jpeg"
+          },
+          "byteCount": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000000
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "sourceSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "id",
+          "month",
+          "titles",
+          "description",
+          "path",
+          "widthPx",
+          "heightPx",
+          "mediaType",
+          "byteCount",
+          "sha256",
+          "sourceSha256"
+        ]
+      },
+      "minItems": 12,
+      "maxItems": 12
+    }
+  },
+  "required": [
+    "schema",
+    "editionId",
+    "version",
+    "status",
+    "displayName",
+    "role",
+    "calendarMapping",
+    "presentation",
+    "distribution",
+    "provenance",
+    "assets"
+  ]
+}
