@@ -1,0 +1,2199 @@
+{
+  "wave": "FV-Q01",
+  "status": "LINUX_RASTER_QA_NOT_RUNTIME_ADMISSION",
+  "environment": {
+    "Pillow": "13.0.0",
+    "fontTools": "4.61.1",
+    "FreeType": "2.14.3",
+    "RAQM": "0.11.0"
+  },
+  "sizesPx": [
+    12,
+    16,
+    24,
+    36,
+    72
+  ],
+  "bodySample": "Vogelzug im Frühling · Zürich, 18. März 2026",
+  "metricSample": "ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789",
+  "measurements": [
+    {
+      "id": "sourcesans3",
+      "family": "Source Sans 3",
+      "comparator": false,
+      "regular": "SourceSans3[wght].ttf",
+      "bold": "SourceSans3[wght].ttf",
+      "italic": "SourceSans3-Italic[wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 200.0,
+          "default": 200.0,
+          "maximum": 900.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "SourceSans3-Italic[wght].ttf": {},
+        "SourceSans3[wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 433.5,
+        "referenceAdvancePx": 776.3,
+        "xInkHeightPx": 12,
+        "capInkHeightPx": 16,
+        "digitsDefault": {
+          "advancesPx": [
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219,
+            11.9219
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 478,
+      "nominalCapHeight": 660,
+      "openTypeFeatures": [
+        "aalt",
+        "c2sc",
+        "case",
+        "ccmp",
+        "cv01",
+        "cv02",
+        "cv03",
+        "cv04",
+        "cv05",
+        "cv06",
+        "cv07",
+        "cv08",
+        "cv09",
+        "cv10",
+        "cv11",
+        "cv12",
+        "cv13",
+        "cv14",
+        "cv15",
+        "cv16",
+        "cv17",
+        "cv18",
+        "cv19",
+        "dlig",
+        "dnom",
+        "frac",
+        "hlig",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "onum",
+        "ordn",
+        "pnum",
+        "salt",
+        "sinf",
+        "size",
+        "smcp",
+        "ss01",
+        "ss02",
+        "ss03",
+        "ss04",
+        "ss05",
+        "ss06",
+        "ss07",
+        "ss08",
+        "ss09",
+        "ss10",
+        "subs",
+        "sups",
+        "titl",
+        "zero"
+      ]
+    },
+    {
+      "id": "ibmplexsans",
+      "family": "IBM Plex Sans",
+      "comparator": false,
+      "regular": "IBMPlexSans[wdth,wght].ttf",
+      "bold": "IBMPlexSans[wdth,wght].ttf",
+      "italic": "IBMPlexSans-Italic[wdth,wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 400.0,
+          "maximum": 700.0
+        },
+        {
+          "tag": "wdth",
+          "minimum": 75.0,
+          "default": 100.0,
+          "maximum": 100.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "IBMPlexSans-Italic[wdth,wght].ttf": {},
+        "IBMPlexSans[wdth,wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 478.89,
+        "referenceAdvancePx": 864.8,
+        "xInkHeightPx": 12,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 516,
+      "nominalCapHeight": 698,
+      "openTypeFeatures": [
+        "aalt",
+        "ccmp",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "lnum",
+        "locl",
+        "mark",
+        "numr",
+        "onum",
+        "ordn",
+        "rvrn",
+        "salt",
+        "sinf",
+        "ss01",
+        "ss02",
+        "ss03",
+        "ss04",
+        "ss05",
+        "ss06",
+        "subs",
+        "sups",
+        "zero"
+      ]
+    },
+    {
+      "id": "libertinussans",
+      "family": "Libertinus Sans",
+      "comparator": false,
+      "regular": "LibertinusSans-Regular.ttf",
+      "bold": "LibertinusSans-Bold.ttf",
+      "italic": "LibertinusSans-Italic.ttf",
+      "axes": [],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "LibertinusSans-Bold.ttf": {},
+        "LibertinusSans-Italic.ttf": {},
+        "LibertinusSans-Regular.ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 441.27,
+        "referenceAdvancePx": 807.59,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 18,
+        "digitsDefault": {
+          "advancesPx": [
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562,
+            11.1562
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 460,
+      "nominalCapHeight": 658,
+      "openTypeFeatures": [
+        "cpsp",
+        "kern",
+        "mark"
+      ]
+    },
+    {
+      "id": "roboto",
+      "family": "Roboto",
+      "comparator": false,
+      "regular": "Roboto[wdth,wght].ttf",
+      "bold": "Roboto[wdth,wght].ttf",
+      "italic": "Roboto-Italic[wdth,wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 400.0,
+          "maximum": 900.0
+        },
+        {
+          "tag": "wdth",
+          "minimum": 75.0,
+          "default": 100.0,
+          "maximum": 100.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "Roboto-Italic[wdth,wght].ttf": {},
+        "Roboto[wdth,wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 473.11,
+        "referenceAdvancePx": 853.8,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844,
+            13.4844
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 2048,
+      "nominalXHeight": 1082,
+      "nominalCapHeight": 1456,
+      "openTypeFeatures": [
+        "c2sc",
+        "ccmp",
+        "cpsp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "lnum",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "onum",
+        "pnum",
+        "smcp",
+        "ss01",
+        "ss02",
+        "ss03",
+        "ss04",
+        "ss05",
+        "ss06",
+        "ss07",
+        "subs",
+        "sups",
+        "tnum"
+      ]
+    },
+    {
+      "id": "inter",
+      "family": "Inter",
+      "comparator": false,
+      "regular": "Inter[opsz,wght].ttf",
+      "bold": "Inter[opsz,wght].ttf",
+      "italic": "Inter-Italic[opsz,wght].ttf",
+      "axes": [
+        {
+          "tag": "opsz",
+          "minimum": 14.0,
+          "default": 14.0,
+          "maximum": 32.0
+        },
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 400.0,
+          "maximum": 900.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "Inter-Italic[opsz,wght].ttf": {},
+        "Inter[opsz,wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 505.8,
+        "referenceAdvancePx": 914.75,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            15.1406,
+            9.7656,
+            14.6406,
+            14.8281,
+            15.5,
+            14.2344,
+            14.8906,
+            13.5781,
+            14.8438,
+            14.8906
+          ],
+          "spreadPx": 5.7344,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            15.5625,
+            15.5625,
+            15.5625,
+            15.5625,
+            15.5625,
+            15.5625,
+            15.5625,
+            15.5625,
+            15.5625,
+            15.5625
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [
+        [
+          "I",
+          "l"
+        ]
+      ],
+      "unitsPerEm": 2048,
+      "nominalXHeight": 1118,
+      "nominalCapHeight": 1490,
+      "openTypeFeatures": [
+        "aalt",
+        "calt",
+        "case",
+        "ccmp",
+        "cpsp",
+        "cv01",
+        "cv02",
+        "cv03",
+        "cv04",
+        "cv05",
+        "cv06",
+        "cv07",
+        "cv08",
+        "cv09",
+        "cv10",
+        "cv11",
+        "cv12",
+        "cv13",
+        "cv14",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "pnum",
+        "salt",
+        "sinf",
+        "ss01",
+        "ss02",
+        "ss03",
+        "ss04",
+        "ss05",
+        "ss06",
+        "ss07",
+        "ss08",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ]
+    },
+    {
+      "id": "montserrat",
+      "family": "Montserrat",
+      "comparator": false,
+      "regular": "Montserrat[wght].ttf",
+      "bold": "Montserrat[wght].ttf",
+      "italic": "Montserrat-Italic[wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 100.0,
+          "maximum": 900.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "Montserrat-Italic[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΜΝΞΟΠΡΣΤΥΦΨαβγδεζηθικνξορστυφψωάέήίόύώϊϋς"
+        },
+        "Montserrat[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΜΝΞΟΠΡΣΤΥΦΨαβγδεζηθικνξορστυφψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 525.11,
+        "referenceAdvancePx": 952.58,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            15.8906,
+            8.6562,
+            13.625,
+            13.5312,
+            15.8594,
+            13.5781,
+            14.6094,
+            14.1406,
+            15.3125,
+            14.6094
+          ],
+          "spreadPx": 7.2344,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            16.7969,
+            16.7969,
+            16.7969,
+            16.7969,
+            16.7969,
+            16.7969,
+            16.7969,
+            16.7969,
+            16.7969,
+            16.7969
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 517,
+      "nominalCapHeight": 700,
+      "openTypeFeatures": [
+        "aalt",
+        "c2sc",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "lnum",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "onum",
+        "ordn",
+        "pnum",
+        "rvrn",
+        "sinf",
+        "smcp",
+        "ss01",
+        "subs",
+        "sups",
+        "tnum"
+      ]
+    },
+    {
+      "id": "spacegrotesk",
+      "family": "Space Grotesk",
+      "comparator": false,
+      "regular": "SpaceGrotesk[wght].ttf",
+      "bold": "SpaceGrotesk[wght].ttf",
+      "italic": null,
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 300.0,
+          "default": 300.0,
+          "maximum": 700.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "SpaceGrotesk[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 497.44,
+        "referenceAdvancePx": 888.78,
+        "xInkHeightPx": 12,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            15.3906,
+            10.0312,
+            14.4688,
+            14.5,
+            15.0,
+            14.375,
+            14.6875,
+            13.5312,
+            14.9531,
+            14.6875
+          ],
+          "spreadPx": 5.3594,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 486,
+      "nominalCapHeight": 700,
+      "openTypeFeatures": [
+        "aalt",
+        "case",
+        "ccmp",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "lnum",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "onum",
+        "ordn",
+        "pnum",
+        "salt",
+        "sinf",
+        "ss01",
+        "ss02",
+        "ss03",
+        "ss04",
+        "ss05",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ]
+    },
+    {
+      "id": "firasans",
+      "family": "Fira Sans",
+      "comparator": false,
+      "regular": "FiraSans-Regular.ttf",
+      "bold": "FiraSans-Bold.ttf",
+      "italic": "FiraSans-Italic.ttf",
+      "axes": [],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "FiraSans-Black.ttf": {},
+        "FiraSans-BlackItalic.ttf": {},
+        "FiraSans-Bold.ttf": {},
+        "FiraSans-BoldItalic.ttf": {},
+        "FiraSans-ExtraBold.ttf": {},
+        "FiraSans-ExtraBoldItalic.ttf": {},
+        "FiraSans-ExtraLight.ttf": {},
+        "FiraSans-ExtraLightItalic.ttf": {},
+        "FiraSans-Italic.ttf": {},
+        "FiraSans-Light.ttf": {},
+        "FiraSans-LightItalic.ttf": {},
+        "FiraSans-Medium.ttf": {},
+        "FiraSans-MediumItalic.ttf": {},
+        "FiraSans-Regular.ttf": {},
+        "FiraSans-SemiBold.ttf": {},
+        "FiraSans-SemiBoldItalic.ttf": {},
+        "FiraSans-Thin.ttf": {},
+        "FiraSans-ThinItalic.ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 465.72,
+        "referenceAdvancePx": 809.94,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            13.3906,
+            10.3906,
+            11.875,
+            11.9688,
+            12.7656,
+            12.0312,
+            12.7969,
+            10.6562,
+            13.2188,
+            12.5938
+          ],
+          "spreadPx": 3.0,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            13.4375,
+            13.4375,
+            13.4375,
+            13.4375,
+            13.4375,
+            13.4375,
+            13.4375,
+            13.4375,
+            13.4375,
+            13.4375
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 527,
+      "nominalCapHeight": 689,
+      "openTypeFeatures": [
+        "aalt",
+        "c2sc",
+        "calt",
+        "case",
+        "ccmp",
+        "cpsp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "lnum",
+        "locl",
+        "mark",
+        "mgrk",
+        "mkmk",
+        "numr",
+        "onum",
+        "ordn",
+        "pnum",
+        "salt",
+        "smcp",
+        "ss01",
+        "ss02",
+        "ss03",
+        "ss04",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ]
+    },
+    {
+      "id": "quicksand",
+      "family": "Quicksand",
+      "comparator": false,
+      "regular": "Quicksand[wght].ttf",
+      "bold": "Quicksand[wght].ttf",
+      "italic": null,
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 300.0,
+          "default": 300.0,
+          "maximum": 700.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "Quicksand[wght].ttf": {
+          "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 479.44,
+        "referenceAdvancePx": 871.5,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            14.2812,
+            8.875,
+            13.2969,
+            12.5781,
+            12.6406,
+            13.0781,
+            12.9062,
+            12.3125,
+            12.9531,
+            13.3906
+          ],
+          "spreadPx": 5.4062,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            14.2812,
+            8.875,
+            13.2969,
+            12.5781,
+            12.6406,
+            13.0781,
+            12.9062,
+            12.3125,
+            12.9531,
+            13.3906
+          ],
+          "spreadPx": 5.4062,
+          "tabular": false
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 503,
+      "nominalCapHeight": 700,
+      "openTypeFeatures": [
+        "aalt",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "sinf",
+        "ss01",
+        "subs",
+        "sups",
+        "zero"
+      ]
+    },
+    {
+      "id": "encodesansexpanded",
+      "family": "Encode Sans Expanded",
+      "comparator": false,
+      "regular": "EncodeSansExpanded-Regular.ttf",
+      "bold": "EncodeSansExpanded-Bold.ttf",
+      "italic": null,
+      "axes": [],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "EncodeSansExpanded-Black.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-Bold.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-ExtraBold.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-ExtraLight.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-Light.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-Medium.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-Regular.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-SemiBold.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "EncodeSansExpanded-Thin.ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 525.92,
+        "referenceAdvancePx": 953.38,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            16.9688,
+            10.375,
+            13.4688,
+            13.5938,
+            15.8438,
+            13.7969,
+            15.5312,
+            12.6875,
+            16.9688,
+            15.5312
+          ],
+          "spreadPx": 6.5938,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            15.125,
+            15.125,
+            15.125,
+            15.125,
+            15.125,
+            15.125,
+            15.125,
+            15.125,
+            15.125,
+            15.125
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 2000,
+      "nominalXHeight": 1085,
+      "nominalCapHeight": 1480,
+      "openTypeFeatures": [
+        "aalt",
+        "c2sc",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "lnum",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "onum",
+        "ordn",
+        "pnum",
+        "smcp",
+        "subs",
+        "sups",
+        "tnum"
+      ]
+    },
+    {
+      "id": "atkinsonhyperlegiblenext",
+      "family": "Atkinson Hyperlegible Next",
+      "comparator": false,
+      "regular": "AtkinsonHyperlegibleNext[wght].ttf",
+      "bold": "AtkinsonHyperlegibleNext[wght].ttf",
+      "italic": "AtkinsonHyperlegibleNext-Italic[wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 200.0,
+          "default": 400.0,
+          "maximum": 800.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "AtkinsonHyperlegibleNext-Italic[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "AtkinsonHyperlegibleNext[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 473.5,
+        "referenceAdvancePx": 845.59,
+        "xInkHeightPx": 12,
+        "capInkHeightPx": 16,
+        "digitsDefault": {
+          "advancesPx": [
+            15.5469,
+            9.7656,
+            13.1562,
+            13.8281,
+            14.7344,
+            14.1094,
+            14.3594,
+            12.2344,
+            14.7656,
+            14.2812
+          ],
+          "spreadPx": 5.7813,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            15.1719,
+            15.1719,
+            15.1719,
+            15.1719,
+            15.1719,
+            15.1719,
+            15.1719,
+            15.1719,
+            15.1719,
+            15.1719
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 496,
+      "nominalCapHeight": 668,
+      "openTypeFeatures": [
+        "aalt",
+        "case",
+        "ccmp",
+        "frac",
+        "kern",
+        "locl",
+        "mark",
+        "mkmk",
+        "ordn",
+        "pnum",
+        "sups",
+        "tnum"
+      ]
+    },
+    {
+      "id": "robotoflex",
+      "family": "Roboto Flex",
+      "comparator": true,
+      "regular": "RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf",
+      "bold": "RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf",
+      "italic": null,
+      "axes": [
+        {
+          "tag": "opsz",
+          "minimum": 8.0,
+          "default": 14.0,
+          "maximum": 144.0
+        },
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 400.0,
+          "maximum": 1000.0
+        },
+        {
+          "tag": "GRAD",
+          "minimum": -200.0,
+          "default": 0.0,
+          "maximum": 150.0
+        },
+        {
+          "tag": "wdth",
+          "minimum": 25.0,
+          "default": 100.0,
+          "maximum": 151.0
+        },
+        {
+          "tag": "slnt",
+          "minimum": -10.0,
+          "default": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "tag": "XOPQ",
+          "minimum": 27.0,
+          "default": 96.0,
+          "maximum": 175.0
+        },
+        {
+          "tag": "YOPQ",
+          "minimum": 25.0,
+          "default": 79.0,
+          "maximum": 135.0
+        },
+        {
+          "tag": "XTRA",
+          "minimum": 323.0,
+          "default": 468.0,
+          "maximum": 603.0
+        },
+        {
+          "tag": "YTUC",
+          "minimum": 528.0,
+          "default": 712.0,
+          "maximum": 760.0
+        },
+        {
+          "tag": "YTLC",
+          "minimum": 416.0,
+          "default": 514.0,
+          "maximum": 570.0
+        },
+        {
+          "tag": "YTAS",
+          "minimum": 649.0,
+          "default": 750.0,
+          "maximum": 854.0
+        },
+        {
+          "tag": "YTDE",
+          "minimum": -305.0,
+          "default": -203.0,
+          "maximum": -98.0
+        },
+        {
+          "tag": "YTFI",
+          "minimum": 560.0,
+          "default": 738.0,
+          "maximum": 788.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 475.7,
+        "referenceAdvancePx": 848.72,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469,
+            13.5469
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 2048,
+      "nominalXHeight": 1052,
+      "nominalCapHeight": 1456,
+      "openTypeFeatures": [
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "pnum",
+        "rvrn"
+      ]
+    },
+    {
+      "id": "jost",
+      "family": "Jost",
+      "comparator": true,
+      "regular": "Jost[wght].ttf",
+      "bold": "Jost[wght].ttf",
+      "italic": "Jost-Italic[wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 400.0,
+          "maximum": 900.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "Jost-Italic[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "Jost[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 470.2,
+        "referenceAdvancePx": 823.03,
+        "xInkHeightPx": 11,
+        "capInkHeightPx": 16,
+        "digitsDefault": {
+          "advancesPx": [
+            14.4062,
+            10.7969,
+            13.6562,
+            13.1094,
+            13.9844,
+            13.5312,
+            13.8281,
+            12.5938,
+            13.1094,
+            13.8281
+          ],
+          "spreadPx": 3.6093,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            13.9219,
+            13.9219,
+            13.9219,
+            13.9219,
+            13.9219,
+            13.9219,
+            13.9219,
+            13.9219,
+            13.9219,
+            13.9219
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 460,
+      "nominalCapHeight": 700,
+      "openTypeFeatures": [
+        "kern",
+        "ss01",
+        "tnum"
+      ]
+    },
+    {
+      "id": "comfortaa",
+      "family": "Comfortaa",
+      "comparator": true,
+      "regular": "Comfortaa[wght].ttf",
+      "bold": "Comfortaa[wght].ttf",
+      "italic": null,
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 300.0,
+          "default": 400.0,
+          "maximum": 700.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "Comfortaa[wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 537.91,
+        "referenceAdvancePx": 958.19,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 18,
+        "digitsDefault": {
+          "advancesPx": [
+            13.7031,
+            9.0781,
+            13.9375,
+            14.0469,
+            15.5312,
+            15.0469,
+            13.8906,
+            13.625,
+            14.2344,
+            13.8906
+          ],
+          "spreadPx": 6.4531,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            13.7031,
+            9.0781,
+            13.9375,
+            14.0469,
+            15.5312,
+            15.0469,
+            13.8906,
+            13.625,
+            14.2344,
+            13.8906
+          ],
+          "spreadPx": 6.4531,
+          "tabular": false
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 547,
+      "nominalCapHeight": 781,
+      "openTypeFeatures": [
+        "aalt",
+        "ccmp",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "rvrn",
+        "salt",
+        "ss01",
+        "sups"
+      ]
+    },
+    {
+      "id": "manrope",
+      "family": "Manrope",
+      "comparator": true,
+      "regular": "Manrope[wght].ttf",
+      "bold": "Manrope[wght].ttf",
+      "italic": null,
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 200.0,
+          "default": 200.0,
+          "maximum": 800.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "Manrope[wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 474.44,
+        "referenceAdvancePx": 861.52,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            14.6406,
+            9.3594,
+            13.6875,
+            13.2656,
+            14.1406,
+            13.8594,
+            14.8906,
+            12.0469,
+            13.9375,
+            14.8906
+          ],
+          "spreadPx": 5.5312,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875,
+            14.875
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [
+        [
+          "I",
+          "l"
+        ]
+      ],
+      "unitsPerEm": 2000,
+      "nominalXHeight": 1080,
+      "nominalCapHeight": 1440,
+      "openTypeFeatures": [
+        "aalt",
+        "calt",
+        "case",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "numr",
+        "ordn",
+        "pnum",
+        "sinf",
+        "subs",
+        "sups",
+        "tnum"
+      ]
+    },
+    {
+      "id": "commissioner",
+      "family": "Commissioner",
+      "comparator": true,
+      "regular": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+      "bold": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+      "italic": null,
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 100.0,
+          "maximum": 900.0
+        },
+        {
+          "tag": "slnt",
+          "minimum": -12.0,
+          "default": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "tag": "FLAR",
+          "minimum": 0.0,
+          "default": 0.0,
+          "maximum": 100.0
+        },
+        {
+          "tag": "VOLM",
+          "minimum": 0.0,
+          "default": 0.0,
+          "maximum": 100.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": true,
+      "allProbeGaps": {
+        "Commissioner[FLAR,VOLM,slnt,wght].ttf": {}
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 472.95,
+        "referenceAdvancePx": 888.72,
+        "xInkHeightPx": 12,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            15.6562,
+            10.2656,
+            13.3125,
+            13.6875,
+            14.4062,
+            13.7812,
+            14.5625,
+            12.6719,
+            14.5625,
+            14.5625
+          ],
+          "spreadPx": 5.3906,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            15.6562,
+            10.2656,
+            13.3125,
+            13.6875,
+            14.4062,
+            13.7812,
+            14.5625,
+            12.6719,
+            14.5625,
+            14.5625
+          ],
+          "spreadPx": 5.3906,
+          "tabular": false
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 2000,
+      "nominalXHeight": 988,
+      "nominalCapHeight": 1426,
+      "openTypeFeatures": [
+        "aalt",
+        "calt",
+        "case",
+        "ccmp",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "rvrn",
+        "sinf",
+        "ss02",
+        "subs",
+        "sups"
+      ]
+    },
+    {
+      "id": "inclusivesans",
+      "family": "Inclusive Sans",
+      "comparator": true,
+      "regular": "InclusiveSans[wght].ttf",
+      "bold": "InclusiveSans[wght].ttf",
+      "italic": "InclusiveSans-Italic[wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 300.0,
+          "default": 400.0,
+          "maximum": 700.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "InclusiveSans-Italic[wght].ttf": {
+          "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+          "punctuation": "≤≥"
+        },
+        "InclusiveSans[wght].ttf": {
+          "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+          "punctuation": "≤≥"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 493.25,
+        "referenceAdvancePx": 879.77,
+        "xInkHeightPx": 12,
+        "capInkHeightPx": 16,
+        "digitsDefault": {
+          "advancesPx": [
+            14.9688,
+            10.9844,
+            13.1094,
+            13.7969,
+            14.6875,
+            14.3281,
+            13.4688,
+            11.6562,
+            14.4062,
+            13.4688
+          ],
+          "spreadPx": 3.9844,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            14.9688,
+            10.9844,
+            13.1094,
+            13.7969,
+            14.6875,
+            14.3281,
+            13.4688,
+            11.6562,
+            14.4062,
+            13.4688
+          ],
+          "spreadPx": 3.9844,
+          "tabular": false
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 500,
+      "nominalCapHeight": 700,
+      "openTypeFeatures": [
+        "aalt",
+        "case",
+        "ccmp",
+        "kern",
+        "locl",
+        "mark",
+        "ordn",
+        "rvrn",
+        "ss01"
+      ]
+    },
+    {
+      "id": "lexend",
+      "family": "Lexend",
+      "comparator": true,
+      "regular": "Lexend[wght].ttf",
+      "bold": "Lexend[wght].ttf",
+      "italic": null,
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 100.0,
+          "default": 400.0,
+          "maximum": 900.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "Lexend[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 507.06,
+        "referenceAdvancePx": 926.73,
+        "xInkHeightPx": 13,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            14.5625,
+            12.0,
+            13.1562,
+            12.7031,
+            14.875,
+            13.625,
+            13.375,
+            13.0156,
+            13.8906,
+            13.2188
+          ],
+          "spreadPx": 2.875,
+          "tabular": false
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            14.5625,
+            12.0,
+            13.1562,
+            12.7031,
+            14.875,
+            13.625,
+            13.375,
+            13.0156,
+            13.8906,
+            13.2188
+          ],
+          "spreadPx": 2.875,
+          "tabular": false
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 525,
+      "nominalCapHeight": 700,
+      "openTypeFeatures": [
+        "aalt",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "sinf",
+        "ss01",
+        "subs",
+        "sups",
+        "zero"
+      ]
+    },
+    {
+      "id": "nunito",
+      "family": "Nunito",
+      "comparator": true,
+      "regular": "Nunito[wght].ttf",
+      "bold": "Nunito[wght].ttf",
+      "italic": "Nunito-Italic[wght].ttf",
+      "axes": [
+        {
+          "tag": "wght",
+          "minimum": 200.0,
+          "default": 200.0,
+          "maximum": 1000.0
+        }
+      ],
+      "weight400Available": true,
+      "weight700Available": true,
+      "greekCompleteAllFaces": false,
+      "allProbeGaps": {
+        "Nunito-Italic[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        },
+        "Nunito[wght].ttf": {
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς"
+        }
+      },
+      "metrics24px": {
+        "bodyAdvancePx": 481.52,
+        "referenceAdvancePx": 883.2,
+        "xInkHeightPx": 12,
+        "capInkHeightPx": 17,
+        "digitsDefault": {
+          "advancesPx": [
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        },
+        "digitsTnum": {
+          "advancesPx": [
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062,
+            14.4062
+          ],
+          "spreadPx": 0.0,
+          "tabular": true
+        }
+      },
+      "identicalGlyphMasks16px": [],
+      "unitsPerEm": 1000,
+      "nominalXHeight": 484,
+      "nominalCapHeight": 705,
+      "openTypeFeatures": [
+        "aalt",
+        "calt",
+        "case",
+        "ccmp",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "onum",
+        "ordn",
+        "salt",
+        "sinf",
+        "ss01",
+        "ss02",
+        "subs",
+        "sups"
+      ]
+    }
+  ],
+  "robotoCases": [
+    {
+      "case": "Roboto / default axes",
+      "axesOverrides": {},
+      "italicFile": false,
+      "bodyAdvance24px": 473.11,
+      "digitsDefault": {
+        "advancesPx": [
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      },
+      "digitsTnum": {
+        "advancesPx": [
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844,
+          13.4844
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      }
+    },
+    {
+      "case": "Roboto Flex / opsz 14, wdth 100",
+      "axesOverrides": {
+        "opsz": 14,
+        "wdth": 100
+      },
+      "italicFile": false,
+      "bodyAdvance24px": 475.7,
+      "digitsDefault": {
+        "advancesPx": [
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      },
+      "digitsTnum": {
+        "advancesPx": [
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      }
+    },
+    {
+      "case": "Roboto Flex / opsz 72, wdth 100",
+      "axesOverrides": {
+        "opsz": 72,
+        "wdth": 100
+      },
+      "italicFile": false,
+      "bodyAdvance24px": 388.28,
+      "digitsDefault": {
+        "advancesPx": [
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      },
+      "digitsTnum": {
+        "advancesPx": [
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469,
+          11.0469
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      }
+    },
+    {
+      "case": "Roboto Flex / opsz 14, wdth 151",
+      "axesOverrides": {
+        "opsz": 14,
+        "wdth": 151
+      },
+      "italicFile": false,
+      "bodyAdvance24px": 531.08,
+      "digitsDefault": {
+        "advancesPx": [
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      },
+      "digitsTnum": {
+        "advancesPx": [
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219,
+          14.9219
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      }
+    },
+    {
+      "case": "Encode Sans Expanded / regular",
+      "axesOverrides": {},
+      "italicFile": false,
+      "bodyAdvance24px": 525.92,
+      "digitsDefault": {
+        "advancesPx": [
+          16.9688,
+          10.375,
+          13.4688,
+          13.5938,
+          15.8438,
+          13.7969,
+          15.5312,
+          12.6875,
+          16.9688,
+          15.5312
+        ],
+        "spreadPx": 6.5938,
+        "tabular": false
+      },
+      "digitsTnum": {
+        "advancesPx": [
+          15.125,
+          15.125,
+          15.125,
+          15.125,
+          15.125,
+          15.125,
+          15.125,
+          15.125,
+          15.125,
+          15.125
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      }
+    },
+    {
+      "case": "Roboto / real italic face",
+      "axesOverrides": {},
+      "italicFile": true,
+      "bodyAdvance24px": 459.66,
+      "digitsDefault": {
+        "advancesPx": [
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      },
+      "digitsTnum": {
+        "advancesPx": [
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.0781,
+          13.2031,
+          13.0781,
+          13.2031,
+          13.0781
+        ],
+        "spreadPx": 0.125,
+        "tabular": false
+      }
+    },
+    {
+      "case": "Roboto Flex / slnt −10 (not true italic face)",
+      "axesOverrides": {
+        "slnt": -10,
+        "opsz": 14
+      },
+      "italicFile": false,
+      "bodyAdvance24px": 475.7,
+      "digitsDefault": {
+        "advancesPx": [
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      },
+      "digitsTnum": {
+        "advancesPx": [
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469,
+          13.5469
+        ],
+        "spreadPx": 0.0,
+        "tabular": true
+      }
+    }
+  ],
+  "opticalNormalization": [
+    {
+      "id": "sourcesans3",
+      "effectivePx": 27,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "default"
+    },
+    {
+      "id": "ibmplexsans",
+      "effectivePx": 27,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "default"
+    },
+    {
+      "id": "libertinussans",
+      "effectivePx": 26,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "default"
+    },
+    {
+      "id": "roboto",
+      "effectivePx": 26,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "default"
+    },
+    {
+      "id": "inter",
+      "effectivePx": 25,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "tnum"
+    },
+    {
+      "id": "montserrat",
+      "effectivePx": 25,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "tnum"
+    },
+    {
+      "id": "spacegrotesk",
+      "effectivePx": 27,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "tnum"
+    },
+    {
+      "id": "firasans",
+      "effectivePx": 25,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "tnum"
+    },
+    {
+      "id": "quicksand",
+      "effectivePx": 26,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "proportional"
+    },
+    {
+      "id": "encodesansexpanded",
+      "effectivePx": 25,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "tnum"
+    },
+    {
+      "id": "atkinsonhyperlegiblenext",
+      "effectivePx": 27,
+      "xInkHeightPx": 14,
+      "targetXInkHeightPx": 14,
+      "tabularPolicy": "tnum"
+    }
+  ]
+}

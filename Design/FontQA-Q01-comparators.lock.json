@@ -1,0 +1,716 @@
+{
+  "version": 1,
+  "wave": "FV-Q01",
+  "status": "COMPARATOR_EVIDENCE_ONLY",
+  "sourceCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "families": [
+    {
+      "id": "robotoflex",
+      "family": "Roboto Flex",
+      "reason": "canonical Roboto and expanded-axis comparator",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotoflex/METADATA.pb",
+          "sourcePath": "ofl/robotoflex/METADATA.pb",
+          "sha256": "cf7b74d9f3647f94d0047ad0dc926164da1dbcbc49208a38cc6e532961fa3d12",
+          "gitBlobSha": "1c6e335f93ce278daf6cd556a56d59226ab91214",
+          "bytes": 2423
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotoflex/OFL.txt",
+          "sourcePath": "ofl/robotoflex/OFL.txt",
+          "sha256": "9cbaed04b20c853f99840efe5dc96956f6f6120ed83a0ade35f9281a2b63e5d0",
+          "gitBlobSha": "f6ebd5a74b229728026776434c68deff3bec5eb0",
+          "bytes": 4488
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotoflex/RobotoFlex%5BGRAD%2CXOPQ%2CXTRA%2CYOPQ%2CYTAS%2CYTDE%2CYTFI%2CYTLC%2CYTUC%2Copsz%2Cslnt%2Cwdth%2Cwght%5D.ttf",
+          "sourcePath": "ofl/robotoflex/RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf",
+          "sha256": "9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281",
+          "gitBlobSha": "2a11e4cd5588a89e0047140b09c912059d1a150f",
+          "bytes": 1787292,
+          "font": {
+            "family": "Roboto Flex",
+            "style": "Regular",
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "opsz",
+                "minimum": 8.0,
+                "default": 14.0,
+                "maximum": 144.0
+              },
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 1000.0
+              },
+              {
+                "tag": "GRAD",
+                "minimum": -200.0,
+                "default": 0.0,
+                "maximum": 150.0
+              },
+              {
+                "tag": "wdth",
+                "minimum": 25.0,
+                "default": 100.0,
+                "maximum": 151.0
+              },
+              {
+                "tag": "slnt",
+                "minimum": -10.0,
+                "default": 0.0,
+                "maximum": 0.0
+              },
+              {
+                "tag": "XOPQ",
+                "minimum": 27.0,
+                "default": 96.0,
+                "maximum": 175.0
+              },
+              {
+                "tag": "YOPQ",
+                "minimum": 25.0,
+                "default": 79.0,
+                "maximum": 135.0
+              },
+              {
+                "tag": "XTRA",
+                "minimum": 323.0,
+                "default": 468.0,
+                "maximum": 603.0
+              },
+              {
+                "tag": "YTUC",
+                "minimum": 528.0,
+                "default": 712.0,
+                "maximum": 760.0
+              },
+              {
+                "tag": "YTLC",
+                "minimum": 416.0,
+                "default": 514.0,
+                "maximum": 570.0
+              },
+              {
+                "tag": "YTAS",
+                "minimum": 649.0,
+                "default": 750.0,
+                "maximum": 854.0
+              },
+              {
+                "tag": "YTDE",
+                "minimum": -305.0,
+                "default": -203.0,
+                "maximum": -98.0
+              },
+              {
+                "tag": "YTFI",
+                "minimum": 560.0,
+                "default": 738.0,
+                "maximum": 788.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotoflex/upstream_info.md",
+          "sourcePath": "ofl/robotoflex/upstream_info.md",
+          "sha256": "d0b7b83fc054105900e7dded2f51623b3cae7b832617b40dd0cedc026b005c31",
+          "gitBlobSha": "57825a5283a08659c932130bc90fc94f9cc41ae6",
+          "bytes": 886
+        }
+      ]
+    },
+    {
+      "id": "jost",
+      "family": "Jost",
+      "reason": "geometric reserve",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Jost-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jost/Jost-Italic%5Bwght%5D.ttf",
+          "sourcePath": "ofl/jost/Jost-Italic[wght].ttf",
+          "sha256": "15a6f7e3e11f9e8e338a583a6fe03e8f6b1d9ce877efa3fe579282b6c1cb15fe",
+          "gitBlobSha": "9f832325cd82b04d7ba49993fbdc68b84a05f50b",
+          "bytes": 144388,
+          "font": {
+            "family": "Jost",
+            "style": "Italic",
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": true,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "Jost[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jost/Jost%5Bwght%5D.ttf",
+          "sourcePath": "ofl/jost/Jost[wght].ttf",
+          "sha256": "6343b70971000b04c5d401c96ae08ce371086135e999d5e1e1413039c0213076",
+          "gitBlobSha": "cdf8630280e37a7e8040dd5a32e3c13a9794e6d4",
+          "bytes": 134996,
+          "font": {
+            "family": "Jost",
+            "style": "Regular",
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jost/METADATA.pb",
+          "sourcePath": "ofl/jost/METADATA.pb",
+          "sha256": "b77b091262da7d6bd4c9f6aced3be39f70da1d807066ff3e0c7792fac7b32163",
+          "gitBlobSha": "30d665e770c10939a673f4876aea15b2fd93d505",
+          "bytes": 1146
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jost/OFL.txt",
+          "sourcePath": "ofl/jost/OFL.txt",
+          "sha256": "1af3438a4d5f0ed2bdbc5751a5a67ebf6d537334161184b7fbb68503ef0ea0c5",
+          "gitBlobSha": "85b6b99d12470b54d8cbc919bc45102d99f23437",
+          "bytes": 4384
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jost/upstream_info.md",
+          "sourcePath": "ofl/jost/upstream_info.md",
+          "sha256": "0fc6bf683ca5a757dec3312469259874e2cd2289b7ea3687b5d079d2897a2e73",
+          "gitBlobSha": "6c1e3c2668773767e45a418e72bd0b10d680113f",
+          "bytes": 2704
+        }
+      ]
+    },
+    {
+      "id": "comfortaa",
+      "family": "Comfortaa",
+      "reason": "rounded reserve",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Comfortaa[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/Comfortaa%5Bwght%5D.ttf",
+          "sourcePath": "ofl/comfortaa/Comfortaa[wght].ttf",
+          "sha256": "0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3",
+          "gitBlobSha": "8b8e5f81bf740a8154bb6cd9f4eee5ac4bda6b18",
+          "bytes": 201756,
+          "font": {
+            "family": "Comfortaa",
+            "style": "Regular",
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 300.0,
+                "default": 400.0,
+                "maximum": 700.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/METADATA.pb",
+          "sourcePath": "ofl/comfortaa/METADATA.pb",
+          "sha256": "70de3bdcdbe33269ad4e584eaa8514ff5e3359307edd534addfdbc199262a539",
+          "gitBlobSha": "e3bd16e4c88e3f307675721dc4039fb55ab7d634",
+          "bytes": 783
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/OFL.txt",
+          "sourcePath": "ofl/comfortaa/OFL.txt",
+          "sha256": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a",
+          "gitBlobSha": "daa25d00412977db65adcd28d6083e72dcb247ca",
+          "bytes": 4519
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/upstream_info.md",
+          "sourcePath": "ofl/comfortaa/upstream_info.md",
+          "sha256": "bca6df00de622907632c03dccc076c256a59e16cf33885ada5d8e3a3d9e9b36d",
+          "gitBlobSha": "fbc3f51065230e5b3c3b26edb0913fdc5bc6fa24",
+          "bytes": 5409
+        }
+      ]
+    },
+    {
+      "id": "manrope",
+      "family": "Manrope",
+      "reason": "grotesque/geometric comparison",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/manrope/METADATA.pb",
+          "sourcePath": "ofl/manrope/METADATA.pb",
+          "sha256": "fb204147a7c16d009d4fa53248b6075bc941d7adfa450a825bc5d4cef2f9ded9",
+          "gitBlobSha": "3e79d88e5324a509c44005bc94449d0a93f34fc7",
+          "bytes": 732
+        },
+        {
+          "kind": "font",
+          "filename": "Manrope[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/manrope/Manrope%5Bwght%5D.ttf",
+          "sourcePath": "ofl/manrope/Manrope[wght].ttf",
+          "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+          "gitBlobSha": "75274da58537d6123b14f2cd0c355ad4681fc2b3",
+          "bytes": 164700,
+          "font": {
+            "family": "Manrope",
+            "style": "ExtraLight",
+            "fsType": 0,
+            "weightClass": 200,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 200.0,
+                "default": 200.0,
+                "maximum": 800.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/manrope/OFL.txt",
+          "sourcePath": "ofl/manrope/OFL.txt",
+          "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+          "gitBlobSha": "e271172a9ed0cddc895aabb6509f1c7d880b492d",
+          "bytes": 4387
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/manrope/upstream_info.md",
+          "sourcePath": "ofl/manrope/upstream_info.md",
+          "sha256": "5bb033857080fcca81d1a63ec35b8870832a9d7aab4f3347fa0f6312cfb74b15",
+          "gitBlobSha": "cddbd84be8bb7f19811dc488add82ca9a740630a",
+          "bytes": 3727
+        }
+      ]
+    },
+    {
+      "id": "commissioner",
+      "family": "Commissioner",
+      "reason": "grotesque comparison",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/commissioner/Commissioner%5BFLAR%2CVOLM%2Cslnt%2Cwght%5D.ttf",
+          "sourcePath": "ofl/commissioner/Commissioner[FLAR,VOLM,slnt,wght].ttf",
+          "sha256": "db01279a6eb8676ee62675a4d7e5edbfe5f08fbc109358e2f49760b70c0447d3",
+          "gitBlobSha": "2ac22fba70bcf5d36052dfa604b43333b826996f",
+          "bytes": 742232,
+          "font": {
+            "family": "Commissioner",
+            "style": "Thin",
+            "fsType": 0,
+            "weightClass": 100,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 100.0,
+                "maximum": 900.0
+              },
+              {
+                "tag": "slnt",
+                "minimum": -12.0,
+                "default": 0.0,
+                "maximum": 0.0
+              },
+              {
+                "tag": "FLAR",
+                "minimum": 0.0,
+                "default": 0.0,
+                "maximum": 100.0
+              },
+              {
+                "tag": "VOLM",
+                "minimum": 0.0,
+                "default": 0.0,
+                "maximum": 100.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/commissioner/METADATA.pb",
+          "sourcePath": "ofl/commissioner/METADATA.pb",
+          "sha256": "a165710f26679e7811b9a80ce85015ec1716ed80d6ff996f0336790e0d4ab58a",
+          "gitBlobSha": "50e8457361323fbe27beeaf4666dc0683644d12b",
+          "bytes": 1167
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/commissioner/OFL.txt",
+          "sourcePath": "ofl/commissioner/OFL.txt",
+          "sha256": "4a7d88c77b4bc39ff84f2e058ba8f015636c50ce33588a86d9da97defe519933",
+          "gitBlobSha": "eaa7c1c436f0303948dd0d6ec51cfce14bf376e8",
+          "bytes": 4395
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/commissioner/upstream_info.md",
+          "sourcePath": "ofl/commissioner/upstream_info.md",
+          "sha256": "aeb45742801ad890627233aacbe9833cf2cbdbfa76b46f19bd13b07c2b89447b",
+          "gitBlobSha": "b14dcc9bfd7c0331bb8dd264894c79ee86d9e943",
+          "bytes": 3659
+        }
+      ]
+    },
+    {
+      "id": "inclusivesans",
+      "family": "Inclusive Sans",
+      "reason": "legibility comparison",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "InclusiveSans-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inclusivesans/InclusiveSans-Italic%5Bwght%5D.ttf",
+          "sourcePath": "ofl/inclusivesans/InclusiveSans-Italic[wght].ttf",
+          "sha256": "1b94e7bc731a3d91e358bff9f9253ccef36012e214c0ba64661741fa44494b2e",
+          "gitBlobSha": "6b18dcbc212cd3510bb2f53b77e62d8b79480fbc",
+          "bytes": 114612,
+          "font": {
+            "family": "Inclusive Sans",
+            "style": "Italic",
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": true,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 300.0,
+                "default": 400.0,
+                "maximum": 700.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥"
+            }
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "InclusiveSans[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inclusivesans/InclusiveSans%5Bwght%5D.ttf",
+          "sourcePath": "ofl/inclusivesans/InclusiveSans[wght].ttf",
+          "sha256": "52ae5fdb8eda45633f1e9817ebdb07d8075c89081d51204f16f78394608a5c4e",
+          "gitBlobSha": "ccc6c71a23782d2d9b2a4d2e6e938e022c0d4e65",
+          "bytes": 112280,
+          "font": {
+            "family": "Inclusive Sans",
+            "style": "Regular",
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 300.0,
+                "default": 400.0,
+                "maximum": 700.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥"
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inclusivesans/METADATA.pb",
+          "sourcePath": "ofl/inclusivesans/METADATA.pb",
+          "sha256": "887a303552adf89a33bb92e6327f50fe716feddb91da0b669bcc690d36f9ae0a",
+          "gitBlobSha": "7b638f8a8dfdeeaf92a751adc2bb015c53263a46",
+          "bytes": 1330
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inclusivesans/OFL.txt",
+          "sourcePath": "ofl/inclusivesans/OFL.txt",
+          "sha256": "0690e0819628a20c5ee68388a7bae621e5c3e53be57276169decd00111d8f2cf",
+          "gitBlobSha": "ca5dd5d917d5d1ddafeca3575bd46da710f0d3ab",
+          "bytes": 4398
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inclusivesans/upstream_info.md",
+          "sourcePath": "ofl/inclusivesans/upstream_info.md",
+          "sha256": "b1fb5bb2a391217f5a0b9e6907c6c90f1381ad5d56786a07f361884ef91e594e",
+          "gitBlobSha": "91eb81501597ce37e761d4cff39e6f410a3bac68",
+          "bytes": 2718
+        }
+      ]
+    },
+    {
+      "id": "lexend",
+      "family": "Lexend",
+      "reason": "legibility comparison",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Lexend[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lexend/Lexend%5Bwght%5D.ttf",
+          "sourcePath": "ofl/lexend/Lexend[wght].ttf",
+          "sha256": "3add53e641fbc81da64da4bb254285e2831b52b029527bc0714e2b9610832ee6",
+          "gitBlobSha": "f70999106bfa76d48051b73ad7c888573663879c",
+          "bytes": 175756,
+          "font": {
+            "family": "Lexend",
+            "style": "Regular",
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lexend/METADATA.pb",
+          "sourcePath": "ofl/lexend/METADATA.pb",
+          "sha256": "b49d2fc75e302d8961616bb2005309a8bd76c32787f0769fcb910a8b0f10fcb0",
+          "gitBlobSha": "c5b477547344d0145e4641e849b4d466934e7baf",
+          "bytes": 949
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lexend/OFL.txt",
+          "sourcePath": "ofl/lexend/OFL.txt",
+          "sha256": "5da8505887d0fa7fe963445fd58852707fda34adfeb65af25c99d152bab285bd",
+          "gitBlobSha": "b1477aae6210797999bd5ad9c13bcae5fc98788b",
+          "bytes": 4436
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lexend/upstream_info.md",
+          "sourcePath": "ofl/lexend/upstream_info.md",
+          "sha256": "10b899f8698d74f77cdb149e47f1ed6df9c138c669bfd1e4b69f3ec83bdbf111",
+          "gitBlobSha": "e38691c40b65a83916d5d8a31449d4157926e359",
+          "bytes": 1835
+        }
+      ]
+    },
+    {
+      "id": "nunito",
+      "family": "Nunito",
+      "reason": "rounded comparison",
+      "license": "OFL-1.1",
+      "status": "COMPARATOR_ONLY_NOT_VENDORED",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/METADATA.pb",
+          "sourcePath": "ofl/nunito/METADATA.pb",
+          "sha256": "3e20743c7ddab54c6ac57d79a6be522d4bae795223855ce90a1b13c4132f0754",
+          "gitBlobSha": "636d4b31326fda0b146362b2d18e126d52768262",
+          "bytes": 1306
+        },
+        {
+          "kind": "font",
+          "filename": "Nunito-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/Nunito-Italic%5Bwght%5D.ttf",
+          "sourcePath": "ofl/nunito/Nunito-Italic[wght].ttf",
+          "sha256": "b520cc871868b0acfca1beda875df7f4a44ebce914f8a89f83977fc9c09529c8",
+          "gitBlobSha": "e63b7a6b390495bfe2ec827b723b51679022b61e",
+          "bytes": 281832,
+          "font": {
+            "family": "Nunito",
+            "style": "ExtraLight Italic",
+            "fsType": 0,
+            "weightClass": 200,
+            "italic": true,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 200.0,
+                "default": 200.0,
+                "maximum": 1000.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "Nunito[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/Nunito%5Bwght%5D.ttf",
+          "sourcePath": "ofl/nunito/Nunito[wght].ttf",
+          "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+          "gitBlobSha": "2ec1f4b0676c83ef33049db87b311171699e9192",
+          "bytes": 276932,
+          "font": {
+            "family": "Nunito",
+            "style": "ExtraLight",
+            "fsType": 0,
+            "weightClass": 200,
+            "italic": false,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 200.0,
+                "default": 200.0,
+                "maximum": 1000.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/OFL.txt",
+          "sourcePath": "ofl/nunito/OFL.txt",
+          "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+          "gitBlobSha": "c8210f08ca3cece05b4f7baa428afe8e1abe3293",
+          "bytes": 4385
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/upstream_info.md",
+          "sourcePath": "ofl/nunito/upstream_info.md",
+          "sha256": "509df24960e0549e4c1226258d9ede1ae2532a0e9917b2fed3863aa9214ab725",
+          "gitBlobSha": "a938ea5d92d578932e837c24d17978d07466b2ab",
+          "bytes": 2393
+        }
+      ]
+    }
+  ]
+}
