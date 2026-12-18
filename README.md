@@ -95,3 +95,7 @@ mesh previews are not smooth SwiftUI renders. No release admission implied.
 specifies the 72-image Chinese solar-term regional annual collection.
 Six January studies serve as immutable references; the remaining 66
 paintings are a commissioned work order, not a released asset catalog.
+
+[FEST-R0 — Festival Banner Production Sprint](Production/FEST-R0/README.md)
+commissions 15 reusable festival motifs in Xiěyì and Gōngbǐ. The 30
+planned festival banners complement the regional seasonal editions.

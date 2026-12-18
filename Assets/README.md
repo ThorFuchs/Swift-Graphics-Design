@@ -60,3 +60,7 @@ ART-R1 adds [per-asset title treatment](../Design/Artwork-R1.md) using the versi
 commissioned work order for six full-year editions (72 planned, 66 new
 whole-picture ImageGen generations and six exact January reuses). This
 brief adds no production artworks and does not change current inventory.
+
+[FEST-R0 festival banner production sprint](../Production/FEST-R0/README.md):
+work order for 15 shared festival motifs in two styles, with a 50-year
+planning fixture and seasonal fallback to the SOLAR-R3 catalog.
