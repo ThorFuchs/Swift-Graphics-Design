@@ -11,16 +11,9 @@ public struct PaintCatalog: Sendable {
     private let styles: [DrawingStyleID: DrawingStyle]
 
     public static func bundled() throws -> Self {
-        func data(_ name: String) throws -> Data {
-            guard let url = Bundle.module.url(forResource: name, withExtension: "json",
-                                              subdirectory: "Resources") else {
-                throw DesignError.missingResource(name)
-            }
-            return try Data(contentsOf: url)
-        }
-        return try Self(design: DesignCatalog.bundled(), tileData: data("tile-catalog.rhoe-v2"),
-                        indexData: data("tile-index"), gradientData: data("gradients.tokens"),
-                        presetData: data("paint-presets"))
+        return try Self(design: DesignCatalog.bundled(), tileData: CatalogResources.data("tile-catalog.rhoe-v2"),
+                        indexData: CatalogResources.data("tile-index"), gradientData: CatalogResources.data("gradients.tokens"),
+                        presetData: CatalogResources.data("paint-presets"))
     }
 
     // Internal seam for bounded adversarial fixtures, not a general import API.

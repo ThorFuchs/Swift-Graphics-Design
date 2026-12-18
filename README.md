@@ -2,7 +2,7 @@
 
 Shared, offline design resources for Swift graphics: colors, palettes, dimensions, typography, paint resources, and the engine-independent semantic style vocabulary.
 
-**GD-R2 — development baseline, not a released package.** DTCG 2025.10 is the canonical token interchange format; this project adds versioned resource selection, palette manifests and font resource identities. It is not a CSS engine, chart renderer or full DTCG implementation.
+**GD-R3 — development baseline, not a released package.** DTCG 2025.10 is the canonical token interchange format; this project adds versioned resource selection, palette manifests and font resource identities. It is not a CSS engine, chart renderer or full DTCG implementation.
 
 - 148 CSS named colors plus transparent; 15 original 11-step sRGB ramps.
 - 10 palette candidates and five named dimension scales.
@@ -81,6 +81,13 @@ engine admission; nothing is copied into the package automatically.
 
 Apache-2.0 for original package code and design resources. Font programs are separately licensed; no font programs are distributed in R0. Named CSS colors are standard color-name/value data; provenance is recorded in [NOTICE](NOTICE).
 
+## Portable paint and reference atlas
+
+See [GD-R3](Design/PortablePaint-R3.md). Optional products GraphicsDesignSVG
+and GraphicsDesignApple keep generated SVG and SwiftUI adapters separate.
+Run `swift run graphics-design-atlas <new-output-directory>` to generate
+the nine candidate atlas pages. Font candidates are metadata only; sampled
+mesh previews are not smooth SwiftUI renders. No release admission implied.
 
 ## Planned artwork production
 

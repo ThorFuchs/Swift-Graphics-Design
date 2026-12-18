@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "catalogID": "graphics-design-artwork",
+  "status": "plan-only",
+  "seasonalScope": "temperate-central-europe",
+  "calendarSystem": "gregorian",
+  "profile": {
+    "id": "banner-3x1",
+    "nominalWidth": 2400,
+    "nominalHeight": 800,
+    "minimumWidth": 1800,
+    "minimumHeight": 600,
+    "maximumWidth": 3840,
+    "maximumHeight": 1280,
+    "maxAssetBytes": 8388608,
+    "maxEditionBytes": 50331648,
+    "colorSpace": "sRGB",
+    "mediaType": "image/png"
+  },
+  "collections": [
+    {
+      "id": "botanical-watercolor",
+      "label": "Botanical Watercolor",
+      "description": "Transparent pigment washes and delicate original botanical studies.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Snowdrops and frost"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Hellebores and catkins"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Crocus and new growth"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Apple and pear blossom"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Lilac and lily of the valley"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Wild roses and meadow"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Lavender and cornflowers"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Rudbeckia and oats"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Rosehips and apples"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Copper and amber leaves"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seed heads and bare twigs"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Evergreen sprigs and winter berries"
+        }
+      ]
+    },
+    {
+      "id": "impressionist-landscapes",
+      "label": "Impressionist Landscapes",
+      "description": "Atmospheric painted seasonal landscapes.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 1"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 2"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 3"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 4"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 5"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 6"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 7"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 8"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 9"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 10"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 11"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 12"
+        }
+      ]
+    },
+    {
+      "id": "quiet-seasons",
+      "label": "Quiet Seasons",
+      "description": "Restrained ink-wash landscapes with generous paper.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 1"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 2"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 3"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 4"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 5"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 6"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 7"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 8"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 9"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 10"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 11"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 12"
+        }
+      ]
+    },
+    {
+      "id": "fine-art-photography",
+      "label": "Fine Art Photography",
+      "description": "Photorealistic seasonal natural details.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 1"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 2"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 3"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 4"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 5"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 6"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 7"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 8"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 9"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 10"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 11"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 12"
+        }
+      ]
+    },
+    {
+      "id": "vintage-travel",
+      "label": "Vintage Travel",
+      "description": "Original retro travel-illustration motifs, no type.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 1"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 2"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 3"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 4"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 5"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 6"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 7"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 8"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 9"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 10"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 11"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 12"
+        }
+      ]
+    },
+    {
+      "id": "paper-seasons",
+      "label": "Paper Seasons",
+      "description": "Layered papercraft with material depth.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 1"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 2"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 3"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 4"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 5"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 6"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 7"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 8"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 9"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 10"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 11"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 12"
+        }
+      ]
+    },
+    {
+      "id": "modern-abstraction",
+      "label": "Modern Abstraction",
+      "description": "Refined seasonal geometric abstractions.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 1"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 2"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 3"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 4"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 5"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 6"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 7"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 8"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 9"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 10"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 11"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 12"
+        }
+      ]
+    },
+    {
+      "id": "woodland-storybook",
+      "label": "Woodland Storybook",
+      "description": "Original woodland story illustrations.",
+      "months": [
+        {
+          "month": 1,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 1"
+        },
+        {
+          "month": 2,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 2"
+        },
+        {
+          "month": 3,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 3"
+        },
+        {
+          "month": 4,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 4"
+        },
+        {
+          "month": 5,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 5"
+        },
+        {
+          "month": 6,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 6"
+        },
+        {
+          "month": 7,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 7"
+        },
+        {
+          "month": 8,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 8"
+        },
+        {
+          "month": 9,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 9"
+        },
+        {
+          "month": 10,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 10"
+        },
+        {
+          "month": 11,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 11"
+        },
+        {
+          "month": 12,
+          "motifBrief": "Seasonal visual interpretation for Gregorian month 12"
+        }
+      ]
+    }
+  ]
+}

@@ -92,13 +92,7 @@ public struct DesignCatalog: Sendable {
     private let palettes: [String: Palette]
 
     public static func bundled() throws -> Self {
-        func data(_ name: String) throws -> Data {
-            guard let url = Bundle.module.url(forResource: name, withExtension: "json", subdirectory: "Resources") else {
-                throw DesignError.missingResource(name)
-            }
-            return try Data(contentsOf: url)
-        }
-        return try Self(tokenData: data("foundation.tokens"), fontData: data("fonts"), paletteData: data("palettes"))
+        return try Self(tokenData: CatalogResources.data("foundation.tokens"), fontData: CatalogResources.data("fonts"), paletteData: CatalogResources.data("palettes"))
     }
 
     // Internal seam for bounded test fixtures only; no untrusted import contract.
@@ -207,5 +201,17 @@ public struct DesignCatalog: Sendable {
     public func font(role: String) throws -> FontCandidate {
         guard let a = fonts.defaultRoles[role] else { throw DesignError.unknownFont(role) }
         return try font(alias: a)
+    }
+}
+
+
+extension DesignCatalog {
+    public var namedColorNames: [String] {
+        tokens.keys.filter { $0.hasPrefix("color.named.") }
+            .map { String($0.dropFirst("color.named.".count)) }.sorted()
+    }
+    public var rampFamilies: [String] {
+        tokens.keys.filter { $0.hasPrefix("color.ramp.") && $0.hasSuffix(".base") }
+            .map { String($0.dropFirst("color.ramp.".count).dropLast(".base".count)) }.sorted()
     }
 }
