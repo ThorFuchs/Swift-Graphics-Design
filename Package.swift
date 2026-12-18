@@ -10,8 +10,19 @@ let package = Package(
         .library(name: "GraphicsDesignApple", targets: ["GraphicsDesignApple"]),
         .executable(name: "graphics-design-atlas", targets: ["GraphicsDesignAtlas"])
     ],
+    dependencies: [
+        .package(url: "https://github.com/ThorFuchs/Swift-DesignTokens.git", from: "0.2.0"),
+        .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", from: "0.2.0"),
+    ],
     targets: [
-        .target(name: "GraphicsDesign", resources: [.copy("Resources")]),
+        .target(
+            name: "GraphicsDesign",
+            dependencies: [
+                .product(name: "DesignTokens", package: "Swift-DesignTokens"),
+                .product(name: "DiagramKit", package: "Swift-DiagramKit"),
+            ],
+            resources: [.copy("Resources")]
+        ),
         .target(name: "GraphicsDesignSVG", dependencies: ["GraphicsDesign"]),
         .target(name: "GraphicsDesignApple", dependencies: ["GraphicsDesign"]),
         .executableTarget(name: "GraphicsDesignAtlas", dependencies: ["GraphicsDesign","GraphicsDesignSVG"]),
