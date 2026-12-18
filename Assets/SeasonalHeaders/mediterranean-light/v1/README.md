@@ -30,6 +30,6 @@ Follow the per-asset title-safe rectangle and foreground recommendation; it is n
 - [Machine-readable edition catalog](catalog.json)
 - [Prompt provenance](prompts.md)
 - [Qualification evidence](qualification.json)
-- [ART-R3 edition contract](../../../../Design/Artwork-R2.md)
+- [ART-R3 edition contract](../../../../Design/Artwork-R3.md)
 
 Candidate only; owner art review, rights clearance, actual renderer layout and accessibility qualification remain separate.
