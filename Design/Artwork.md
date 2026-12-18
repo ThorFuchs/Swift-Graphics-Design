@@ -1,6 +1,10 @@
 # ART-R0 — Seasonal Artwork resource catalog
 
 Status: candidate; independent of GD-R2 paint and design-token resolution.
+
+**Presentation update (2026-12-17):** [artwork-first policy](Artwork-Presentation.md)
+supersedes former title-overlay defaults. Preserve all prior asset bytes
+and title-safe receipts as optional capabilities, not title placeholders.
 Scope: optional, static, engine-independent editorial artwork. No new renderer,
 Swift API, calendar engine, calendar semantics, or automatically bundled asset is
 introduced.

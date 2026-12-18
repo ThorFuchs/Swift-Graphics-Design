@@ -18,6 +18,12 @@ See [architecture](Design/Architecture.md), [font source lock](Design/FontSource
 [Artwork catalog](Assets/README.md) · [ART-R0 resource contract](Design/Artwork.md) · [ART-R1 presentation contract](Design/Artwork-R1.md) · [ART-R2 editions](Design/Artwork-R2.md) · [ART-R3 editions](Design/Artwork-R3.md) · [ART-R4 editions](Design/Artwork-R4.md) · [ART-R5 fixed-scene seasonal cycles](Design/Artwork-R5.md) · [ART-R6 Fujisan](Design/Artwork-R6.md) · [ART-R7 seasonal produce still lifes](Design/Artwork-R7.md) · [ART-R8 wildlife vignettes](Design/Artwork-R8.md) · [ART-R9 zodiac starlight](Design/Artwork-R9.md) · [ART-R10 celestial figures](Design/Artwork-R10.md).
 The candidate art pack is intentionally outside the default SwiftPM resource bundle; existing token and paint APIs are unchanged. Verify all sixteen candidate packs with `python3 Tools/verify_artwork_catalog_r10.py`.
 
+## Artwork-first presentation
+
+[ART presentation policy](Design/Artwork-Presentation.md) makes functional calendar headings external by default; artwork negative space is compositional, not a title placeholder.
+
+[SOLAR-R1: Twenty-Four Seasons](Design/Artwork-Solar-Terms-R1.md) adds a separate 24 solar-term artwork catalog and 12 deterministic Gregorian-month renditions, preserving the existing 192 monthly pictures.
+
 ## Calendar art discovery
 
 [LUNAR-R0: Lunar Seasons](Design/Artwork-Lunar-Seasons-R0.md) is a separate, exploratory annual-animal/seasonal-paper art family. Three style specimens only; existing Gregorian-month editions remain unchanged.
