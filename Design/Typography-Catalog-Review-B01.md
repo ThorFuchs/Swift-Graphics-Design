@@ -1,7 +1,7 @@
 # Typography catalog review — B01: Sans, Serif, Slab
 
 **Date:** 2026-12-18
-**Status:** PROPOSAL FOR USER REVIEW — not final selector/resource admission.
+**Status:** DESIGN SHORTLIST ACCEPTED (user review, 2026-12-18) — not final selector/resource admission. Optional comparators remain comparators; provisional defaults remain provisional.
 **Related:** [Frozen 20-category taxonomy](Typography-Taxonomy-R1.md) · [Approved superfamily intents](Typography-Superfamilies-Discovery-W3.md).
 
 ## Method and review sequence
