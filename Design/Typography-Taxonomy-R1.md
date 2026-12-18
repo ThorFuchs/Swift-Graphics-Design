@@ -21,9 +21,9 @@ The vocabulary serves Raw Graphics and the Swift Graphics engines. It describes 
 | `graffiti` | Urban and street-art lettering | Open | — |
 | `blackletter` | Broken-letter traditions | UnifrakturMaguntia | `fraktur`, `textura`, `rotunda`, `manuscript` |
 | `display` | Purpose-designed poster/headline lettering | Archivo Black | `libertinus`, `byzantine` |
-| `stencil` | Letterforms shaped for physical stencil construction | Black Ops One | — |
-| `ornamental` | Ornamented alphabetic letters/initials and drop caps | Open | `libertinus` |
-| `retro` | Intentional historic/nostalgic design evocation | Limelight | `art-deco`, `mid-century`, `diner`, `typewriter`, `western` |
+| `stencil` | Letterforms intentionally shaped in the manner of physical stencils; physical manufacturability separately qualified | Black Ops One | `military`, `signage`, `industrial`, `serif`, `condensed` |
+| `ornamental` | Ornamented alphabetic letters/initials and drop caps | Libertinus Serif Initials | `libertinus`, `renaissance`, `byzantine`, `inscriptional`, `floral` |
+| `retro` | Intentional mid-century popular commercial and futurist nostalgia (primarily US, 1940s–1960s) | Fontdiner Swanky | `googie`, `atomic`, `diner`, `signage`, `pulp`, `space-age`, `automotive` |
 | `grunge` | Deliberately distressed, worn or rough typography | Intro Rust | `stamp`, `typewriter` |
 | `techno` | Technology-inspired, futuristic and digital typography | Open | `futuristic`, `sci-fi`, `pixel`, `digital` |
 | `effects` | Intrinsic visual effects or unusual constructions within letterforms | Open | `stitched`, `extruded`, `dotted`, `wireframe`, `outline`, `inline`, `shadowed` |
@@ -53,7 +53,7 @@ The set and category names are frozen; examples, defaults, and final family memb
 | Special Elite | `grunge.typewriter` — proportional advances verified in B02; user decision prioritizes the worn ink/ribbon effect over nostalgic provenance. No mono or retro membership. |
 | Pixel / Press Start 2P | `techno.pixel` |
 | LED / numeric displays | `techno.digital`; ordinary numeric labels use tabular figures if qualified |
-| Wood type / Western evocation | `retro.western`; wood type as technique tag |
+| Wood type / Western evocation | No automatic class or Western selector. Wood type = technique/provenance; Western = mood/style tag. Classify by actual intent/construction: display or slab, effects (e.g. Rye as `effects.inline` B06 comparison candidate), grunge or stencil where warranted. |
 | Grungy rubber stamp | `grunge.stamp` |
 | Unusual intrinsic letter effects | `effects`, e.g. `effects.stitched`, `effects.extruded`, `effects.dotted`, `effects.wireframe` |
 | Decorative initials | `ornamental` only for letterforms, not non-letter dingbats |
@@ -62,7 +62,7 @@ The set and category names are frozen; examples, defaults, and final family memb
 | Experimental data-encoding typeface (Datalegreya) | Comparison-only pending explicit use-case decision; not forced into effects |
 | Dingbat/novelty/special | No top-level category; no implicit replacement of retired keys |
 
-Graffiti is distinct from everyday handwriting or comic lettering. Retro evokes a bygone style; genuinely historical designs and faithful revivals remain in their normal geometrical class. Techno combines pixel, futuristic, sci-fi and digital-display aesthetics. Effects denotes a designed effect in the letterform, not engine-generated shadows/strokes or a miscellaneous novelty bucket. A dedicated display family remains display if expressive display lettering is its primary intent.
+Graffiti is distinct from everyday handwriting or comic lettering. Retro is intentionally narrower than general nostalgia: primarily American mid-20th-century (1940s–1960s) commercial lettering, Googie, Atomic/Space Age, diners, automotive signs and pulp posters. Bauhaus, Art Deco, Victorian, Western/wood type and other historical inspirations are not automatically retro. Classify other historical designs by their defining selection intent. Limelight remains a reserve for possible display review, not the retro default. Techno combines pixel, futuristic, sci-fi and digital-display aesthetics. Effects denotes a designed effect in the letterform, not engine-generated shadows/strokes or a miscellaneous novelty bucket. A dedicated display family remains display if expressive display lettering is its primary intent.
 
 Font Squirrel was used for external triangulation ([classification and tags](https://www.fontsquirrel.com/fonts/list/tag)); the R1 vocabulary is a project-specific decision, not a reproduction of their taxonomy.
 
@@ -73,6 +73,8 @@ IBM Plex: proposed `sans.plex`, `serif.plex`, `mono.plex`, `condensed.plex`, `ma
 The Western/LTR design vocabulary is supplemented by `language.arabic`, `language.hebrew`, `language.cjk`. Initial candidates: IBM Plex Sans Arabic/Hebrew and Adobe Source Han Sans. CJK is a script/region umbrella, not one language; resolve language-appropriate glyph variants (e.g. ja, ko, zh-Hans, zh-Hant, including regional distinctions as required). Arabic shaping, bidi behavior, metrics and glyph coverage must be tested separately. The source group may provide coherent alternatives after investigation. No expansion into an arbitrary script × class matrix; no further scripts committed.
 
 Design clarification B03/B04 (user decision, 2026-12-18): `handwritten.uncial` selects Uncial Antiqua as an explicitly chosen historical manuscript hand, rather than a contemporary display or school-hand slot. This does not reclassify all historical book typography. `blackletter` remains the canonical technical category (German display label: Gebrochene Schriften); `blackletter.manuscript` selects Missaali and `display.byzantine` proposes the Greek GFS Nicefore. See the [B04 supplement](Typography-Catalog-Review-B04-Supplement.md). All bindings remain design-only; no new primary class.
+
+Design clarification B05 (user decision, 2026-12-18): accepted 17 design candidates across stencil, ornamental and retro, taking the cumulative shortlist to 107 across 14 classes. Western is not an exception to the narrow retro scope. Rye is deferred to B06 for comparison as `effects.inline`, not accepted there yet. Tuscan/Western/wood-type tags preserve style discovery without adding a top-level category. See [B05](Typography-Catalog-Review-B05.md).
 
 ## 5. Discovery Wave 3 and qualification
 
