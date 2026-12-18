@@ -88,3 +88,10 @@ and GraphicsDesignApple keep generated SVG and SwiftUI adapters separate.
 Run `swift run graphics-design-atlas <new-output-directory>` to generate
 the nine candidate atlas pages. Font candidates are metadata only; sampled
 mesh previews are not smooth SwiftUI renders. No release admission implied.
+
+## Planned artwork production
+
+[SOLAR-R3 — Regional Landscape Annual Production Sprint](Production/SOLAR-R3/README.md)
+specifies the 72-image Chinese solar-term regional annual collection.
+Six January studies serve as immutable references; the remaining 66
+paintings are a commissioned work order, not a released asset catalog.
