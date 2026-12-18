@@ -15,12 +15,12 @@ The vocabulary serves Raw Graphics and the Swift Graphics engines. It describes 
 | `slab` | Slab-serif typography | Bitter | `roboto` |
 | `mono` | True fixed-advance faces for supported spacing glyphs | Cascadia Mono | `programming`, `typewriter`, `plex`, `source`, `libertinus`, `roboto` |
 | `condensed` | Purpose-designed compact typography | Roboto Condensed | `plex`, `strong`, `serif`, `roboto` |
-| `handwritten` | Everyday personal handwriting | Caveat | — |
+| `handwritten` | Personal handwriting and specifically selected historical manuscript hand models | Caveat | `uncial` |
 | `script` | Calligraphic and deliberately flowing lettering | Great Vibes | — |
 | `comic` | Illustrative narrative lettering | Komika Text | — |
 | `graffiti` | Urban and street-art lettering | Open | — |
-| `blackletter` | Broken-letter traditions | UnifrakturMaguntia | — |
-| `display` | Purpose-designed poster/headline lettering | Archivo Black | `libertinus` |
+| `blackletter` | Broken-letter traditions | UnifrakturMaguntia | `fraktur`, `textura`, `rotunda`, `manuscript` |
+| `display` | Purpose-designed poster/headline lettering | Archivo Black | `libertinus`, `byzantine` |
 | `stencil` | Letterforms shaped for physical stencil construction | Black Ops One | — |
 | `ornamental` | Ornamented alphabetic letters/initials and drop caps | Open | `libertinus` |
 | `retro` | Intentional historic/nostalgic design evocation | Limelight | `art-deco`, `mid-century`, `diner`, `typewriter`, `western` |
@@ -71,6 +71,8 @@ Font Squirrel was used for external triangulation ([classification and tags](htt
 IBM Plex: proposed `sans.plex`, `serif.plex`, `mono.plex`, `condensed.plex`, `math.plex` (IBM Plex Sans, Serif, Mono, Sans Condensed and Math). Adobe Source: allowlisted grouping in principle; qualify Source Sans 3, Source Serif 4, Source Code Pro and the three supplementary-script candidates from [Adobe Source Discovery W3](Adobe-Source-Discovery-W3.md). Libertinus: candidate selectors `sans.libertinus`, `serif.libertinus`, `mono.libertinus`, `math.libertinus`, `display.libertinus`, `ornamental.libertinus`. Roboto: candidate selectors `sans.roboto`, `serif.roboto`, `slab.roboto`, `mono.roboto`, `condensed.roboto` (compare Roboto and Roboto Flex for the sans slot; not two bindings). See [Superfamilies Discovery W3](Typography-Superfamilies-Discovery-W3.md) for user-accepted grouping intent and qualification boundaries. No Noto as a selected superfamily: deliberate project aesthetic preference, not a claim about technical quality. Existing Noto lock entries remain historical until an explicit, qualified migration.
 
 The Western/LTR design vocabulary is supplemented by `language.arabic`, `language.hebrew`, `language.cjk`. Initial candidates: IBM Plex Sans Arabic/Hebrew and Adobe Source Han Sans. CJK is a script/region umbrella, not one language; resolve language-appropriate glyph variants (e.g. ja, ko, zh-Hans, zh-Hant, including regional distinctions as required). Arabic shaping, bidi behavior, metrics and glyph coverage must be tested separately. The source group may provide coherent alternatives after investigation. No expansion into an arbitrary script × class matrix; no further scripts committed.
+
+Design clarification B03/B04 (user decision, 2026-12-18): `handwritten.uncial` selects Uncial Antiqua as an explicitly chosen historical manuscript hand, rather than a contemporary display or school-hand slot. This does not reclassify all historical book typography. `blackletter` remains the canonical technical category (German display label: Gebrochene Schriften); `blackletter.manuscript` selects Missaali and `display.byzantine` proposes the Greek GFS Nicefore. See the [B04 supplement](Typography-Catalog-Review-B04-Supplement.md). All bindings remain design-only; no new primary class.
 
 ## 5. Discovery Wave 3 and qualification
 

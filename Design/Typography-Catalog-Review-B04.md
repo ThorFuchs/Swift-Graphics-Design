@@ -1,19 +1,19 @@
 # Typography catalog review — B04: Graffiti, Blackletter, Display
 
 **Date:** 2026-12-18
-**Status:** PROPOSAL FOR USER REVIEW — no runtime/resource admission.
+**Status:** DESIGN SHORTLIST ACCEPTED (user review, 2026-12-18), including supplement decisions — no runtime/resource admission; all provisional defaults, conditional qualifications and reserve/hold distinctions remain subject to qualification.
 **Related:** [Frozen taxonomy R1](Typography-Taxonomy-R1.md) · [B01](Typography-Catalog-Review-B01.md) · [B02](Typography-Catalog-Review-B02.md) · [B03](Typography-Catalog-Review-B03.md).
 
 ## 1. Scope and classification
 
-B01 (27), B02 (18), B03 (19) are design-side shortlists, totaling 64 distinct identities. This block proposes 23 additional identities (4 + 7 + 12), for 87 across 11 of 20 categories. Four B04 non-Google-Fonts package candidates remain conditional on obtaining and verifying their exact license-bearing original distributions. Count shortlists, not shipped families; alternatives, aliases, weights, optional layers, and file formats are not additional families. The user's updated working aspiration is approximately 100 curated families; not an exact quota, not an absolute cap, and not a reason to admit near duplicates. The remaining categories may make the final shortlist modestly exceed 100 before specimen-based consolidation.
+B01 (27), B02 (18), B03 (20, including user-selected handwritten.uncial) are design-side shortlists, totaling 65 distinct identities. B04 initially proposed 23; the accepted supplement adds Missaali and GFS Nicefore, for 25 B04 identities (4 + 8 + 13), and 90 overall across 11 of 20 categories. Four original B04 non-Google-Fonts package candidates plus these two supplement additions remain subject to exact license-bearing distribution and coverage qualification. GFS Eustace is selected in principle for the B05 ornamental review, not counted here. Count shortlists, not shipped families; alternatives, aliases, weights, optional layers, and file formats are not additional families. The user's updated working aspiration is approximately 100 curated families; not an exact quota, not an absolute cap, and not a reason to admit near duplicates. The remaining categories may make the final shortlist modestly exceed 100 before specimen-based consolidation.
 
 - graffiti: intentional urban street lettering, not generic handwriting or comic dialogue. Spray-painted visual language is the rationale for graffiti.spray; destructive distress without an urban intent belongs in grunge/effects instead.
-- blackletter: the broken-letter traditions (not synonymous with Fraktur alone), faithful revivals and intentional modern reinterpretations. Neither a generic historic nor a retro category.
+- blackletter: the broken-letter traditions (not synonymous with Fraktur alone), faithful revivals and intentional modern reinterpretations. Canonical technical class retained; German display label: Gebrochene Schriften (optional subtitle Fraktur & Gotik). Neither a generic historic nor a retro category.
 - display: typography purpose-designed for large size, graphic impact, headlines, poster composition and title lettering, including dedicated display members of a superfamily. This is not a catch-all for every font suitable for a title: readable body serif, condensed functional fonts, decorative initials, comic, stencil, and effect families retain their primary classes. Width and weight are also properties; their presence alone does not determine class.
 - All defaults below are candidates. Bare class and class.default are equivalent only after explicit binding, with named default aliases such as blackletter.fraktur and display.black counted once. No selector/source-lock changes in this review.
 
-## 2. Graffiti — 4 proposed families
+## 2. Graffiti — 4 design-accepted families
 
 | Selector | Family | License evidence and intent |
 |---|---|---|
@@ -24,7 +24,7 @@ B01 (27), B02 (18), B03 (19) are design-side shortlists, totaling 64 distinct id
 
 Sources: [Sedgwick Ave upstream](https://github.com/googlefonts/sedgwickave), [Bubblez author](https://ggbot.itch.io/bubblez-graffiti-font), [Graffiti Treat author history](https://typodermicfonts.com/between-the-lines/stories/graffiti-treat/), [Rubik Filtered](https://github.com/NaN-xyz/Rubik-Filtered). Sedgwick Ave Display and Degrassi are comparison reserves, not automatic duplicate slots. Octin Spraypaint compare with stencil and grunge; Nosifer Caps consider in effects if warranted. The Adobe Fonts listing of a proprietary family named Graffiti is not proof of redistributability.
 
-## 3. Blackletter — 7 proposed families
+## 3. Blackletter — 8 design-accepted families
 
 | Selector | Family | License evidence and intent |
 |---|---|---|
@@ -35,12 +35,13 @@ Sources: [Sedgwick Ave upstream](https://github.com/googlefonts/sedgwickave), [B
 | blackletter.heavy | UnifrakturCook | OFL-1.1 in the currently inspected Google Fonts package; heavy Koch-inspired blackletter, contrast to Maguntia's regular classical treatment |
 | blackletter.geometric | Germania One | OFL-1.1 package; modern geometric Fraktur/Bauhaus interpretation |
 | blackletter.hybrid | Grenze Gotisch | OFL-1.1 package; blackletter capitals and expressive lowercase, nine weights and variable font |
+| blackletter.manuscript | Missaali | OFL per CTAN font package; historical late-medieval Textura, liturgical manuscript/book aesthetic; limited modern repertoire; exact package/binary qualification pending; [supplement](Typography-Catalog-Review-B04-Supplement.md) |
 
 Sources: [Unifraktur project](https://unifraktur.sourceforge.net/), [Offenbacher Schwabacher CAT](https://www.1001fonts.com/offenbacherschwabachercat-font.html), [Mala Tempora Currunt](https://fontesk.com/mala-tempora-currunt/), [Grenze Gotisch](https://github.com/Omnibus-Type/Grenze-Gotisch), [Germania One](https://fontsource.org/fonts/germania-one/about). Google package for Cook is specifically OFL-1.1; do not extrapolate to older different distributions. Rotunda Pommerania is a comparison reserve; reported unconventional dollar mapping and missing euro warrant caution. These styles are not interchangeable, and display use is not a substitute for language coverage.
 
 Historical long s, ligatures and contextual variants must remain a rendering decision, never rewrite the source text; preserve exact Unicode, language and cluster mappings, validate optional/required shaping and ZWNJ behavior with German test strings. Do not confuse blackletter typography with Unicode mathematical Fraktur symbols. Reject legacy encodings, unmapped characters or silently substituted glyphs; explicit, scoped admission of display profiles is allowed after verification.
 
-## 4. Display — 12 proposed families
+## 4. Display — 13 design-accepted families
 
 | Selector | Family | License / intent |
 |---|---|---|
@@ -56,6 +57,7 @@ Historical long s, ligatures and contextual variants must remain a rendering dec
 | display.libertinus | Libertinus Serif Display | OFL-1.1; accepted superfamily slot, purpose-made large-size derivative of Libertinus Serif |
 | display.fine | Instrument Serif | OFL-1.1; newly identified fine, narrow sophisticated display serif with italic; not functional condensed text |
 | display.fatface | Abril Fatface | OFL-1.1 standalone family, contrast and typographic mass; do not extrapolate to commercial Abril siblings |
+| display.byzantine | GFS Nicefore | Greek Byzantine majuscule design, OFL-1.1 per Fedora; explicit Greek display setting, not a language default; exact original archive and shaping qualification pending; [supplement](Typography-Catalog-Review-B04-Supplement.md) |
 
 Sources: [Bungee original project](https://github.com/djrrb/Bungee), [Bungee specimen](https://djr.com/bungee), [Instrument Serif original](https://github.com/Instrument/instrument-serif), [Libertinus original](https://github.com/alerque/libertinus). See exact Google Fonts package license files below for the other rows. Neither Bungee companion/layer/color variants nor Bebas Neue Pro are automatically included; consider Bungee optional layers as part of the one logical display family, not a second primary class. Compare Fraunces (soft/expressive serif) and Gravitas One as reserves; no forced extra slots. Monoton goes to a future techno/effects review, not another Display slot. Black Ops One waits for stencil. Ultra's historical influence does not force the retro category; its dedicated poster slab role dominates. Revisit near-duplicate selection after common specimens, especially Ultra/Alfa, Playfair/Instrument/Abril versus Bodoni Moda.
 

@@ -74,10 +74,12 @@
     },
     {
       "id": "handwritten",
-      "intent": "Everyday personal handwriting",
+      "intent": "Personal handwriting and specifically selected historical manuscript hand models",
       "defaultPolicy": "candidate-pending-qualification",
       "defaultCandidate": "Caveat",
-      "illustrativeSubselectors": []
+      "illustrativeSubselectors": [
+        "uncial"
+      ]
     },
     {
       "id": "script",
@@ -105,7 +107,12 @@
       "intent": "Broken-letter traditions",
       "defaultPolicy": "candidate-pending-qualification",
       "defaultCandidate": "UnifrakturMaguntia",
-      "illustrativeSubselectors": []
+      "illustrativeSubselectors": [
+        "fraktur",
+        "textura",
+        "rotunda",
+        "manuscript"
+      ]
     },
     {
       "id": "display",
@@ -113,7 +120,8 @@
       "defaultPolicy": "candidate-pending-qualification",
       "defaultCandidate": "Archivo Black",
       "illustrativeSubselectors": [
-        "libertinus"
+        "libertinus",
+        "byzantine"
       ]
     },
     {
@@ -269,6 +277,7 @@
     "Each admitted family has exactly one primary semantic category; flat family identity, measured capabilities, tags and superfamily membership are distinct metadata.",
     "For a released category, a bare selector and .default resolve identically. language is contextual; unresolved/ambiguous explicit requests fail with a diagnostic. No implicit unapproved substitution.",
     "Existing role mappings, lockfiles, runtime selectors and font admissions remain unchanged until migration/qualification.",
-    "Special Elite is a design candidate for grunge.typewriter (B02 user decision, 2026-12-18): proportional advances verified; worn ink/ribbon effect defines its primary intent. No duplicate mono/retro membership. This is not a runtime binding."
+    "Special Elite is a design candidate for grunge.typewriter (B02 user decision, 2026-12-18): proportional advances verified; worn ink/ribbon effect defines its primary intent. No duplicate mono/retro membership. This is not a runtime binding.",
+    "B03/B04 user decision (2026-12-18): handwritten.uncial (Uncial Antiqua) is an explicitly selected historical manuscript hand; blackletter remains canonical (German display label: Gebrochene Schriften). Missaali and GFS Nicefore are accepted design-side for blackletter.manuscript and display.byzantine. No runtime binding or new primary category; Eustace deferred to B05."
   ]
 }

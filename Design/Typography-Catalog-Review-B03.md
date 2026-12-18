@@ -6,14 +6,14 @@
 
 ## 1. Classification boundary
 
-The design shortlists B01 and B02 have 45 distinct families, excluding aliases/alternatives; B02 is accepted design-side. This block proposes 19 additional distinct family identities, 8 handwritten, 6 script, 5 comic. This is a quality/intent shortlist (64 across 8 of 20 categories), not a final count or shipment; no force-fitting to a numeric quota. The B04 user review updates the working aspiration to approximately 100 families, not a hard cap or quota.
+The design shortlists B01 and B02 have 45 distinct families, excluding aliases/alternatives; B02 is accepted design-side. This block initially proposed 19 and now has 20 design-accepted distinct family identities, 9 handwritten, 6 script, 5 comic, including the Uncial Antiqua addition chosen during B04 review. This is a quality/intent shortlist (65 across 8 of 20 categories), not a final count or shipment; no force-fitting to a numeric quota. The B04 user review updates the working aspiration to approximately 100 families, not a hard cap or quota.
 
-- handwritten: everyday human-made writing, notebook annotations, personal notes, outlines/sketches, connected everyday cursive, marker writing and explicitly scoped school handwriting. Connection of letters alone does not make a script.
+- handwritten: human-made handwriting and manuscript hand models: everyday writing, notebook annotations, personal notes, outlines/sketches, connected everyday cursive, marker writing, explicitly scoped school handwriting, and the historical Latin uncial bookhand. Connection of letters alone does not make a script. Historical inspiration alone does not migrate all blackletter or ornamental families into handwritten; specific primary design intent wins.
 - script: deliberately crafted calligraphic/lettering idioms, from formal penmanship to brush, chancery, monoline and signature-like compositions. Connection and flourishes do not make a family ornamental by themselves.
 - comic: typographic dialogue, narration, captions, sound effects and expressive illustration lettering. A comic style is neither a universal label for handwriting nor a synonym for poor legibility.
 - ornamental: letterforms designed primarily as ornament/initials (B05); graffiti: urban lettering (B04); grunge: intentional damaged/worn letterforms (B06). Caps, brush, informality, historic origin, bounce, etc. are otherwise orthogonal metadata. No duplicate classification.
 
-## 2. Handwritten — 8 proposed families
+## 2. Handwritten — 9 design-accepted families
 
 | Selector | Family | Disposition/intent |
 |---|---|---|
@@ -25,6 +25,7 @@ The design shortlists B01 and B02 have 45 distinct families, excluding aliases/a
 | handwritten.pen | Kalam | New; quick slanted ballpoint/fine felt pen, personal notes, three weights |
 | handwritten.marker | Shantell Sans | New; expressive artist-inspired marker handwriting, variable weight/informality/bounce/spacing; classified by marker intent, not name or display metadata |
 | handwritten.school-grundschrift | Playwrite DE Grund | New; researched German Grundschrift model, for explicit school-related use or a model of carefully formed handwriting; does not claim to be an international school standard |
+| handwritten.uncial | Uncial Antiqua | B04 supplement user decision; rounded historical Latin manuscript handwriting, not a modern school hand; OFL-1.1; Latin display-capable design intentionally classified by manuscript hand, not display purpose; see [B04 supplement](Typography-Catalog-Review-B04-Supplement.md) for exact evidence |
 
 Sources: [Caveat](https://github.com/googlefonts/caveat), [Architects Daughter](https://github.com/googlefonts/architectsdaughter), [Mali](https://github.com/googlefonts/Mali), [Pecita](https://github.com/googlefonts/pecita), [Amatic SC](https://github.com/googlefonts/AmaticSC), [Kalam](https://github.com/itfoundry/kalam), [Shantell Sans](https://github.com/arrowtype/shantell-sans), [Playwrite research](https://github.com/TypeTogether/Playwrite), [Primarium](https://www.primarium.info/), [Playwrite DE Grund source metadata](https://github.com/google/fonts/blob/main/ofl/playwritedegrund/METADATA.pb). Google Fonts metadata identifies OFL for the listed distributed families; Pecita's upstream/W2 Font Squirrel archive has OFL evidence. Exact artifact licenses remain a qualification gate, not certified by this review.
 
