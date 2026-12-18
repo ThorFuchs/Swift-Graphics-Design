@@ -2,6 +2,7 @@
 
 **Date:** 2026-12-18
 **Status:** DESIGN SHORTLIST ACCEPTED (user review, 2026-12-18), with Western removed from retro; Rye retained as a B06 effects.inline comparison candidate, not yet accepted in that class. No runtime/resource admission; defaults and conditional candidates remain subject to qualification.
+**Later B06 decision (2026-12-18):** The user accepted Tuscan as the 21st primary category, including Rye as `tuscan.inline`. The B05 `effects.inline` comparison below is historical and superseded; B05's 17-family count and narrow retro boundary remain unchanged. See [B06](Typography-Catalog-Review-B06.md).
 **Related:** [Frozen taxonomy R1](Typography-Taxonomy-R1.md) · [B01](Typography-Catalog-Review-B01.md) · [B02](Typography-Catalog-Review-B02.md) · [B03](Typography-Catalog-Review-B03.md) · [B04](Typography-Catalog-Review-B04.md) · [B04 Supplement](Typography-Catalog-Review-B04-Supplement.md).
 
 ## 1. Scope and classification
