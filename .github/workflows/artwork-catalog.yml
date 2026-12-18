@@ -1,0 +1,24 @@
+name: Artwork catalog
+on:
+  push:
+    paths:
+      - 'Design/Artwork/**'
+      - 'Tools/verify_artwork_contract_r0.py'
+      - '.github/workflows/artwork-catalog.yml'
+  pull_request:
+    paths:
+      - 'Design/Artwork/**'
+      - 'Tools/verify_artwork_contract_r0.py'
+      - '.github/workflows/artwork-catalog.yml'
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install jsonschema==4.26.0
+      - run: python Tools/verify_artwork_contract_r0.py
