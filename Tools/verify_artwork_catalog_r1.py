@@ -32,7 +32,7 @@ PRESENTATION = {
     "titleTreatmentPolicy": "per-asset", "fallback": "no-artwork",
 }
 
-def title_contract(treatment, dark: bool):
+def title_contract(treatment, dark: bool, expected_rect=None):
     """Validate presentation and return normalized safe rectangle and encoded ink."""
     v1.require(isinstance(treatment, dict) and set(treatment) ==
                {"artworkTone", "foregroundColor", "titleSafeRect"}, "title treatment fields")
@@ -48,13 +48,16 @@ def title_contract(treatment, dark: bool):
     x, y, w, h = (r[k] for k in ("x", "y", "width", "height"))
     v1.require(0 <= x < 1 and 0 <= y < 1 and 0 < w <= 1 and 0 < h <= 1
                and x + w <= 1 and y + h <= 1, "out-of-bounds rectangle")
-    v1.require(r == {"x": .34, "y": .20, "width": .32, "height": .50 if dark else .60},
+    if expected_rect is None:
+        expected_rect = {"x": .34, "y": .20, "width": .32, "height": .50 if dark else .60}
+    v1.require(r == expected_rect,
                "frozen profile rectangle")
     return r, ink
 
 
-def verify_edition(slug, pixel_proof, schema_check, reference_icc):
-    season, dark_months = PROFILES[slug]
+def verify_edition(slug, pixel_proof, schema_check, reference_icc, *, profile=None, rect_overrides=None):
+    season, dark_months = PROFILES[slug] if profile is None else profile
+    rect_overrides = {} if rect_overrides is None else rect_overrides
     edition = ASSETS / slug / "v1"
     catalog = v1.read_json(edition / "catalog.json")
     proof = v1.read_json(edition / "qualification.json")
@@ -94,7 +97,7 @@ def verify_edition(slug, pixel_proof, schema_check, reference_icc):
                    f"month {month} description")
         v1.require(a["mediaType"] == "image/jpeg" and (a["widthPx"], a["heightPx"]) == SIZE,
                    f"month {month} format")
-        rect, ink = title_contract(a["titleTreatment"], month in dark_months)
+        rect, ink = title_contract(a["titleTreatment"], month in dark_months, rect_overrides.get(month))
         v1.require(q["titleSafeRect"] == rect and q["foregroundColor"] == ink and
                    math.isfinite(q["minContrast"]) and q["minContrast"] >= 4.5, "invalid pixel witness")
         for field in ("sha256", "sourceSha256"):
