@@ -1,0 +1,241 @@
+{
+  "revision": "R1",
+  "decisionDate": "2026-12-18",
+  "status": "FROZEN_TAXONOMY_ONLY_NOT_RUNTIME_OR_RESOURCE_ADMISSION",
+  "categoryCount": 20,
+  "maxSelectorDepth": 2,
+  "selectorGrammar": "^(?:[a-z][a-z0-9-]*)(?:\\.[a-z][a-z0-9-]*)?$",
+  "categories": [
+    {
+      "id": "sans",
+      "intent": "Proportional sans serif",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Source Sans 3",
+      "illustrativeSubselectors": [
+        "geometric",
+        "humanist",
+        "grotesque",
+        "expanded",
+        "plex",
+        "source"
+      ]
+    },
+    {
+      "id": "serif",
+      "intent": "Proportional serif",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "IBM Plex Serif",
+      "illustrativeSubselectors": [
+        "classical",
+        "transitional",
+        "didone",
+        "plex",
+        "source"
+      ]
+    },
+    {
+      "id": "slab",
+      "intent": "Slab-serif typography",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Bitter",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "mono",
+      "intent": "True fixed-advance faces for supported spacing glyphs",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Cascadia Mono",
+      "illustrativeSubselectors": [
+        "programming",
+        "typewriter",
+        "plex",
+        "source"
+      ]
+    },
+    {
+      "id": "condensed",
+      "intent": "Purpose-designed compact typography",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Roboto Condensed",
+      "illustrativeSubselectors": [
+        "plex",
+        "strong",
+        "serif"
+      ]
+    },
+    {
+      "id": "handwritten",
+      "intent": "Everyday personal handwriting",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Caveat",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "script",
+      "intent": "Calligraphic and deliberately flowing lettering",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Great Vibes",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "comic",
+      "intent": "Illustrative narrative lettering",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Komika Text",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "graffiti",
+      "intent": "Urban and street-art lettering",
+      "defaultPolicy": "unassigned-pending-qualification",
+      "defaultCandidate": null,
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "blackletter",
+      "intent": "Broken-letter traditions",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "UnifrakturMaguntia",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "display",
+      "intent": "Purpose-designed poster/headline lettering",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Archivo Black",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "stencil",
+      "intent": "Letterforms shaped for physical stencil construction",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Black Ops One",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "ornamental",
+      "intent": "Ornamented alphabetic letters/initials and drop caps",
+      "defaultPolicy": "unassigned-pending-qualification",
+      "defaultCandidate": null,
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "retro",
+      "intent": "Intentional historic/nostalgic design evocation",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Limelight",
+      "illustrativeSubselectors": [
+        "art-deco",
+        "mid-century",
+        "diner",
+        "typewriter",
+        "western"
+      ]
+    },
+    {
+      "id": "grunge",
+      "intent": "Deliberately distressed, worn or rough typography",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "Intro Rust",
+      "illustrativeSubselectors": [
+        "stamp"
+      ]
+    },
+    {
+      "id": "techno",
+      "intent": "Technology-inspired, futuristic and digital typography",
+      "defaultPolicy": "unassigned-pending-qualification",
+      "defaultCandidate": null,
+      "illustrativeSubselectors": [
+        "futuristic",
+        "sci-fi",
+        "pixel",
+        "digital"
+      ]
+    },
+    {
+      "id": "effects",
+      "intent": "Intrinsic visual effects or unusual constructions within letterforms",
+      "defaultPolicy": "unassigned-pending-qualification",
+      "defaultCandidate": null,
+      "illustrativeSubselectors": [
+        "stitched",
+        "extruded",
+        "dotted",
+        "wireframe",
+        "outline",
+        "inline",
+        "shadowed"
+      ]
+    },
+    {
+      "id": "math",
+      "intent": "Font with qualified mathematical typesetting support",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "STIX Two Math",
+      "illustrativeSubselectors": [
+        "plex"
+      ]
+    },
+    {
+      "id": "emoji",
+      "intent": "Full-color emoji",
+      "defaultPolicy": "candidate-pending-qualification",
+      "defaultCandidate": "OpenMoji Color",
+      "illustrativeSubselectors": []
+    },
+    {
+      "id": "language",
+      "intent": "Supplementary authentic writing-system support",
+      "defaultPolicy": "contextual-script-and-language-resolution",
+      "defaultCandidate": null,
+      "illustrativeSubselectors": [
+        "arabic",
+        "hebrew",
+        "cjk"
+      ]
+    }
+  ],
+  "superfamilySelectorPolicy": {
+    "allowlisted": [
+      "plex",
+      "source"
+    ],
+    "explicitMembershipOnly": true,
+    "noImplicitCrossFamilySubstitution": true,
+    "proposedMembers": {
+      "plex": {
+        "sans.plex": "IBM Plex Sans",
+        "serif.plex": "IBM Plex Serif",
+        "mono.plex": "IBM Plex Mono",
+        "condensed.plex": "IBM Plex Sans Condensed",
+        "math.plex": "IBM Plex Math"
+      },
+      "source": {
+        "sans.source": "Source Sans 3",
+        "serif.source": "Source Serif 4",
+        "mono.source": "Source Code Pro"
+      }
+    },
+    "note": "The Source group is approved as a second grouping in principle; resource membership requires qualification."
+  },
+  "languageSelectors": {
+    "language.arabic": "IBM Plex Sans Arabic (candidate)",
+    "language.hebrew": "IBM Plex Sans Hebrew (candidate)",
+    "language.cjk": "Source Han Sans (candidate; language/region-dependent glyph selection)"
+  },
+  "explicitlyNotTopLevel": [
+    "typewriter",
+    "programming",
+    "pixel",
+    "novelty",
+    "special",
+    "dingbat"
+  ],
+  "notes": [
+    "Default candidates and illustrative subselectors are provisional and must not be interpreted as executable bindings.",
+    "Each admitted family has exactly one primary semantic category; flat family identity, measured capabilities, tags and superfamily membership are distinct metadata.",
+    "For a released category, a bare selector and .default resolve identically. language is contextual; unresolved/ambiguous explicit requests fail with a diagnostic. No implicit unapproved substitution.",
+    "Existing role mappings, lockfiles, runtime selectors and font admissions remain unchanged until migration/qualification."
+  ]
+}
