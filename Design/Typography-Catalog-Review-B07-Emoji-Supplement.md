@@ -34,3 +34,6 @@ Upstream declarations and release file metadata inspected, not font binary conte
 
 Three distinct visual styles: `emoji` / `emoji.default` = OpenMoji Color; `emoji.fluent` = Fluent Emoji Color; `emoji.twemoji` = Twemoji. The new family is a proposal superseding B07's earlier decision to leave Twemoji as comparison only. If accepted together with the B07 proposal, the count becomes 142 design candidates over 21 classes (or 143 with optional New Computer Modern Math); the existing accepted count is unchanged pending the review. No Noto, no additional primary category, no resource changes.
 
+
+
+**Follow-up (2026-12-18):** the [Emoji confirmation](Typography-Catalog-Review-B07-Emoji-Confirmation.md) verifies the original OpenMoji Color choice and supersedes the blanket exclusion for Google's **Noto 3D Emoji only** as a proposed fourth identity. Original three-choice recommendation remains the historical checkpoint. No resource admission.
