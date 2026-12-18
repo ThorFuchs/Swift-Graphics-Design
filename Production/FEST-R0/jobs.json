@@ -1,0 +1,673 @@
+{
+  "schema": "art.festival-banner-production-plan.v1",
+  "status": "planned-not-generated",
+  "expectedDeliverables": 30,
+  "canvasPx": [
+    2172,
+    724
+  ],
+  "calendarValidation": {
+    "gregorianMonthSlots": 600,
+    "eventOccurrences": 750,
+    "uncoveredSlotsByCatalogSize": {
+      "9": 184,
+      "12": 164,
+      "15": 33
+    },
+    "reservesByMonthWithAllCandidates": {
+      "3": 13,
+      "5": 2,
+      "6": 4,
+      "7": 3,
+      "9": 2,
+      "11": 9
+    }
+  },
+  "jobs": [
+    {
+      "id": "festivals.xieyi.lantern",
+      "editionId": "festivals.xieyi",
+      "festivalId": "lantern",
+      "style": "xieyi",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/lantern.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: Paper lanterns with gently varying amber glows, mostly on the left and high at far right.\nSupporting visual: Each glow dissolves naturally into atmosphere and quiet water reflections.\nSetting: An unnamed water edge at blue hour, with a gentle open middle and a far empty shore.\nPalette: dusty indigo, apricot amber, vermilion, rice-paper ivory.\nLet lantern light carry the painting. Keep lantern designs plausible and unlettered. Avoid a depiction of a named tradition or venue."
+    },
+    {
+      "id": "festivals.gongbi.lantern",
+      "editionId": "festivals.gongbi",
+      "festivalId": "lantern",
+      "style": "gongbi",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/lantern.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/lantern.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.lantern"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: Paper lanterns with gently varying amber glows, mostly on the left and high at far right.\nSupporting visual: Each glow dissolves naturally into atmosphere and quiet water reflections.\nSetting: An unnamed water edge at blue hour, with a gentle open middle and a far empty shore.\nPalette: dusty indigo, apricot amber, vermilion, rice-paper ivory.\nLet lantern light carry the painting. Keep lantern designs plausible and unlettered. Avoid a depiction of a named tradition or venue."
+    },
+    {
+      "id": "festivals.xieyi.qingming",
+      "editionId": "festivals.xieyi",
+      "festivalId": "qingming",
+      "style": "xieyi",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/qingming.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: A sparse willow spray with fresh leaves, bent under droplets; quiet remembrance.\nSupporting visual: Small river ripples and mist bind the foreground naturally into the far edge.\nSetting: A lightly washed spring bank and drifting rain, with dignified empty space.\nPalette: willow green, cool gray ink, muted jade, ivory.\nKeep the visual register reflective. Exclude generic party decor, grave inscriptions and invented funerary props."
+    },
+    {
+      "id": "festivals.gongbi.qingming",
+      "editionId": "festivals.gongbi",
+      "festivalId": "qingming",
+      "style": "gongbi",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/qingming.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/qingming.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.qingming"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: A sparse willow spray with fresh leaves, bent under droplets; quiet remembrance.\nSupporting visual: Small river ripples and mist bind the foreground naturally into the far edge.\nSetting: A lightly washed spring bank and drifting rain, with dignified empty space.\nPalette: willow green, cool gray ink, muted jade, ivory.\nKeep the visual register reflective. Exclude generic party decor, grave inscriptions and invented funerary props."
+    },
+    {
+      "id": "festivals.xieyi.duanwu",
+      "editionId": "festivals.xieyi",
+      "festivalId": "duanwu",
+      "style": "xieyi",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/duanwu.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: One clearly wrapped zongzi, triangular leaf shape and simple twine.\nSupporting visual: A long low dragon-boat silhouette and a few synchronized paddles far away, no crowd focus.\nSetting: Soft daytime river scene with parallel wakes and a quiet broad center.\nPalette: jade, leaf olive, pale water blue, warm paper.\nBoat and food customs vary. Keep one coherent festival theme with the zongzi in the foreground and boat as a small visual echo."
+    },
+    {
+      "id": "festivals.gongbi.duanwu",
+      "editionId": "festivals.gongbi",
+      "festivalId": "duanwu",
+      "style": "gongbi",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/duanwu.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/duanwu.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.duanwu"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: One clearly wrapped zongzi, triangular leaf shape and simple twine.\nSupporting visual: A long low dragon-boat silhouette and a few synchronized paddles far away, no crowd focus.\nSetting: Soft daytime river scene with parallel wakes and a quiet broad center.\nPalette: jade, leaf olive, pale water blue, warm paper.\nBoat and food customs vary. Keep one coherent festival theme with the zongzi in the foreground and boat as a small visual echo."
+    },
+    {
+      "id": "festivals.xieyi.laba",
+      "editionId": "festivals.xieyi",
+      "festivalId": "laba",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/laba.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: One shallow ceramic bowl of warm multi-grain porridge, with a few visible beans and grains.\nSupporting visual: A small ungarnished linen fold and a rising curl of steam; bowl anchors left foreground.\nSetting: Quiet courtyard threshold in cool winter air, soft daylight across the same painting.\nPalette: pale indigo, ivory, warm brown, muted jujube.\nKeep the dish a plausible Laba porridge. Use no recipe or single canonical ingredient claim."
+    },
+    {
+      "id": "festivals.gongbi.laba",
+      "editionId": "festivals.gongbi",
+      "festivalId": "laba",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/laba.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/laba.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.laba"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: One shallow ceramic bowl of warm multi-grain porridge, with a few visible beans and grains.\nSupporting visual: A small ungarnished linen fold and a rising curl of steam; bowl anchors left foreground.\nSetting: Quiet courtyard threshold in cool winter air, soft daylight across the same painting.\nPalette: pale indigo, ivory, warm brown, muted jujube.\nKeep the dish a plausible Laba porridge. Use no recipe or single canonical ingredient claim."
+    },
+    {
+      "id": "festivals.xieyi.chuxi",
+      "editionId": "festivals.xieyi",
+      "festivalId": "chuxi",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/chuxi.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: The glow of an open timber doorway beside a partially visible meal table.\nSupporting visual: The table rests at the right edge, with a few ceramic dishes, warm reflections and an implied gathering.\nSetting: Quiet dusk courtyard with warm interior light fading softly into the open middle.\nPalette: deep tea brown, soft maroon, amber, ivory.\nDepict anticipation and gathering on the eve. Reserve the strongest festive red paper ornament for the New Year painting."
+    },
+    {
+      "id": "festivals.gongbi.chuxi",
+      "editionId": "festivals.gongbi",
+      "festivalId": "chuxi",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/chuxi.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/chuxi.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.chuxi"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: The glow of an open timber doorway beside a partially visible meal table.\nSupporting visual: The table rests at the right edge, with a few ceramic dishes, warm reflections and an implied gathering.\nSetting: Quiet dusk courtyard with warm interior light fading softly into the open middle.\nPalette: deep tea brown, soft maroon, amber, ivory.\nDepict anticipation and gathering on the eve. Reserve the strongest festive red paper ornament for the New Year painting."
+    },
+    {
+      "id": "festivals.xieyi.newyear",
+      "editionId": "festivals.xieyi",
+      "festivalId": "newyear",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/newyear.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: A crisp vermilion floral paper cut on a softly lit door or window.\nSupporting visual: A single red envelope and a few blossoms, sharing the same morning light.\nSetting: Open implied courtyard in the pale light of a new day, fog-soft paper depth.\nPalette: cinnabar, warm ivory, pale winter gold, quiet plum.\nAvoid animal-year imagery, auspicious text and generated characters. The paper-cut shape is a contemporary artwork interpretation."
+    },
+    {
+      "id": "festivals.gongbi.newyear",
+      "editionId": "festivals.gongbi",
+      "festivalId": "newyear",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/newyear.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/newyear.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.newyear"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: A crisp vermilion floral paper cut on a softly lit door or window.\nSupporting visual: A single red envelope and a few blossoms, sharing the same morning light.\nSetting: Open implied courtyard in the pale light of a new day, fog-soft paper depth.\nPalette: cinnabar, warm ivory, pale winter gold, quiet plum.\nAvoid animal-year imagery, auspicious text and generated characters. The paper-cut shape is a contemporary artwork interpretation."
+    },
+    {
+      "id": "festivals.xieyi.longtaitou",
+      "editionId": "festivals.xieyi",
+      "festivalId": "longtaitou",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/longtaitou.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: First green shoots beside shallow curving field furrows.\nSupporting visual: Moist clods and a dry grass edge suggest early farm work.\nSetting: A low, unnamed field in soft early spring rain with distant pale ridges.\nPalette: soot green, green ochre, earth ink, silvery gray.\nSpring fieldwork is an editorial interpretation of the occasion. No dragon is necessary, and never use a zodiac dragon."
+    },
+    {
+      "id": "festivals.gongbi.longtaitou",
+      "editionId": "festivals.gongbi",
+      "festivalId": "longtaitou",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/longtaitou.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/longtaitou.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.longtaitou"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: First green shoots beside shallow curving field furrows.\nSupporting visual: Moist clods and a dry grass edge suggest early farm work.\nSetting: A low, unnamed field in soft early spring rain with distant pale ridges.\nPalette: soot green, green ochre, earth ink, silvery gray.\nSpring fieldwork is an editorial interpretation of the occasion. No dragon is necessary, and never use a zodiac dragon."
+    },
+    {
+      "id": "festivals.xieyi.buddha",
+      "editionId": "festivals.xieyi",
+      "festivalId": "buddha",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/buddha.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: A small unadorned ceramic basin with still water in soft temple-courtyard light.\nSupporting visual: A restrained loop of water and reflected wood lattice, with a few leaves at the opposite edge.\nSetting: An unnamed courtyard with soft light and spare architectural hints.\nPalette: warm stone, pale celadon, ivory, diluted gold.\nChinese Buddhist observance. Treat the basin as an editorial allusion, not an instruction or depiction of the bathing rite. Keep figures, altars, sacred inscriptions and purported ritual objects out of the picture. Context opt-in."
+    },
+    {
+      "id": "festivals.gongbi.buddha",
+      "editionId": "festivals.gongbi",
+      "festivalId": "buddha",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/buddha.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/buddha.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.buddha"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: A small unadorned ceramic basin with still water in soft temple-courtyard light.\nSupporting visual: A restrained loop of water and reflected wood lattice, with a few leaves at the opposite edge.\nSetting: An unnamed courtyard with soft light and spare architectural hints.\nPalette: warm stone, pale celadon, ivory, diluted gold.\nChinese Buddhist observance. Treat the basin as an editorial allusion, not an instruction or depiction of the bathing rite. Keep figures, altars, sacred inscriptions and purported ritual objects out of the picture. Context opt-in."
+    },
+    {
+      "id": "festivals.xieyi.tiankuang",
+      "editionId": "festivals.xieyi",
+      "festivalId": "tiankuang",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/tiankuang.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: A plain open book drying in warm summer sunlight, shown obliquely without readable marks.\nSupporting visual: A plain linen cloth drying across a shaded far corner, gently lit by the same sun.\nSetting: Small unnamed courtyard after summer moisture, with gentle leaf shadows.\nPalette: parchment, indigo linen, leaf green, soft gold.\nUse the documented book and clothing airing custom as inspiration. Do not depict invented scripture or suggest a universal current practice. Context opt-in."
+    },
+    {
+      "id": "festivals.gongbi.tiankuang",
+      "editionId": "festivals.gongbi",
+      "festivalId": "tiankuang",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/tiankuang.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/tiankuang.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.tiankuang"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: A plain open book drying in warm summer sunlight, shown obliquely without readable marks.\nSupporting visual: A plain linen cloth drying across a shaded far corner, gently lit by the same sun.\nSetting: Small unnamed courtyard after summer moisture, with gentle leaf shadows.\nPalette: parchment, indigo linen, leaf green, soft gold.\nUse the documented book and clothing airing custom as inspiration. Do not depict invented scripture or suggest a universal current practice. Context opt-in."
+    },
+    {
+      "id": "festivals.xieyi.qixi",
+      "editionId": "festivals.xieyi",
+      "festivalId": "qixi",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/qixi.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: Two small anatomically plausible magpies, black and ivory with long tails.\nSupporting visual: A single thread or woven ribbon suggests skills and the legend, with faint distant stars.\nSetting: Quiet violet twilight and a pale, subtle star path as part of the continuous paper wash.\nPalette: smoke lilac, muted indigo, pearl, quiet copper.\nLegend-inspired composition. The thread is editorial. A specific local Qiqiao craft tradition needs separate provenance."
+    },
+    {
+      "id": "festivals.gongbi.qixi",
+      "editionId": "festivals.gongbi",
+      "festivalId": "qixi",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/qixi.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/qixi.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.qixi"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: Two small anatomically plausible magpies, black and ivory with long tails.\nSupporting visual: A single thread or woven ribbon suggests skills and the legend, with faint distant stars.\nSetting: Quiet violet twilight and a pale, subtle star path as part of the continuous paper wash.\nPalette: smoke lilac, muted indigo, pearl, quiet copper.\nLegend-inspired composition. The thread is editorial. A specific local Qiqiao craft tradition needs separate provenance."
+    },
+    {
+      "id": "festivals.xieyi.zhongyuan",
+      "editionId": "festivals.xieyi",
+      "festivalId": "zhongyuan",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/zhongyuan.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: A simple low light reflected in shaded water, with a spare, quiet edge.\nSupporting visual: Soft, unadorned objects and sparse ink; emphasize stillness and memory.\nSetting: An unnamed evening shore with thin vapor and an open, uninterrupted reflection.\nPalette: ash jade, ink gray, pale indigo, warm cream.\nA contemplative editorial mark of remembrance. No ghosts, fire rituals, generic festival lights or identification with a particular Yu Lan date or practice. Context opt-in."
+    },
+    {
+      "id": "festivals.gongbi.zhongyuan",
+      "editionId": "festivals.gongbi",
+      "festivalId": "zhongyuan",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/zhongyuan.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/zhongyuan.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.zhongyuan"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: A simple low light reflected in shaded water, with a spare, quiet edge.\nSupporting visual: Soft, unadorned objects and sparse ink; emphasize stillness and memory.\nSetting: An unnamed evening shore with thin vapor and an open, uninterrupted reflection.\nPalette: ash jade, ink gray, pale indigo, warm cream.\nA contemplative editorial mark of remembrance. No ghosts, fire rituals, generic festival lights or identification with a particular Yu Lan date or practice. Context opt-in."
+    },
+    {
+      "id": "festivals.xieyi.midautumn",
+      "editionId": "festivals.xieyi",
+      "festivalId": "midautumn",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/midautumn.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: One round mooncake, slightly cut, with plain geometric relief and no writing.\nSupporting visual: A subtle round moon in soft haze, with a little pale osmanthus only as an accent.\nSetting: An understated autumn evening seen over quiet water and broad sky.\nPalette: pearl, warm ochre, muted plum blue, soft ivory.\nLunar-month date is the selector. Moon imagery is symbolic. Distinguish the pale round moon from the many warm lanterns of Yuanxiao."
+    },
+    {
+      "id": "festivals.gongbi.midautumn",
+      "editionId": "festivals.gongbi",
+      "festivalId": "midautumn",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/midautumn.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/midautumn.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.midautumn"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: One round mooncake, slightly cut, with plain geometric relief and no writing.\nSupporting visual: A subtle round moon in soft haze, with a little pale osmanthus only as an accent.\nSetting: An understated autumn evening seen over quiet water and broad sky.\nPalette: pearl, warm ochre, muted plum blue, soft ivory.\nLunar-month date is the selector. Moon imagery is symbolic. Distinguish the pale round moon from the many warm lanterns of Yuanxiao."
+    },
+    {
+      "id": "festivals.xieyi.chongyang",
+      "editionId": "festivals.xieyi",
+      "festivalId": "chongyang",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/chongyang.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: One asymmetrical chrysanthemum spray with muted gold petals.\nSupporting visual: A path rises toward a low autumn hill at the far side, with restrained warm foliage.\nSetting: Low hill and distant autumn haze, single continuous landscape.\nPalette: muted amber, autumn umber, pale sage, parchment.\nChrysanthemums and an ascent are traditional associations. Keep the scene sparse, with no festive noise or stereotyped figures."
+    },
+    {
+      "id": "festivals.gongbi.chongyang",
+      "editionId": "festivals.gongbi",
+      "festivalId": "chongyang",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/chongyang.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/chongyang.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.chongyang"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: One asymmetrical chrysanthemum spray with muted gold petals.\nSupporting visual: A path rises toward a low autumn hill at the far side, with restrained warm foliage.\nSetting: Low hill and distant autumn haze, single continuous landscape.\nPalette: muted amber, autumn umber, pale sage, parchment.\nChrysanthemums and an ascent are traditional associations. Keep the scene sparse, with no festive noise or stereotyped figures."
+    },
+    {
+      "id": "festivals.xieyi.xiayuan",
+      "editionId": "festivals.xieyi",
+      "festivalId": "xiayuan",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/xiayuan.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: Two or three soft expanding water rings reaching into a pale reflection.\nSupporting visual: A restrained shoreline and twilight vegetation, with no foreground objects implying a ceremony.\nSetting: Quiet later-year water landscape in gentle diffuse gray evening light.\nPalette: ink violet gray, silver, pale stone, faint amber.\nDaoist observance. Water is an editorial association. No fabricated rites, sacred figures, seals or generic ghost imagery. Context opt-in."
+    },
+    {
+      "id": "festivals.gongbi.xiayuan",
+      "editionId": "festivals.gongbi",
+      "festivalId": "xiayuan",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/xiayuan.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/xiayuan.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.xiayuan"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: Two or three soft expanding water rings reaching into a pale reflection.\nSupporting visual: A restrained shoreline and twilight vegetation, with no foreground objects implying a ceremony.\nSetting: Quiet later-year water landscape in gentle diffuse gray evening light.\nPalette: ink violet gray, silver, pale stone, faint amber.\nDaoist observance. Water is an editorial association. No fabricated rites, sacred figures, seals or generic ghost imagery. Context opt-in."
+    },
+    {
+      "id": "festivals.xieyi.dongzhi",
+      "editionId": "festivals.xieyi",
+      "festivalId": "dongzhi",
+      "style": "xieyi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/xieyi/dongzhi.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-xieyi.jpg",
+          "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+        }
+      ],
+      "dependsOn": [],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nXiěyì-inspired expressive Chinese brushwork. Show economical variable brush pressure, delicate watery washes and recognizable shapes in few well-placed strokes.\nMain subject: A small ceramic bowl of round tangyuan, with thin visible steam.\nSupporting visual: A dim winter window and a very short low band of warm daylight.\nSetting: An unnamed domestic edge in winter. Quiet light links the bowl and the open middle.\nPalette: pearl, charcoal blue, warm ivory, tiny gold.\nWinter Solstice theme grounded in one documented food tradition. Describe the bowl as a regional custom in editorial notes, rather than a universal custom. The round dumplings must differentiate the image from the coarser Laba porridge."
+    },
+    {
+      "id": "festivals.gongbi.dongzhi",
+      "editionId": "festivals.gongbi",
+      "festivalId": "dongzhi",
+      "style": "gongbi",
+      "wave": "complete",
+      "action": "generate-whole-image",
+      "outputPath": "Assets/CalendarArt/festivals/v1/gongbi/dongzhi.jpg",
+      "references": [
+        {
+          "role": "technique-only",
+          "path": "Assets/CalendarArt/solar-terms/regional-landscape-studies/v0/images/jiangnan-gongbi.jpg",
+          "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+        },
+        {
+          "role": "accepted-same-motif-composition",
+          "path": "Assets/CalendarArt/festivals/v1/xieyi/dongzhi.jpg",
+          "sha256Source": "record from accepted Xiěyì delivery bytes"
+        }
+      ],
+      "dependsOn": [
+        "festivals.xieyi.dongzhi"
+      ],
+      "prompt": "One complete original ultra-wide 3:1 Chinese painting-inspired festival banner, pictured on fine warm ivory fiber paper. Keep a coherent atmospheric composition, restrained pigment and depth. Let the main motif guide the whole picture. Use a single fully painted setting and keep the open middle light and calm. Use the attached January sample only for paper, brushwork, gentle atmosphere and technique. Follow the setting in this prompt. Present a reusable text-free painting with the composition flowing edge to edge, containing no type, script, seals, watermark, framing, date, zodiac animal or pasted pieces.\nGōngbǐ-inspired precise Chinese brushwork. Show sensitive fine contours, well-observed structure and gentle layers of translucent pigment. Use the accepted Xiěyì full picture as a second reference for subject, camera, scale and palette. Repaint the entire scene.\nMain subject: A small ceramic bowl of round tangyuan, with thin visible steam.\nSupporting visual: A dim winter window and a very short low band of warm daylight.\nSetting: An unnamed domestic edge in winter. Quiet light links the bowl and the open middle.\nPalette: pearl, charcoal blue, warm ivory, tiny gold.\nWinter Solstice theme grounded in one documented food tradition. Describe the bowl as a regional custom in editorial notes, rather than a universal custom. The round dumplings must differentiate the image from the coarser Laba porridge."
+    }
+  ]
+}

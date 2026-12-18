@@ -1,0 +1,443 @@
+{
+  "schema": "art.festival-productions.v1",
+  "calendarBasis": "HKO civil dates UTC+08:00",
+  "years": [
+    2027,
+    2076
+  ],
+  "contextDependentArtwork": true,
+  "festivals": [
+    {
+      "id": "laba",
+      "names": {
+        "de": "Lābā",
+        "zh-Hant": "臘八",
+        "zh-Hans": "腊八"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 12,
+        "day": 8
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        47,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "chuxi",
+      "names": {
+        "de": "Neujahrsabend",
+        "zh-Hant": "除夕",
+        "zh-Hans": "除夕"
+      },
+      "recurrence": {
+        "type": "day-before",
+        "festivalId": "newyear"
+      },
+      "catalogTier": 12,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        19,
+        31,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "newyear",
+      "names": {
+        "de": "Frühlingsfest",
+        "zh-Hant": "春節",
+        "zh-Hans": "春节"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 1,
+        "day": 1
+      },
+      "catalogTier": 12,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        17,
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "lantern",
+      "names": {
+        "de": "Laternenfest",
+        "zh-Hant": "元宵節",
+        "zh-Hans": "元宵节"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 1,
+        "day": 15
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        43,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "longtaitou",
+      "names": {
+        "de": "Lóngtáitóu",
+        "zh-Hant": "龍抬頭",
+        "zh-Hans": "龙抬头"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 2,
+        "day": 2
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        13,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "qingming",
+      "names": {
+        "de": "Qīngmíng",
+        "zh-Hant": "清明",
+        "zh-Hans": "清明"
+      },
+      "recurrence": {
+        "type": "solar-term-civil-date",
+        "termId": "05-qingming"
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "buddha",
+      "names": {
+        "de": "Buddhas Geburtstag",
+        "zh-Hant": "佛誕",
+        "zh-Hans": "佛诞"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 4,
+        "day": 8
+      },
+      "catalogTier": 15,
+      "contextOptIn": true,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        3,
+        47,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "duanwu",
+      "names": {
+        "de": "Drachenbootfest",
+        "zh-Hant": "端午",
+        "zh-Hans": "端午"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 5,
+        "day": 5
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tiankuang",
+      "names": {
+        "de": "Tiānkuàng",
+        "zh-Hant": "天貺節",
+        "zh-Hans": "天贶节"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 6,
+        "day": 6
+      },
+      "catalogTier": 15,
+      "contextOptIn": true,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        46,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "qixi",
+      "names": {
+        "de": "Qīxī",
+        "zh-Hant": "七夕",
+        "zh-Hans": "七夕"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 7,
+        "day": 7
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        49,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "zhongyuan",
+      "names": {
+        "de": "Zhōngyuán",
+        "zh-Hant": "中元",
+        "zh-Hans": "中元"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 7,
+        "day": 15
+      },
+      "catalogTier": 12,
+      "contextOptIn": true,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41,
+        9,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "midautumn",
+      "names": {
+        "de": "Mondfest",
+        "zh-Hant": "中秋節",
+        "zh-Hans": "中秋节"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 8,
+        "day": 15
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        39,
+        11,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "chongyang",
+      "names": {
+        "de": "Chóngyáng",
+        "zh-Hant": "重陽節",
+        "zh-Hans": "重阳节"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 9,
+        "day": 9
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "xiayuan",
+      "names": {
+        "de": "Xiàyuán",
+        "zh-Hant": "下元節",
+        "zh-Hans": "下元节"
+      },
+      "recurrence": {
+        "type": "regular-lunar-date",
+        "month": 10,
+        "day": 15
+      },
+      "catalogTier": 15,
+      "contextOptIn": true,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41,
+        9
+      ]
+    },
+    {
+      "id": "dongzhi",
+      "names": {
+        "de": "Dōngzhì",
+        "zh-Hant": "冬至",
+        "zh-Hans": "冬至"
+      },
+      "recurrence": {
+        "type": "solar-term-civil-date",
+        "termId": "22-dongzhi"
+      },
+      "catalogTier": 9,
+      "contextOptIn": false,
+      "observedGregorianMonthCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50
+      ]
+    }
+  ]
+}
