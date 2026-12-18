@@ -24,6 +24,8 @@ The candidate art pack is intentionally outside the default SwiftPM resource bun
 
 [SOLAR-R1: Twenty-Four Seasons](Design/Artwork-Solar-Terms-R1.md) adds a separate 24 solar-term artwork catalog and 12 deterministic Gregorian-month renditions, preserving the existing 192 monthly pictures.
 
+[Regional January studies](Design/Artwork-Solar-Regional-Studies-R0.md): six unified whole-picture designs across Yellow River, Jiangnan and Lingnan, in two painterly approaches.
+
 ## Calendar art discovery
 
 [LUNAR-R0: Lunar Seasons](Design/Artwork-Lunar-Seasons-R0.md) is a separate, exploratory annual-animal/seasonal-paper art family. Three style specimens only; existing Gregorian-month editions remain unchanged.
