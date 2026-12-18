@@ -151,7 +151,8 @@
       "defaultPolicy": "candidate-pending-qualification",
       "defaultCandidate": "Intro Rust",
       "illustrativeSubselectors": [
-        "stamp"
+        "stamp",
+        "typewriter"
       ]
     },
     {
@@ -267,6 +268,7 @@
     "Default candidates and illustrative subselectors are provisional and must not be interpreted as executable bindings.",
     "Each admitted family has exactly one primary semantic category; flat family identity, measured capabilities, tags and superfamily membership are distinct metadata.",
     "For a released category, a bare selector and .default resolve identically. language is contextual; unresolved/ambiguous explicit requests fail with a diagnostic. No implicit unapproved substitution.",
-    "Existing role mappings, lockfiles, runtime selectors and font admissions remain unchanged until migration/qualification."
+    "Existing role mappings, lockfiles, runtime selectors and font admissions remain unchanged until migration/qualification.",
+    "Special Elite is a design candidate for grunge.typewriter (B02 user decision, 2026-12-18): proportional advances verified; worn ink/ribbon effect defines its primary intent. No duplicate mono/retro membership. This is not a runtime binding."
   ]
 }

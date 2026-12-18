@@ -1,7 +1,7 @@
 # Typography catalog review — B02: Mono, Condensed
 
 **Date:** 2026-12-18
-**Status:** PROPOSAL FOR USER REVIEW — no runtime/resource admission.
+**Status:** DESIGN SHORTLIST ACCEPTED (user review, 2026-12-18) — no runtime/resource admission; provisional/conditional qualifications unchanged.
 **Related:** [R1 taxonomy](Typography-Taxonomy-R1.md) · [B01 review](Typography-Catalog-Review-B01.md) · [Superfamily discovery](Typography-Superfamilies-Discovery-W3.md).
 
 ## 1. Product decision
@@ -34,10 +34,10 @@ Source: [Cascadia](https://github.com/microsoft/cascadia-code), [IBM Plex](https
 
 ### 2.1 Direct binary witness — resolve old typewriter ambiguity
 
-- **Special Elite**: retrieved Google's original [SpecialElite-Regular.ttf](https://github.com/google/fonts/blob/main/apache/specialelite/SpecialElite-Regular.ttf) via GitHub contents API (blob 6654876f95f11cb2b55c7c4254727ef68dbea74c). Parsed sfnt cmap format 4, hhea/hmtx, head and post. 95 ASCII spacing characters had 87 distinct advances, 402..1429 design units, 2048 UPM; post.isFixedPitch = 0. Space 600, i 1164, W 1318, M 1429, 0 1251, 1 1167. It is not a true mono: transfer former mono.typewriter-distressed to **retro.typewriter** for B05, distressed tag; not grunge primary, no duplicate.
+- **Special Elite**: retrieved Google's original [SpecialElite-Regular.ttf](https://github.com/google/fonts/blob/main/apache/specialelite/SpecialElite-Regular.ttf) via GitHub contents API (blob 6654876f95f11cb2b55c7c4254727ef68dbea74c). Parsed sfnt cmap format 4, hhea/hmtx, head and post. 95 ASCII spacing characters had 87 distinct advances, 402..1429 design units, 2048 UPM; post.isFixedPitch = 0. Space 600, i 1164, W 1318, M 1429, 0 1251, 1 1167. It is not a true mono: transfer former mono.typewriter-distressed to **grunge.typewriter** for B06 (user decision, 2026-12-18). The worn ink ribbon and deliberately imperfect letterforms are the primary selection intent; historical/typewriter aesthetics remain orthogonal tags. No duplicate retro or mono entry.
 - **Compagnon Roman**: recovered a public [mirror](https://github.com/Dragos-F/Godot---Behind-the-Hydras-Eyes/blob/e12aa3eac6ac7c238ca4d7b4d81b68c24d06eace/behind-the-hydras-eyes/Visual%20Assets/compagnon-master/compagnon-master/fonts/Compagnon-Roman.otf) of the W2 Font Squirrel witness. Byte-identical to retained W2 record: SHA-256 0750c9f473e03177e5ad966fd2d0de84e21ea9b6086dbd432d43e63566f7131e, 54,376 bytes; blob e79cc361ae793954fd247308ee3819f2c662e2d2. FontTools hmtx/cmap inspection: all 95 printable ASCII characters including space have exactly 600 advance units, 1000 UPM; post.isFixedPitch = 0. The flag alone is insufficient. W2 Roman had 198/212 Western Latin and 3/69 modern Greek probe coverage, so potentially a restricted decorative/historical mono, not generic fallback; the family has differently designed styles, not interchangeable weights. Qualify authoritative foundry artifacts and all actually enabled styles/code points; no implicit non-mono fallback.
 
-The existing 7 legacy mono entries are all accounted for: Cascadia, Plex, Courier Prime, Source Code Pro, Fira Code, Compagnon (conditional) retained under new selectors; Special Elite moved to B05. Preserve historical witnesses and old keys, but no executable alias migrations yet.
+The existing 7 legacy mono entries are all accounted for: Cascadia, Plex, Courier Prime, Source Code Pro, Fira Code, Compagnon (conditional) retained under new selectors; Special Elite moved to B06 (grunge). Preserve historical witnesses and old keys, but no executable alias migrations yet.
 
 ## 3. Condensed — 7 proposed families
 
@@ -72,4 +72,4 @@ The two condensed witnesses are substantially narrower for this sample, includin
 
 ## 4. Outcome and next block
 
-B02 proposes 18 distinct family identities (11 mono incl. conditional Compagnon, 7 condensed incl. conditional D-DIN). B01 + B02 = 45 shortlist identities, excluding reserved, transferred and default-alias entries. The overall target is a guiding range, not a quota. No production font install, source-lock update, default binding, license certification or runtime code change. Exact upstream licenses, versions/hashes, glyph coverage, font feature behavior and visual specimens remain qualification gates. B03 will examine everyday handwriting, calligraphic script and comic lettering, retaining prior candidates and comparing purpose-designed comic lettering. Pairings follow catalog closure.
+B02's accepted design shortlist contains 18 distinct family identities (11 mono incl. conditional Compagnon, 7 condensed incl. conditional D-DIN). B01 + B02 = 45 shortlist identities, excluding reserved, transferred and default-alias entries. The overall target is a guiding range, not a quota. No production font install, source-lock update, default binding, license certification or runtime code change. Exact upstream licenses, versions/hashes, glyph coverage, font feature behavior and visual specimens remain qualification gates. B03 will examine everyday handwriting, calligraphic script and comic lettering, retaining prior candidates and comparing purpose-designed comic lettering. Pairings follow catalog closure.

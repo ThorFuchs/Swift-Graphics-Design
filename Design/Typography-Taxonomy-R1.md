@@ -24,7 +24,7 @@ The vocabulary serves Raw Graphics and the Swift Graphics engines. It describes 
 | `stencil` | Letterforms shaped for physical stencil construction | Black Ops One | — |
 | `ornamental` | Ornamented alphabetic letters/initials and drop caps | Open | `libertinus` |
 | `retro` | Intentional historic/nostalgic design evocation | Limelight | `art-deco`, `mid-century`, `diner`, `typewriter`, `western` |
-| `grunge` | Deliberately distressed, worn or rough typography | Intro Rust | `stamp` |
+| `grunge` | Deliberately distressed, worn or rough typography | Intro Rust | `stamp`, `typewriter` |
 | `techno` | Technology-inspired, futuristic and digital typography | Open | `futuristic`, `sci-fi`, `pixel`, `digital` |
 | `effects` | Intrinsic visual effects or unusual constructions within letterforms | Open | `stitched`, `extruded`, `dotted`, `wireframe`, `outline`, `inline`, `shadowed` |
 | `math` | Font with qualified mathematical typesetting support | STIX Two Math | `plex`, `libertinus` |
@@ -50,7 +50,7 @@ The set and category names are frozen; examples, defaults, and final family memb
 | Handdrawn / hand | `handwritten` |
 | Programming | `mono.programming` |
 | True fixed-width typewriter (Courier Prime) | `mono.typewriter` |
-| Special Elite | `retro.typewriter` if font metrics prove proportional; verify before final classification; distressed tag |
+| Special Elite | `grunge.typewriter` — proportional advances verified in B02; user decision prioritizes the worn ink/ribbon effect over nostalgic provenance. No mono or retro membership. |
 | Pixel / Press Start 2P | `techno.pixel` |
 | LED / numeric displays | `techno.digital`; ordinary numeric labels use tabular figures if qualified |
 | Wood type / Western evocation | `retro.western`; wood type as technique tag |
