@@ -10,24 +10,24 @@ The vocabulary serves Raw Graphics and the Swift Graphics engines. It describes 
 
 | Class | Primary selection intent | Provisional default candidate | Illustrative second-level selectors |
 |---|---|---|---|
-| `sans` | Proportional sans serif | Source Sans 3 | `geometric`, `humanist`, `grotesque`, `expanded`, `plex`, `source` |
-| `serif` | Proportional serif | IBM Plex Serif | `classical`, `transitional`, `didone`, `plex`, `source` |
-| `slab` | Slab-serif typography | Bitter | — |
-| `mono` | True fixed-advance faces for supported spacing glyphs | Cascadia Mono | `programming`, `typewriter`, `plex`, `source` |
-| `condensed` | Purpose-designed compact typography | Roboto Condensed | `plex`, `strong`, `serif` |
+| `sans` | Proportional sans serif | Source Sans 3 | `geometric`, `humanist`, `grotesque`, `expanded`, `plex`, `source`, `libertinus`, `roboto` |
+| `serif` | Proportional serif | IBM Plex Serif | `classical`, `transitional`, `didone`, `plex`, `source`, `libertinus`, `roboto` |
+| `slab` | Slab-serif typography | Bitter | `roboto` |
+| `mono` | True fixed-advance faces for supported spacing glyphs | Cascadia Mono | `programming`, `typewriter`, `plex`, `source`, `libertinus`, `roboto` |
+| `condensed` | Purpose-designed compact typography | Roboto Condensed | `plex`, `strong`, `serif`, `roboto` |
 | `handwritten` | Everyday personal handwriting | Caveat | — |
 | `script` | Calligraphic and deliberately flowing lettering | Great Vibes | — |
 | `comic` | Illustrative narrative lettering | Komika Text | — |
 | `graffiti` | Urban and street-art lettering | Open | — |
 | `blackletter` | Broken-letter traditions | UnifrakturMaguntia | — |
-| `display` | Purpose-designed poster/headline lettering | Archivo Black | — |
+| `display` | Purpose-designed poster/headline lettering | Archivo Black | `libertinus` |
 | `stencil` | Letterforms shaped for physical stencil construction | Black Ops One | — |
-| `ornamental` | Ornamented alphabetic letters/initials and drop caps | Open | — |
+| `ornamental` | Ornamented alphabetic letters/initials and drop caps | Open | `libertinus` |
 | `retro` | Intentional historic/nostalgic design evocation | Limelight | `art-deco`, `mid-century`, `diner`, `typewriter`, `western` |
 | `grunge` | Deliberately distressed, worn or rough typography | Intro Rust | `stamp` |
 | `techno` | Technology-inspired, futuristic and digital typography | Open | `futuristic`, `sci-fi`, `pixel`, `digital` |
 | `effects` | Intrinsic visual effects or unusual constructions within letterforms | Open | `stitched`, `extruded`, `dotted`, `wireframe`, `outline`, `inline`, `shadowed` |
-| `math` | Font with qualified mathematical typesetting support | STIX Two Math | `plex` |
+| `math` | Font with qualified mathematical typesetting support | STIX Two Math | `plex`, `libertinus` |
 | `emoji` | Full-color emoji | OpenMoji Color | — |
 | `language` | Supplementary authentic writing-system support | Contextual | `arabic`, `hebrew`, `cjk` |
 
@@ -40,7 +40,7 @@ The set and category names are frozen; examples, defaults, and final family memb
 - Each published non-language category has one explicitly pinned default. Unknown, unsupported or ambiguous selectors fail with diagnostics, never silently resolve to a different font. Aliases/migrations are explicit and versioned.
 - Weight, width, slant, optical size, OpenType features (including programming ligatures), font coverage, language tag and text direction are separate capabilities/options. No synthetic horizontal compression as a substitute for a purpose-designed condensed face.
 - One primary class per family; mood, provenance, period, glyph treatment, tool/technique, shape, use, historical origin and superfamily are orthogonal metadata. Existing role names are not redefined by this record.
-- Superfamily names are exceptional **allowlisted** selectors, not arbitrary vendor/font names. `plex` and `source` are approved grouping intents; each actual mapping requires qualified font resources and exact family membership. Missing members do not fall back silently to another group.
+- Superfamily names are exceptional **allowlisted** selectors, not arbitrary vendor/font names. `plex`, `source`, `libertinus` and `roboto` are approved grouping intents; each actual mapping requires qualified font resources and exact family membership. Missing members do not fall back silently to another group.
 
 ## 3. Classification boundaries and migration intentions
 
@@ -68,7 +68,7 @@ Font Squirrel was used for external triangulation ([classification and tags](htt
 
 ## 4. Superfamilies and scripts
 
-IBM Plex: proposed `sans.plex`, `serif.plex`, `mono.plex`, `condensed.plex`, `math.plex` (IBM Plex Sans, Serif, Mono, Sans Condensed and Math). Adobe Source: second allowlisted grouping in principle; investigate Source Sans 3, Source Serif 4, Source Code Pro and supplementary-script resources. No Noto as a selected superfamily: deliberate project aesthetic preference, not a claim about technical quality. Existing Noto lock entries remain historical until an explicit, qualified migration.
+IBM Plex: proposed `sans.plex`, `serif.plex`, `mono.plex`, `condensed.plex`, `math.plex` (IBM Plex Sans, Serif, Mono, Sans Condensed and Math). Adobe Source: allowlisted grouping in principle; qualify Source Sans 3, Source Serif 4, Source Code Pro and the three supplementary-script candidates from [Adobe Source Discovery W3](Adobe-Source-Discovery-W3.md). Libertinus: candidate selectors `sans.libertinus`, `serif.libertinus`, `mono.libertinus`, `math.libertinus`, `display.libertinus`, `ornamental.libertinus`. Roboto: candidate selectors `sans.roboto`, `serif.roboto`, `slab.roboto`, `mono.roboto`, `condensed.roboto` (compare Roboto and Roboto Flex for the sans slot; not two bindings). See [Superfamilies Discovery W3](Typography-Superfamilies-Discovery-W3.md) for user-accepted grouping intent and qualification boundaries. No Noto as a selected superfamily: deliberate project aesthetic preference, not a claim about technical quality. Existing Noto lock entries remain historical until an explicit, qualified migration.
 
 The Western/LTR design vocabulary is supplemented by `language.arabic`, `language.hebrew`, `language.cjk`. Initial candidates: IBM Plex Sans Arabic/Hebrew and Adobe Source Han Sans. CJK is a script/region umbrella, not one language; resolve language-appropriate glyph variants (e.g. ja, ko, zh-Hans, zh-Hant, including regional distinctions as required). Arabic shaping, bidi behavior, metrics and glyph coverage must be tested separately. The source group may provide coherent alternatives after investigation. No expansion into an arbitrary script × class matrix; no further scripts committed.
 

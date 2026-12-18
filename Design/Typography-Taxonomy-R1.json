@@ -17,7 +17,9 @@
         "grotesque",
         "expanded",
         "plex",
-        "source"
+        "source",
+        "libertinus",
+        "roboto"
       ]
     },
     {
@@ -30,7 +32,9 @@
         "transitional",
         "didone",
         "plex",
-        "source"
+        "source",
+        "libertinus",
+        "roboto"
       ]
     },
     {
@@ -38,7 +42,9 @@
       "intent": "Slab-serif typography",
       "defaultPolicy": "candidate-pending-qualification",
       "defaultCandidate": "Bitter",
-      "illustrativeSubselectors": []
+      "illustrativeSubselectors": [
+        "roboto"
+      ]
     },
     {
       "id": "mono",
@@ -49,7 +55,9 @@
         "programming",
         "typewriter",
         "plex",
-        "source"
+        "source",
+        "libertinus",
+        "roboto"
       ]
     },
     {
@@ -60,7 +68,8 @@
       "illustrativeSubselectors": [
         "plex",
         "strong",
-        "serif"
+        "serif",
+        "roboto"
       ]
     },
     {
@@ -103,7 +112,9 @@
       "intent": "Purpose-designed poster/headline lettering",
       "defaultPolicy": "candidate-pending-qualification",
       "defaultCandidate": "Archivo Black",
-      "illustrativeSubselectors": []
+      "illustrativeSubselectors": [
+        "libertinus"
+      ]
     },
     {
       "id": "stencil",
@@ -117,7 +128,9 @@
       "intent": "Ornamented alphabetic letters/initials and drop caps",
       "defaultPolicy": "unassigned-pending-qualification",
       "defaultCandidate": null,
-      "illustrativeSubselectors": []
+      "illustrativeSubselectors": [
+        "libertinus"
+      ]
     },
     {
       "id": "retro",
@@ -174,7 +187,8 @@
       "defaultPolicy": "candidate-pending-qualification",
       "defaultCandidate": "STIX Two Math",
       "illustrativeSubselectors": [
-        "plex"
+        "plex",
+        "libertinus"
       ]
     },
     {
@@ -199,7 +213,9 @@
   "superfamilySelectorPolicy": {
     "allowlisted": [
       "plex",
-      "source"
+      "source",
+      "libertinus",
+      "roboto"
     ],
     "explicitMembershipOnly": true,
     "noImplicitCrossFamilySubstitution": true,
@@ -215,9 +231,24 @@
         "sans.source": "Source Sans 3",
         "serif.source": "Source Serif 4",
         "mono.source": "Source Code Pro"
+      },
+      "libertinus": {
+        "sans.libertinus": "Libertinus Sans",
+        "serif.libertinus": "Libertinus Serif",
+        "mono.libertinus": "Libertinus Mono",
+        "math.libertinus": "Libertinus Math",
+        "display.libertinus": "Libertinus Serif Display",
+        "ornamental.libertinus": "Libertinus Serif Initials"
+      },
+      "roboto": {
+        "sans.roboto": "Roboto",
+        "serif.roboto": "Roboto Serif",
+        "slab.roboto": "Roboto Slab",
+        "mono.roboto": "Roboto Mono",
+        "condensed.roboto": "Roboto Condensed"
       }
     },
-    "note": "The Source group is approved as a second grouping in principle; resource membership requires qualification."
+    "note": "Four grouping intents accepted in principle: Plex, Source, Libertinus and Roboto. All mappings are qualification candidates, not runtime bindings; compare Roboto with Roboto Flex for sans.roboto. Source's script companions remain independent language candidates; see Adobe-Source-Discovery-W3.md. Noto remains excluded as a selected superfamily."
   },
   "languageSelectors": {
     "language.arabic": "IBM Plex Sans Arabic (candidate)",
