@@ -1,12 +1,12 @@
 # Typography catalog review — B03: Handwritten, Script, Comic
 
 **Date:** 2026-12-18
-**Status:** PROPOSAL FOR USER REVIEW — no runtime/resource admission.
+**Status:** DESIGN SHORTLIST ACCEPTED (user review, 2026-12-18) — no runtime/resource admission; all provisional defaults, conditional qualifications and reserve/hold distinctions remain subject to qualification.
 **Related:** [Frozen taxonomy R1](Typography-Taxonomy-R1.md) · [B01](Typography-Catalog-Review-B01.md) · [B02](Typography-Catalog-Review-B02.md).
 
 ## 1. Classification boundary
 
-The design shortlists B01 and B02 have 45 distinct families, excluding aliases/alternatives; B02 is accepted design-side. This block proposes 19 additional distinct family identities, 8 handwritten, 6 script, 5 comic. This is a quality/intent shortlist (64 across 8 of 20 categories), not a final count or shipment; no force-fitting to a numeric quota. Keep the below-100 aspiration in mind during later blocks.
+The design shortlists B01 and B02 have 45 distinct families, excluding aliases/alternatives; B02 is accepted design-side. This block proposes 19 additional distinct family identities, 8 handwritten, 6 script, 5 comic. This is a quality/intent shortlist (64 across 8 of 20 categories), not a final count or shipment; no force-fitting to a numeric quota. The B04 user review updates the working aspiration to approximately 100 families, not a hard cap or quota.
 
 - handwritten: everyday human-made writing, notebook annotations, personal notes, outlines/sketches, connected everyday cursive, marker writing and explicitly scoped school handwriting. Connection of letters alone does not make a script.
 - script: deliberately crafted calligraphic/lettering idioms, from formal penmanship to brush, chancery, monoline and signature-like compositions. Connection and flourishes do not make a family ornamental by themselves.
