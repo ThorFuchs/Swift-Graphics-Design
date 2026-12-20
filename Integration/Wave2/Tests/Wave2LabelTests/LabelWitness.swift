@@ -9,12 +9,12 @@ import TypographyGraphics
 
 /// Revision tuple the client pins (Package.swift); verify.sh checks the resolution.
 let revisionTuple: [String: String] = [
-    "swift-fonts": "8411d3c42b4a4a24a0cdb879efcce0281dc8e20c",
-    "swift-typography": "d163a6e1fe806a431aaa76297139e87ee5729997",
+    "swift-fonts": "4173189ef95056d3b37779f17cb385736a3fc991",
+    "swift-typography": "119a54f6582539db2d00733ba2d2c924aabbff6d",
     "swift-color": "0.1.1",
-    "swift-designtokens": "4954e2b57a21360fd45c06bb8536d7062b1539aa",
+    "swift-designtokens": "219b5643d31b863bd5968ae2c147f9481a11013c",
     "swift-diagramkit": "0.3.1",
-    "swift-typography-graphics": "9e182a50348f233681c84e623150de8c5fbaa98d",
+    "swift-typography-graphics": "2eee05517b16dde9ac4d4880b05633c89b6ec886",
 ]
 
 /// The size spaces a label passes through. Each value names its own unit; the only

@@ -12,7 +12,7 @@ import TypographyGraphics
 
 let sourceSansRegular = "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6"
 let sourceSansItalic = "430b9f0eb1170be0981706d14b6cf87122efba9d86c373bbdf69daf276421462"
-let projectionCommit = "49a17f4f2601bcc36b8e88850b3eb9649c833251"
+let projectionCommit = "6d96a3b469caa506ffcbc41188710e6172b652b0"
 
 let labelText = "Jan 2027"
 let labelRole = TokenPath("component.axisLabel.typography")
