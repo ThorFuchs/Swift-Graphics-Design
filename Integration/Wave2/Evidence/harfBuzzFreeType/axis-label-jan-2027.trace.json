@@ -1,0 +1,191 @@
+{
+  "entries" : [
+    {
+      "finalSizePoints" : 12,
+      "input" : {
+        "size" : 16,
+        "unit" : "cssPixel"
+      },
+      "loads" : [
+        {
+          "faceIndex" : 0,
+          "note" : "outlines of the verified bytes (SHA-256 checked on load) drawn as paths; no text element",
+          "sha256" : "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+          "status" : "exact",
+          "target" : "svg-glyph-paths"
+        },
+        {
+          "faceIndex" : 0,
+          "note" : "shaped in the verified face bytes",
+          "sha256" : "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+          "status" : "exact",
+          "target" : "measurement:harfBuzzFreeType"
+        },
+        {
+          "note" : "font-family: \"Source Sans 3\" at 16px: the browser chooses the face; not attested",
+          "status" : "unverified",
+          "target" : "css-text"
+        }
+      ],
+      "measurement" : {
+        "backend" : "harfBuzzFreeType",
+        "glyphCount" : 8,
+        "widthPoints" : 44.62799999999999
+      },
+      "rendering" : {
+        "artifact" : "Evidence/harfBuzzFreeType/axis-label-jan-2027.svg",
+        "drawnFamilyName" : "Source Sans 3",
+        "drawnStyleName" : "Regular",
+        "glyphIDs" : [
+          11,
+          28,
+          41,
+          1,
+          1335,
+          1333,
+          1335,
+          1340
+        ],
+        "renderer" : "Typography OutlineFace.shape positions + TypographyGraphics NativeFontProvider outlines → SVG paths",
+        "widthCSSPixels" : 59.504
+      },
+      "requested" : {
+        "faceID" : "source-sans-3/regular",
+        "faceIndex" : 0,
+        "familyID" : "source-sans-3",
+        "familyVersion" : "3.052R",
+        "postScriptName" : "SourceSans3-Regular",
+        "sha256" : "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+        "unitsPerEm" : 1000,
+        "weight" : 400
+      },
+      "selection" : {
+        "canonicalSelector" : "sans.source",
+        "kind" : "selector",
+        "slope" : "upright",
+        "value" : "sans.source"
+      },
+      "tokenDisplayFamily" : "Source Sans 3",
+      "tokenPath" : "component.axisLabel.typography",
+      "units" : {
+        "css" : "16px",
+        "diagramFontSizePoints" : 12,
+        "nativeLayoutPoints" : 16
+      }
+    },
+    {
+      "finalSizePoints" : 12,
+      "input" : {
+        "size" : 12,
+        "unit" : "point"
+      },
+      "loads" : [
+        {
+          "faceIndex" : 0,
+          "note" : "outlines of the verified bytes (SHA-256 checked on load) drawn as paths; no text element",
+          "sha256" : "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+          "status" : "exact",
+          "target" : "svg-glyph-paths"
+        },
+        {
+          "faceIndex" : 0,
+          "note" : "shaped in the verified face bytes",
+          "sha256" : "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+          "status" : "exact",
+          "target" : "measurement:harfBuzzFreeType"
+        },
+        {
+          "note" : "font-family: \"Source Sans 3\" at 12pt: the browser chooses the face; not attested",
+          "status" : "unverified",
+          "target" : "css-text"
+        }
+      ],
+      "measurement" : {
+        "backend" : "harfBuzzFreeType",
+        "glyphCount" : 8,
+        "widthPoints" : 44.62799999999999
+      },
+      "rendering" : {
+        "artifact" : "Evidence/harfBuzzFreeType/axis-label-jan-2027.svg",
+        "drawnFamilyName" : "Source Sans 3",
+        "drawnStyleName" : "Regular",
+        "glyphIDs" : [
+          11,
+          28,
+          41,
+          1,
+          1335,
+          1333,
+          1335,
+          1340
+        ],
+        "renderer" : "Typography OutlineFace.shape positions + TypographyGraphics NativeFontProvider outlines → SVG paths",
+        "widthCSSPixels" : 59.504
+      },
+      "requested" : {
+        "faceID" : "source-sans-3/regular",
+        "faceIndex" : 0,
+        "familyID" : "source-sans-3",
+        "familyVersion" : "3.052R",
+        "postScriptName" : "SourceSans3-Regular",
+        "sha256" : "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+        "unitsPerEm" : 1000,
+        "weight" : 400
+      },
+      "selection" : {
+        "canonicalSelector" : "sans.source",
+        "kind" : "selector",
+        "slope" : "upright",
+        "value" : "sans.source"
+      },
+      "tokenDisplayFamily" : "Source Sans 3",
+      "tokenPath" : "component.axisLabel.typography",
+      "units" : {
+        "css" : "12pt",
+        "diagramFontSizePoints" : 12,
+        "nativeLayoutPoints" : 16
+      }
+    }
+  ],
+  "legacyAliasObservations" : {
+    "display.condensed" : "unknown(Typography.FontQuery.selector(\"display.condensed\"))",
+    "hand.playful" : "unknown(Typography.FontQuery.selector(\"hand.playful\"))",
+    "math" : "unknown(Typography.FontQuery.selector(\"math\"))",
+    "mono.cascadia" : "unknown(Typography.FontQuery.selector(\"mono.cascadia\"))",
+    "mono.technical" : "unknown(Typography.FontQuery.selector(\"mono.technical\"))",
+    "sans" : "unknown(Typography.FontQuery.selector(\"sans\"))",
+    "sans.dense" : "unknown(Typography.FontQuery.selector(\"sans.dense\"))",
+    "sans.distinctive" : "unknown(Typography.FontQuery.selector(\"sans.distinctive\"))",
+    "sans.editorial" : "unknown(Typography.FontQuery.selector(\"sans.editorial\"))",
+    "sans.interface" : "sourceOnly(familyID: \"inter\")",
+    "sans.neutral" : "unknown(Typography.FontQuery.selector(\"sans.neutral\"))",
+    "sans.technical" : "unknown(Typography.FontQuery.selector(\"sans.technical\"))",
+    "serif.classical" : "sourceOnly(familyID: \"eb-garamond\")",
+    "serif.display" : "unknown(Typography.FontQuery.selector(\"serif.display\"))",
+    "serif.neutral" : "unknown(Typography.FontQuery.selector(\"serif.neutral\"))",
+    "serif.slab" : "unknown(Typography.FontQuery.selector(\"serif.slab\"))",
+    "symbols.extended" : "unknown(Typography.FontQuery.selector(\"symbols.extended\"))",
+    "symbols.general" : "unknown(Typography.FontQuery.selector(\"symbols.general\"))"
+  },
+  "negativeOutcomes" : {
+    "exact identity, wrong digest" : "identityNotInFamily(familyID: \"source-sans-3\", sha256: \"08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab7\", faceIndex: 0)",
+    "same-name file with other bytes" : "invalidFaceBytes(faceID: source-sans-3/regular, hashMismatch) — see wrongDigestCannotSatisfyAnExactSelection",
+    "source-only selector sans.plex" : "sourceOnly(familyID: \"ibm-plex-sans\")",
+    "unknown selector sans.missing" : "unknown(Typography.FontQuery.selector(\"sans.missing\"))"
+  },
+  "projection" : {
+    "catalogCommit" : "49a17f4f2601bcc36b8e88850b3eb9649c833251",
+    "catalogRevision" : "R1-VENDOR-R0"
+  },
+  "revisions" : {
+    "swift-color" : "0.1.1",
+    "swift-designtokens" : "4954e2b57a21360fd45c06bb8536d7062b1539aa",
+    "swift-diagramkit" : "0.3.1",
+    "swift-fonts" : "8411d3c42b4a4a24a0cdb879efcce0281dc8e20c",
+    "swift-typography" : "d163a6e1fe806a431aaa76297139e87ee5729997",
+    "swift-typography-graphics" : "9e182a50348f233681c84e623150de8c5fbaa98d"
+  },
+  "script" : "latin",
+  "text" : "Jan 2027",
+  "witness" : "CT-X01 axis label, Swift-Graphics-Design issue #27"
+}

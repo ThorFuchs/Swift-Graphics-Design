@@ -1,0 +1,9 @@
+Swift-Graphics-Design: tools 6.4
+Swift-Color: tools 6.0
+Swift-DesignTokens: tools 6.0
+Swift-DiagramKit: tools 6.0
+Swift-Fonts: tools 6.0
+Swift-Typography: tools 6.0
+Swift-Typography-Graphics: tools 6.4
+swift-asn1: tools 6.2
+swift-crypto: tools 6.2

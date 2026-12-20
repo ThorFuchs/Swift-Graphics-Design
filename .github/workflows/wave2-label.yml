@@ -1,0 +1,43 @@
+name: Wave 2 label witness
+# Isolated client Integration/Wave2 (issue #27): one axis label on the shared typography
+# candidate graph. Linux checks the committed HarfBuzz/FreeType evidence byte for byte;
+# Apple runs the same invariants on CoreText and uploads its own SVG and trace.
+on:
+  push:
+    paths: ["Integration/Wave2/**", "Sources/GraphicsDesign/**", "Package.swift", ".github/workflows/wave2-label.yml"]
+  pull_request:
+    paths: ["Integration/Wave2/**", "Sources/GraphicsDesign/**", "Package.swift", ".github/workflows/wave2-label.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    container: swift:6.4.3-bookworm
+    steps:
+      - uses: actions/checkout@v4
+      - run: apt-get update && apt-get install -y --no-install-recommends pkg-config libfreetype-dev libharfbuzz-dev python3
+      - run: WAVE2_ARTIFACTS="$RUNNER_TEMP/wave2" Integration/Wave2/verify.sh
+      - run: cat Integration/Wave2/Evidence/results/*/resolution.md Integration/Wave2/Evidence/results/*/summary.txt
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wave2-label-linux
+          path: |
+            ${{ runner.temp }}/wave2
+            Integration/Wave2/Evidence/results
+  apple:
+    runs-on: xcode-27
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - run: WAVE2_ARTIFACTS="$RUNNER_TEMP/wave2" Integration/Wave2/verify.sh
+      - run: cat Integration/Wave2/Evidence/results/*/resolution.md Integration/Wave2/Evidence/results/*/summary.txt
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wave2-label-apple
+          path: |
+            ${{ runner.temp }}/wave2
+            Integration/Wave2/Evidence/results
