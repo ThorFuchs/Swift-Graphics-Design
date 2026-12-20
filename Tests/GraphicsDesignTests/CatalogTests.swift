@@ -30,3 +30,19 @@ import Testing
     let c = try DesignCatalog(tokenData: t, fontData: Data(#"{"families":[],"defaultRoles":{}}"#.utf8), paletteData: Data(#"{"palettes":{}}"#.utf8))
     #expect(throws: DesignError.aliasCycle("a")) { try c.color("a") }
 }
+
+/// CT-X01 unit contract at this repository's layer: a typography size stays a CSS px
+/// value with its unit attached. GraphicsDesign performs no point conversion and has no
+/// DiagramKit style adapter, so nothing here can convert twice or drop the unit.
+@Test func typographySizeKeepsItsCSSPixelUnit() throws {
+    let c = try DesignCatalog.bundled()
+    #expect(try c.typography("typography.body").fontSize == DesignDimension(value: 16, unit: "px"))
+    #expect(try c.typography("typography.label").fontSize == DesignDimension(value: 14, unit: "px"))
+    // A size in any other unit is refused rather than read as px (or as points).
+    for unit in ["pt", "rem", ""] {
+        let t = Data(#"{"s":{"$type":"dimension","$value":{"value":12,"unit":"\#(unit)"}},"t":{"$type":"typography","$value":{"fontFamily":"Source Sans 3","fontSize":"{s}","fontWeight":400,"letterSpacing":{"value":0,"unit":"px"},"lineHeight":1.25}}}"#.utf8)
+        let d = try DesignCatalog(tokenData: t, fontData: Data(#"{"families":[],"defaultRoles":{}}"#.utf8), paletteData: Data(#"{"palettes":{}}"#.utf8))
+        #expect(throws: DesignError.invalidToken("s")) { try d.dimension("s") }
+        #expect(throws: DesignError.invalidToken("t")) { try d.typography("t") }
+    }
+}

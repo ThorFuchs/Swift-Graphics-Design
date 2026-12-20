@@ -1,0 +1,8 @@
+Swift-Color
+Swift-DesignTokens
+Swift-DiagramKit
+Swift-Fonts
+Swift-Typography
+Swift-Typography-Graphics
+swift-asn1
+swift-crypto
